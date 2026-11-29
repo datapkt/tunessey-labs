@@ -82,6 +82,25 @@
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
           { "@type": "ListItem", "position": 2, "name": {{ page.service | jsonify }}, "item": "{{ site.url }}{{ page.url }}" }
         ]
+      }{% endif %}{% if page.guide %},
+      {
+        "@type": "Article",
+        "headline": {{ page.h1 | default: page.title | jsonify }},
+        "description": {{ page.description | jsonify }},
+        "dateModified": "{{ page.updated }}",
+        "datePublished": "{{ page.published | default: page.updated }}",
+        "author": { "@type": "Person", "name": {{ site.data.authors[page.author].name | jsonify }} },
+        "publisher": { "@id": "{{ site.url }}/#org" },
+        "mainEntityOfPage": { "@id": "{{ site.url }}{{ page.url }}#webpage" },
+        "inLanguage": "en-IN"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+          { "@type": "ListItem", "position": 2, "name": "Guides", "item": "{{ site.url }}/guides/" },
+          { "@type": "ListItem", "position": 3, "name": {{ page.h1 | default: page.title | jsonify }}, "item": "{{ site.url }}{{ page.url }}" }
+        ]
       }{% endif %}{% if page.faqs %},
       {
         "@type": "FAQPage",

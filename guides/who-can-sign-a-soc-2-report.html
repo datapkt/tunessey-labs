@@ -1,0 +1,191 @@
+---
+layout: default
+title: "Who Can Issue a SOC 2 Report? | Tunessey Labs"
+description: "Only a licensed US CPA firm can issue a SOC 2 report. What licensed means, why Indian CA firms and consultancies cannot sign, and how to verify an auditor."
+h1: "Who can issue and sign a SOC 2 report?"
+author: lead
+reviewer: reviewer_cpa
+updated: 2026-11-29
+guide: true
+faqs:
+  - q: "Who can issue a SOC 2 report?"
+    a: "Only a CPA firm licensed by a US state board of accountancy, performing the examination under the AICPA's attestation standards. Consultancies, compliance platforms and Indian CA firms cannot issue one."
+  - q: "Can an Indian chartered accountant firm sign a SOC 2 report?"
+    a: "No. ICAI membership is not a US CPA firm licence. An Indian CA firm can issue an assurance report under ICAI's SAE 3402, but that is a different report from a SOC 2."
+  - q: "Can our readiness consultant also be our SOC 2 auditor?"
+    a: "Not if they designed or implemented your controls. The AICPA Code treats designing, implementing or maintaining internal control as a management responsibility, and taking it on impairs the auditor's independence."
+  - q: "How do I check that a CPA firm is licensed?"
+    a: "Find the exact firm name on the opinion, then look it up on the state board of accountancy's register, or through NASBA's CPAverify for participating boards. Then check its status in the AICPA Peer Review Public File."
+  - q: "What is peer review and why does it matter?"
+    a: "Firms enrolled in the AICPA Peer Review Program are reviewed once every three years and rated pass, pass with deficiencies or fail. Many state boards require it for firms doing attest work."
+  - q: "Is a Big 4 firm required for SOC 2?"
+    a: "No. Any properly licensed and peer-reviewed CPA firm can issue a SOC 2 report. Some enterprise buyers prefer particular firms, so ask your key customers before you choose."
+  - q: "Can a US CPA firm use staff in India for our audit?"
+    a: "The firm signing the opinion is responsible for the engagement and must meet the AICPA's standards and its state board's rules. Ask who performs fieldwork and how it is supervised."
+  - q: "Does Tunessey Labs issue SOC 2 reports?"
+    a: "No. Tunessey Labs does readiness work and coordinates with the independent CPA firm you choose. The CPA firm performs the examination and signs the report."
+---
+<section class="page-hero">
+  <div class="container narrow">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/guides/">Guides</a><span aria-hidden="true">/</span><span aria-current="page">Who can sign a SOC 2 report</span></nav>
+    <h1 class="mt-4 mb-3">Who can issue and sign a SOC 2 report?</h1>
+    {% include byline.html %}
+    <p class="mb-0">Only a CPA firm licensed by a US state board of accountancy can issue a SOC 2 report, and it must perform the work as an examination under the AICPA's Statements on Standards for Attestation Engagements (the AT-C sections, including AT-C 105 and AT-C 205). An Indian chartered accountant firm, a compliance consultancy or a software platform cannot sign one, and the firm that designed your controls cannot be the one that audits them. This guide explains what "licensed" means, how to check a firm yourself, and how to compare the types of SOC 2 audit firms Indian companies use.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <article class="prose">
+      <nav class="toc" aria-label="On this page">
+        <strong>On this page</strong>
+        <ol>
+          <li><a href="#standards">Who can issue a SOC 2 report: the standards behind it</a></li>
+          <li><a href="#licensed">What "licensed CPA firm" means</a></li>
+          <li><a href="#who-cannot">Why an Indian CA firm or a consultancy cannot sign</a></li>
+          <li><a href="#independence">Independence: your readiness firm cannot be your auditor</a></li>
+          <li><a href="#verify">How to verify a CPA firm</a></li>
+          <li><a href="#checklist">Checklist for choosing a SOC 2 auditor</a></li>
+          <li><a href="#firm-types">SOC 2 audit firms for Indian companies: the main types</a></li>
+          <li><a href="#india">India context</a></li>
+          <li><a href="#sources">Sources</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="standards">Who can issue a SOC 2 report: the standards behind it</h2>
+      <p>A SOC 2 report is an attestation report. The AICPA sets the professional standards for SOC engagements, and CPAs use them to provide assurance reports. The relevant standards are the Statements on Standards for Attestation Engagements (SSAEs), which are codified into "AT-C" sections:</p>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Standard</th><th scope="col">What it covers</th><th scope="col">Relevance to SOC reports</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>AT-C 105</strong></td><td>Concepts common to all attestation engagements</td><td>Applies to every SOC engagement</td></tr>
+            <tr><td><strong>AT-C 205</strong></td><td>Examination engagements</td><td>The examination standard used for SOC 2; it requires the auditor to obtain written representations from management</td></tr>
+            <tr><td><strong>AT-C 320</strong></td><td>Reporting on an examination of controls at a service organisation relevant to user entities' internal control over financial reporting</td><td>The standard for SOC 1, not SOC 2</td></tr>
+            <tr><td><strong>AICPA SOC 2 Guide</strong></td><td>Guidance on performing and reporting on SOC 2 and SOC 3 examinations</td><td>The 2022 edition reflects SSAE No. 20 and No. 21</td></tr>
+            <tr><td><strong>Trust Services Criteria</strong></td><td>The criteria for Security, Availability, Processing Integrity, Confidentiality and Privacy</td><td>What your controls are measured against</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Two changes are in progress. In February and March 2026 the AICPA's Auditing Standards Board exposed proposed revisions to the attestation standards, including AT-C 105 and AT-C 205. Separately, in October 2026 the AICPA's SOC 2 Working Group proposed revised Trust Services Criteria, with comments due by 15 January 2027 and, if approved, an effective date for engagements beginning on or after 31 December 2027. Neither changes the basic rule on who can issue the report.</p>
+      <div class="callout"><p><strong>Not a certification.</strong> The AICPA has been explicit that SOC 2 is not a certification. It is a CPA firm's opinion on your controls. If someone offers you a "SOC 2 certificate", read <a href="/guides/soc-2-cost-india.html#red-flags">our red-flag list</a>.</p></div>
+
+      <h2 id="licensed">What "licensed CPA firm" means</h2>
+      <p>In the United States, public accounting is regulated state by state. Each state's board of accountancy licenses individual CPAs and, separately, issues permits to CPA firms. Three things need to be true of the firm that signs your SOC 2 report.</p>
+      <h3>1. The firm holds a CPA firm permit</h3>
+      <p>Attest services, which include examinations of systems, processes and controls, must be performed through a licensed CPA firm. Tennessee's board, for example, states that CPAs may provide attest services only when operating within a licensed CPA firm, and lets the public check both individual licences and firm permits online. An individual's CPA credential is not enough on its own: the entity that issues the report must hold the firm permit.</p>
+      <h3>2. The firm is enrolled in peer review</h3>
+      <p>Peer review is how the profession checks the quality of a firm's attest work. Under the AICPA Peer Review Program, enrolled firms are reviewed once every three years after their first review. Reviews are rated pass, pass with deficiencies or fail. When reviewers pick engagements to examine in a system review, examinations of service organisations (SOC 1 or SOC 2) are among the engagement types listed for selection. Many state boards make peer review a licensing condition for firms doing attest work; requirements vary by state.</p>
+      <h3>3. The people signing are CPAs who did the work</h3>
+      <p>The AICPA has warned about reports drafted from boilerplate and signed off by a CPA who had no involvement in the engagement. It said that unlicensed signatories, and CPAs not enrolled in peer review, are violating state law. A licensed firm name on the letterhead is necessary, but the engagement must also be genuinely planned, performed and supervised by that firm.</p>
+
+      <h2 id="who-cannot">Why an Indian CA firm or a consultancy cannot sign</h2>
+      <h3>Indian chartered accountant firms</h3>
+      <p>Indian CA firms are regulated by the Institute of Chartered Accountants of India (ICAI), not by a US state board. ICAI membership is not a US CPA firm permit, so an Indian CA firm cannot issue a report under the AICPA's attestation standards as a SOC 2 report.</p>
+      <p>What an Indian CA firm can do is issue a service organisation controls report under ICAI's own standard, SAE 3402, "Assurance Reports on Controls at a Service Organization", effective for reports covering periods ending on or after 1 April 2011. It is a legitimate report, but it is not a SOC 2: it deals with controls likely to be relevant to user entities' internal control as it relates to financial reporting, not with the Trust Services Criteria. If your US customer's contract says SOC 2, an SAE 3402 report will usually not satisfy it. Ask the customer before you commission one.</p>
+      <h3>Consultancies, readiness firms and platforms</h3>
+      <p>Readiness firms like Tunessey Labs, compliance automation platforms, penetration testers and security consultancies are not CPA firms and cannot perform attest engagements. They can prepare you, build evidence and coordinate the audit. The opinion must come from the CPA firm.</p>
+      <h3>Network firms</h3>
+      <p>Large accounting networks have separate legal entities in each country. The Indian member of a network and its US member are different firms. Check which entity's name appears on the independent service auditor's report and confirm that entity is a licensed CPA firm.</p>
+
+      <h2 id="independence">Independence: your readiness firm cannot be your auditor</h2>
+      <p>The AICPA Code of Professional Conduct requires the auditor of an SSAE engagement to be independent of the responsible party, which for SOC 2 is your company. The Code lists activities that are management responsibilities. If the auditor takes any of them on, independence is impaired. Two of them go to the heart of SOC 2:</p>
+      <ul>
+        <li>accepting responsibility for designing, implementing or maintaining internal control; and</li>
+        <li>performing ongoing evaluations of internal control as part of monitoring activities.</li>
+      </ul>
+      <p>In plain terms: a firm that wrote your policies, designed your controls and runs your quarterly reviews cannot then give an opinion on them. That is why Tunessey Labs only does readiness, and why we do not audit any client.</p>
+      <p>The AICPA's 2026 ethics guidance on SOC tool providers adds three further points worth knowing as a buyer:</p>
+      <ul>
+        <li>The examination fee must be set by the service auditor using professional judgment, not by a platform vendor.</li>
+        <li>Arrangements that limit the auditor's ability to set scope and timing can create ethics and independence threats.</li>
+        <li>Payments between a tool provider and an auditor may in substance be referral fees, which require written disclosure.</li>
+      </ul>
+      <p>If your auditor also offers you advisory services, ask in writing which services they will provide, which they will not, and how they keep management responsibilities with you.</p>
+
+      <h2 id="verify">How to verify a CPA firm</h2>
+      <ol>
+        <li><strong>Get the exact legal name</strong> of the firm that will sign the independent service auditor's report, and the state or states where it is licensed. Ask for a redacted sample report.</li>
+        <li><strong>Check the state board register.</strong> Search the firm on that state board of accountancy's licence lookup. NASBA's CPAverify database covers the boards that participate in it; if the state is not there, use the board's own site (for example, the California Board of Accountancy's firm search or Tennessee's verify.tn.gov).</li>
+        <li><strong>Confirm the permit is active</strong> and note any disciplinary actions listed.</li>
+        <li><strong>Check the AICPA Peer Review Public File.</strong> It lists public accounting firms and their enrolment status in the AICPA Peer Review Program, and shows the latest accepted peer review documents for firms that make them public.</li>
+        <li><strong>Ask for the latest peer review report</strong> directly if it is not public, and read the rating.</li>
+        <li><strong>Confirm the engagement partner</strong> is a licensed CPA, and ask who performs fieldwork and how it is reviewed.</li>
+        <li><strong>Read the engagement letter</strong> for scope, Trust Services Criteria, report type, period, fee basis and what triggers extra charges.</li>
+      </ol>
+
+      <h2 id="checklist">Checklist for choosing a SOC 2 auditor</h2>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Check</th><th scope="col">What good looks like</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Licence</td><td>Active CPA firm permit in a US state, verified by you on the board's register</td></tr>
+            <tr><td>Peer review</td><td>Enrolled, with a recent rating of pass; SOC work within the firm's practice</td></tr>
+            <tr><td>Independence</td><td>No role in designing or running your controls; any advisory work disclosed and limited</td></tr>
+            <tr><td>Customer acceptance</td><td>Your key customers' vendor-risk teams accept reports from this firm</td></tr>
+            <tr><td>Sector experience</td><td>Has examined SaaS, fintech, health-tech or BPO companies like yours</td></tr>
+            <tr><td>Scope discipline</td><td>Asks about your contracts before recommending Trust Services Criteria</td></tr>
+            <tr><td>Method</td><td>Describes planning, walkthroughs, sampling and a management representation letter</td></tr>
+            <tr><td>Fee</td><td>Fixed or capped, set by the auditor, with written change triggers</td></tr>
+            <tr><td>Time zones and delivery</td><td>Clear plan for remote fieldwork across India and US hours</td></tr>
+            <tr><td>Red flags absent</td><td>No "certificate", no guaranteed pass, no fee set by a platform</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="firm-types">SOC 2 audit firms for Indian companies: the main types</h2>
+      <p>The table below describes categories of CPA firm, not individual firms. It is neutral: Tunessey Labs does not endorse any type over another, and nothing here suggests any firm is a Tunessey partner. Every firm, whatever its size, must pass the licence and peer review checks above. Fee bands are planning ranges published by SOC2Auditors.org (refreshed November 2026), not quotes.</p>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Type</th><th scope="col">Typical fit</th><th scope="col">Strengths</th><th scope="col">Watch for</th><th scope="col">Type 2 planning band (varies)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Big 4 member firms</strong></td><td>Large companies, listed groups, buyers that name a Big 4 firm</td><td>Brand recognition with procurement teams; broad multi-framework capability</td><td>Highest fees; confirm which network entity signs</td><td>US$65,000–200,000</td></tr>
+            <tr><td><strong>Mid-size US CPA firms</strong></td><td>Growing SaaS and fintech companies</td><td>Full-service firms with established assurance practices</td><td>Check SOC-specific experience, not just general audit</td><td>US$25,000–62,500</td></tr>
+            <tr><td><strong>Specialist assurance CPA firms</strong></td><td>Startups and mid-size technology companies</td><td>SOC and related attestation work is their core business</td><td>Check independence from any platform they partner with</td><td>US$15,000–45,000</td></tr>
+            <tr><td><strong>US CPA firms with Indian delivery</strong></td><td>Indian companies wanting local time-zone fieldwork</td><td>Easier scheduling; familiarity with Indian operations</td><td>Confirm the US-licensed firm signs and supervises; check peer review</td><td>No separate public band</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The right choice depends mostly on what your customers will accept. Ask your two or three largest prospects whether they have a preferred or excluded list before you request quotes. For budget planning, see <a href="/guides/soc-2-cost-india.html">SOC 2 cost in India</a>.</p>
+
+      <h2 id="india">India context</h2>
+      <p>Indian customers' regulators set their own assurance expectations, and a SOC 2 report fits some of them better than others:</p>
+      <ul>
+        <li><strong>RBI-regulated banks and NBFCs.</strong> The RBI's Master Direction on Outsourcing of IT Services (10 April 2023) requires a right to audit service providers, but allows reliance on globally recognised certifications in place of independent audits, based on the regulated entity's risk assessment. A SOC 2 from a properly licensed firm helps here; one from an unverifiable firm will not.</li>
+        <li><strong>SEBI-regulated entities.</strong> SEBI's Cybersecurity and Cyber Resilience Framework (20 August 2024) requires cyber audits by CERT-In empanelled auditing organisations. CERT-In empanelment is a separate credential from a CPA firm licence, and a SOC 2 report does not replace that audit.</li>
+        <li><strong>CERT-In directions.</strong> Covered entities must report specified incidents within 6 hours and keep logs for 180 days within India. Your SOC 2 auditor will test the controls you claim, so describe these accurately in your system description.</li>
+        <li><strong>DPDPA.</strong> SOC 2 security controls support the "reasonable security safeguards" duty under the Digital Personal Data Protection framework, but they do not prove DPDPA compliance. See our <a href="/guides/dpdp-rules-checklist.html">DPDP Rules checklist</a>.</li>
+      </ul>
+      <p>If you need help scoping, choosing an auditor and getting ready for fieldwork, see <a href="/soc-readiness.html">SOC 2 readiness</a>, compare <a href="/guides/soc-2-type-1-vs-type-2.html">SOC 2 Type 1 vs Type 2</a>, or <a href="/contact.html">book a call</a>.</p>
+
+      <section class="sources" id="sources" aria-labelledby="sources-h">
+        <h2 id="sources-h">Sources</h2>
+        <ul>
+          <li>AICPA &amp; CIMA, System and Organization Controls: SOC Suite of Services: <a href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2" rel="noopener">aicpa-cima.com</a></li>
+          <li>AICPA &amp; CIMA, Illustrative management representation letter, SOC 2 Type 2 (AT-C section 205 representations): <a href="https://www.aicpa-cima.com/resources/article/illustrative-management-representation-letter-soc-2-type-2" rel="noopener">aicpa-cima.com</a></li>
+          <li>AICPA, SOC 2 Guide, October 2022 edition (updated for SSAE No. 20 and No. 21): <a href="https://www.aicpa-cima.com/cpe-learning/publication/soc-2-reporting-on-an-examination-of-controls-at-a-service-organization-relevant-to-security-availability-processing-integrity-confidentiality-or-privacy" rel="noopener">aicpa-cima.com</a></li>
+          <li>Journal of Accountancy, "The 3 faces of SOC" (AT-C section 320 for SOC 1), June 2016: <a href="https://www.journalofaccountancy.com/newsletters/2016/jun/3-face-of-soc.html" rel="noopener">journalofaccountancy.com</a></li>
+          <li>US GAO, comment letter to the AICPA Auditing Standards Board on proposed attestation standards (AT-C 105, 205 and others), 30 June 2026: <a href="https://www.gao.gov/assets/GAO_Response_to_AICPA_Attest_2026.pdf" rel="noopener">gao.gov</a></li>
+          <li>Journal of Accountancy, "AICPA proposes improvements to SOC 2 trust services criteria", October 2026: <a href="https://www.journalofaccountancy.com/news/2026/oct/aicpa-proposes-improvements-to-soc-2-trust-services-criteria/" rel="noopener">journalofaccountancy.com</a></li>
+          <li>Journal of Accountancy (AICPA), "The risks of quick-turn SOC engagements and what CPAs should know", 30 April 2026: <a href="https://www.journalofaccountancy.com/podcast/2026/apr/the-risks-of-quick%E2%80%91turn-soc-engagements-and-what-cpas-should-know/" rel="noopener">journalofaccountancy.com</a></li>
+          <li>Journal of Accountancy, "SOC engagements: Ethics risks with tool providers", AICPA Professional Ethics Division staff, 6 April 2026: <a href="https://www.journalofaccountancy.com/issues/2026/apr/soc-engagements-ethics-risks-with-tool-providers/" rel="noopener">journalofaccountancy.com</a></li>
+          <li>AICPA Code of Professional Conduct, ET 1.295.030 (Management responsibilities) and ET 1.297 (Independence for SSAE engagements), as published by the Minnesota Board of Accountancy: <a href="https://mn.gov/boa/assets/AICPA%20Code%20of%20Professional%20Conduct_tcm1233-764395.pdf" rel="noopener">mn.gov/boa</a></li>
+          <li>Tennessee State Board of Accountancy, Attest Services Information: <a href="https://www.tn.gov/commerce/regboards/accountancy/consumer/attest.html" rel="noopener">tn.gov</a></li>
+          <li>Virginia Board of Accountancy, Questions and Answers about the AICPA Peer Review Program (2026): <a href="https://boa.virginia.gov/wp-content/uploads/2026/02/questions-and-answers-about-the-aicpa-peer-review-program.pdf" rel="noopener">boa.virginia.gov</a></li>
+          <li>AICPA &amp; CIMA, Peer Review: For the Public (Peer Review Public File): <a href="https://www.aicpa-cima.com/resources/article/for-the-public" rel="noopener">aicpa-cima.com</a></li>
+          <li>NASBA, CPAverify: <a href="https://nasba.org/licensing/cpaverify/" rel="noopener">nasba.org</a>; California Board of Accountancy firm search: <a href="https://www.dca.ca.gov/cba/consumers/firm_search.shtml" rel="noopener">dca.ca.gov</a></li>
+          <li>ICAI, SAE 3402, Assurance Reports on Controls at a Service Organization: <a href="https://kb.icai.org/pdfs/PDFFile5b43642a9eeae3.29642593.pdf" rel="noopener">kb.icai.org</a></li>
+          <li>SOC2Auditors.org, auditor tier planning bands, refreshed 23 November 2026: <a href="https://soc2auditors.org/soc-2-audit-cost/sources/" rel="noopener">soc2auditors.org</a></li>
+          <li>Reserve Bank of India, Master Direction on Outsourcing of Information Technology Services, 10 April 2023: <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12486" rel="noopener">rbi.org.in</a></li>
+          <li>SEBI circular SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113, 20 August 2024 (as reproduced by NSE): <a href="https://nsearchives.nseindia.com/content/circulars/INSP63502.pdf" rel="noopener">nseindia.com</a></li>
+          <li>CERT-In, Directions No. 20(3)/2022-CERT-In, 28 April 2022: <a href="https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf" rel="noopener">cert-in.org.in</a></li>
+        </ul>
+      </section>
+    </article>
+  </div>
+</section>

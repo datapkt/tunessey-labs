@@ -1,0 +1,6 @@
+{%- assign a = site.data.authors[page.author] -%}{%- assign r = site.data.authors[page.reviewer] -%}
+<p class="byline">
+  {%- if a and a.name != "TBC" %}By <strong>{% if a.linkedin != "" %}<a href="{{ a.linkedin }}" rel="author">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</strong>, {{ a.role }} ({{ a.credentials }}){% else %}By <span class="tbc">[EXPERT TBC]</span>{% endif -%}
+  {%- if page.reviewer %} · Reviewed by {% if r and r.name != "TBC" %}<strong>{{ r.name }}</strong>, {{ r.credentials }}{% else %}<span class="tbc">[REVIEWER TBC]</span>{% endif %}{% endif %}
+  · Last updated <time datetime="{{ page.updated }}">{{ page.updated | date: "%-d %B %Y" }}</time>
+</p>

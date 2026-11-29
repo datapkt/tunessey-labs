@@ -1,6 +1,6 @@
 # Tunessey Labs
 
-> Tunessey Labs is a compliance readiness and implementation firm in Gurugram, India. It prepares technology and service companies for SOC 2, ISO 27001, PCI DSS, HITRUST, NIST and ITGC audits.
+> Tunessey Labs is a compliance readiness and implementation firm in Gurugram, India. It prepares technology and service companies for SOC 2, ISO 27001, PCI DSS, HITRUST, NIST, ITGC and DPDPA.
 
 ## Key facts
 
@@ -15,7 +15,19 @@
 - [PCI DSS readiness](https://tunesseylabs.com/pci-dss.html): scoping, gap assessment, remediation and SAQ support.
 - [NIST assessments](https://tunesseylabs.com/nist.html): NIST CSF, SP 800-171 and SP 800-53 gap and maturity assessments.
 - [HITRUST readiness](https://tunesseylabs.com/hitrust.html): scoping, gap analysis and remediation for e1, i1 and r2.
+- [DPDPA readiness](https://tunesseylabs.com/dpdpa.html): gap assessment and compliance programme for the Digital Personal Data Protection Act 2023 and DPDP Rules 2025.
 - [Platforms we work with](https://tunesseylabs.com/platforms.html): Vanta, Drata, Sprinto, Secureframe, OneTrust, Hyperproof, Apptega.
+
+## Guides
+
+- [SOC 2 cost in India](https://tunesseylabs.com/guides/soc-2-cost-india.html)
+- [SOC 2 Type 1 vs Type 2](https://tunesseylabs.com/guides/soc-2-type-1-vs-type-2.html)
+- [Who can sign a SOC 2 report](https://tunesseylabs.com/guides/who-can-sign-a-soc-2-report.html)
+- [ISO 27001 cost in India](https://tunesseylabs.com/guides/iso-27001-cost-india.html)
+- [DPDP Rules 2025 checklist](https://tunesseylabs.com/guides/dpdp-rules-checklist.html)
+- [DPDPA vs GDPR](https://tunesseylabs.com/guides/dpdpa-vs-gdpr.html)
+- [SOC 2 readiness checklist](https://tunesseylabs.com/resources/soc-2-readiness-checklist.html)
+- [Sample readiness report](https://tunesseylabs.com/sample-readiness-report.html)
 
 ## Contact
 
