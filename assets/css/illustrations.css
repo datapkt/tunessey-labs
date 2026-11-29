@@ -1,0 +1,13 @@
+/* Service-page hero illustrations: light line art drawn for the dark .page-hero */
+.page-hero .hero-illus {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  margin-left: auto;
+  user-select: none;
+  pointer-events: none;
+}
+@media (max-width: 991.98px) {
+  .page-hero .hero-illus { display: none; }
+}

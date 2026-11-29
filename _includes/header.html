@@ -20,8 +20,8 @@
               <li><a class="dropdown-item" href="/hitrust.html">HITRUST</a></li>
             </ul>
           </li>
-          <li class="nav-item"><a class="nav-link" href="/platforms.html">Platforms</a></li>
-          <li class="nav-item"><a class="nav-link" href="/about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="/platforms.html"{% if page.url == '/platforms.html' %} aria-current="page"{% endif %}>Platforms</a></li>
+          <li class="nav-item"><a class="nav-link" href="/about.html"{% if page.url == '/about.html' %} aria-current="page"{% endif %}>About</a></li>
           <li class="nav-item ms-lg-2"><a class="btn btn-brand" href="/contact.html">Book a readiness call</a></li>
         </ul>
       </div>

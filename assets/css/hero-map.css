@@ -1,0 +1,20 @@
+/* Hero map: "Map once, certify many". Default markup is the final state. */
+.hero-map { margin: 0; width: 100%; max-width: 520px; margin-inline: auto; }
+.hm-svg { display: block; width: 100%; height: auto; aspect-ratio: 480 / 328; overflow: visible; }
+.hm-card { fill: #33393E; stroke: #50565C; stroke-width: 1; }
+.hm-cap { font: 500 13px Inter, system-ui, sans-serif; fill: #D9DBDD; }
+.hm-id { fill: #D9DBDD; }
+.hm-bar { fill: #50565C; }
+.hm-line { fill: none; stroke: #5C6268; stroke-width: 1.25; stroke-linecap: round; }
+.hm-end { fill: #6B7075; }
+.hm-tick { fill: none; stroke: #F5C808; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.hm-label { font: 500 18px Outfit, Inter, sans-serif; letter-spacing: -.01em; fill: #FFFFFF; }
+.hm-hub { fill: #F5C808; }
+.hm-dot { fill: #F5C808; opacity: 0; }
+/* Hide only until the script takes over; inline fallback un-hides after 2.5s */
+@media (prefers-reduced-motion: no-preference) {
+  .hm-pending .hm-svg { visibility: hidden; }
+}
+@media (max-width: 991.98px) {
+  .hero-map { max-width: 440px; margin: 0; }
+}

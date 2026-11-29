@@ -1,0 +1,30 @@
+/* Tunessey Labs micro-interactions. transform/opacity/clip-path only; final state without JS. */
+.site-header .nav-link[aria-current="page"]{position:relative}
+.site-header .nav-link[aria-current="page"]::after{content:"";position:absolute;left:0;bottom:.25rem;width:1.5rem;height:2px;background:var(--tl-yellow);pointer-events:none}
+@media (min-width:992px){.site-header .nav-link[aria-current="page"]::after{left:var(--bs-navbar-nav-link-padding-x,.5rem);right:var(--bs-navbar-nav-link-padding-x,.5rem);width:auto}}
+
+.svc-list a{position:relative}
+.svc-list a::before{content:"";position:absolute;left:0;top:-1px;width:24px;height:2px;background:var(--tl-yellow);transform:scaleX(0);transform-origin:left;transition:transform .2s var(--ease-out);pointer-events:none}
+.svc-list a:focus-visible::before{transform:none}
+.svc-list a:focus-visible .more{transform:translateX(4px)}
+
+.btn-brand{position:relative}
+.btn-brand::before{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 0 0 1px rgba(255,255,255,.2);opacity:0;transition:opacity .15s ease;pointer-events:none}
+
+@media (hover:hover) and (pointer:fine){
+.svc-list a:hover::before,.btn-brand:hover::before{opacity:1;transform:none}
+}
+
+.cta-band{isolation:isolate}
+.cta-band .btn{position:relative}
+.cta-band .btn::after{content:"";position:absolute;inset:-1px;border-radius:inherit;box-shadow:0 0 0 2px var(--tl-ink);opacity:0;z-index:-1;pointer-events:none}
+
+@media (prefers-reduced-motion:no-preference){
+.issuer-ledger.mi-pre{position:relative;border-top-color:transparent}
+.issuer-ledger.mi-pre::before{content:"";position:absolute;left:0;right:0;top:-2px;height:2px;background:var(--tl-yellow);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease-out)}
+.issuer-ledger.mi-pre dl>div{clip-path:inset(0 100% 0 0);transition:clip-path .5s var(--ease-out) calc(var(--i,0)*40ms + .12s)}
+.issuer-ledger.mi-in::before{transform:none}
+.issuer-ledger.mi-in dl>div{clip-path:inset(0)}
+.cta-band.mi-in .btn::after{animation:mi-ring .9s var(--ease-out) .15s 1}
+@keyframes mi-ring{from{opacity:.45;transform:none}to{opacity:0;transform:scale(1.06,1.4)}}
+}

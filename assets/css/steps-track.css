@@ -1,0 +1,26 @@
+/* Steps track: no JS / reduced motion = complete */
+.steps-track-wrap { position: relative; }
+.steps-track { position: absolute; left: 0; top: 0; width: 100%; height: 2px; background: var(--tl-line); pointer-events: none; }
+.steps-track__fill { position: absolute; inset: 0; background: var(--tl-ink); transform-origin: 0 0; }
+.steps-track__dot { position: absolute; left: 0; top: -4px; width: 10px; height: 10px; border-radius: 50%; background: var(--tl-yellow); display: none; will-change: transform; }
+.steps-track-wrap .steps li { border-top-color: transparent; }
+.steps-track-wrap .steps li::before, .steps-track-wrap .steps h3 { transition: color .25s var(--ease-out); }
+.steps-track-wrap .steps li::after { transition: background-color .25s var(--ease-out); }
+
+.steps-track-wrap.is-live .steps-track__dot { display: block; }
+.steps-track-wrap.is-live .steps li::after { background: var(--tl-line); }
+.steps-track-wrap.is-live .steps li::before, .steps-track-wrap.is-live .steps h3 { color: var(--tl-muted); }
+.steps-track-wrap.is-live .steps li.is-passed::after { background: var(--tl-ink); }
+.steps-track-wrap.is-live .steps li.is-passed::before, .steps-track-wrap.is-live .steps li.is-passed h3 { color: var(--tl-ink); }
+
+@media (min-width: 992px) {
+  .steps-track-wrap .steps { grid-template-columns: repeat(5, 1fr); gap: 1.75rem; }
+}
+@media (max-width: 991.98px) {
+  .steps-track-wrap { padding-left: 2rem; }
+  .steps-track-wrap .steps { grid-template-columns: 1fr; }
+  .steps-track-wrap .steps li { border-top: 0; padding-top: 0; }
+  .steps-track-wrap .steps li::after { top: .7rem; left: -2rem; }
+  .steps-track { left: 4px; top: calc(.7rem + 4px); bottom: 0; width: 2px; height: auto; }
+  .steps-track__dot { left: -4px; }
+}
