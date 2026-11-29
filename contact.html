@@ -1,0 +1,73 @@
+---
+layout: default
+title: "Contact Tunessey Labs | Book a Readiness Call"
+description: "Book a readiness call with Tunessey Labs. Tell us which audit your customer needs (SOC 2, ISO 27001, PCI DSS, HITRUST, NIST or ITGC) and when."
+hide_cta: true
+---
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Contact</span>
+    <h1 class="mt-4 mb-4">Book a readiness call</h1>
+    <p class="mb-0">Tell us which audit your customer is asking for and when you need it. We reply within one working day with next steps.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-7">
+        <!-- TODO: connect a form service (e.g. Formspree) or mailto before launch -->
+        <form action="#" method="post" novalidate>
+          <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Work email</label>
+            <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="mb-3">
+            <label for="company" class="form-label">Company</label>
+            <input type="text" class="form-control" id="company" name="company" autocomplete="organization" required>
+          </div>
+          <div class="row g-3 mb-3">
+            <div class="col-sm-6">
+              <label for="framework" class="form-label">Framework needed</label>
+              <select class="form-select" id="framework" name="framework" required>
+                <option value="" selected disabled>Choose one</option>
+                <option>SOC 2</option>
+                <option>ISO 27001</option>
+                <option>PCI DSS</option>
+                <option>HITRUST</option>
+                <option>NIST</option>
+                <option>ITGC</option>
+                <option>Not sure</option>
+              </select>
+            </div>
+            <div class="col-sm-6">
+              <label for="target" class="form-label">Target date</label>
+              <input type="date" class="form-control" id="target" name="target_date">
+            </div>
+          </div>
+          <div class="mb-4">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" name="message" rows="5"></textarea>
+          </div>
+          <button type="submit" class="btn btn-brand btn-lg">Send request</button>
+        </form>
+      </div>
+      <div class="col-lg-5">
+        <div class="signer">
+          <address class="mb-0" style="font-style: normal; line-height: 1.8">
+            <strong>Tunessey Labs</strong><br>
+            434, JMD Megapolis<br>
+            Sector 48, Gurugram – 122018<br>
+            Haryana, India<br>
+            <!-- TODO: contact email before launch -->
+            Email: [CONTACT EMAIL]
+          </address>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

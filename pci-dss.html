@@ -1,0 +1,80 @@
+---
+layout: default
+title: "PCI DSS Gap Assessment & Readiness | Tunessey Labs"
+description: "PCI DSS v4.0 readiness for merchants and service providers: CDE scoping, scope reduction, gap assessment, remediation and SAQ preparation support."
+service: "PCI DSS readiness and gap assessment"
+faqs:
+  - q: "Can Tunessey Labs sign our ROC or AOC?"
+    a: "No. Only a QSA company approved by the PCI Security Standards Council can. We prepare you and work alongside your QSA."
+  - q: "Which SAQ do we need?"
+    a: "It depends on how you take card payments, for example a hosted checkout or your own payment page. We map your payment flows and recommend the type; your acquirer confirms it."
+  - q: "How can we make PCI DSS cheaper to maintain?"
+    a: "Reduce scope. Segmentation, tokenization and hosted payment pages keep card data away from most of your systems."
+  - q: "What changed in PCI DSS v4.0?"
+    a: "v4.0 adds customised validation and targeted risk analyses, and tightens authentication and phishing protection. The future-dated requirements became mandatory after 31 March 2025."
+  - q: "Is PCI DSS a legal requirement in India?"
+    a: "PCI DSS is a card-industry standard, not an Indian law. Card brands and acquiring banks require it through their contracts. RBI rules on payment data apply separately."
+---
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">PCI DSS v4.0 · Merchants · Service providers</span>
+    <h1 class="mt-4 mb-4">PCI DSS readiness: scoping, gap assessment and remediation</h1>
+    <p class="mb-5">Shrink your cardholder data environment, close the gaps and walk into your PCI DSS assessment with evidence ready.</p>
+    <a class="btn btn-brand btn-lg" href="/contact.html">Book a readiness call</a>
+  </div>
+</section>
+
+<section class="section pb-0">
+  <div class="container narrow">
+    <div class="signer">
+      <strong>Who signs your assessment:</strong> Formal PCI DSS assessments, the Report on Compliance (ROC) and its Attestation of Compliance (AOC), are performed by a Qualified Security Assessor (QSA) company approved by the PCI Security Standards Council. Tunessey Labs prepares you and coordinates with the QSA. Self-Assessment Questionnaires (SAQs) are completed and signed by you; we help you prepare them accurately.
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="val-h">
+  <div class="container narrow">
+    <h2 id="val-h" class="h-section mb-4">Which validation do you need?</h2>
+    <div class="table-wrap">
+      <table class="table-tl">
+        <thead><tr><th scope="col">Merchant or provider level</th><th scope="col">Usual validation</th><th scope="col">Who signs</th></tr></thead>
+        <tbody>
+          <tr><td>Level 1 (highest volume, or after a breach)</td><td>Annual on-site assessment and ROC</td><td>A QSA company</td></tr>
+          <tr><td>Lower levels</td><td>Usually an SAQ, sometimes with quarterly ASV scans</td><td>You, sometimes countersigned by a QSA if your bank asks</td></tr>
+          <tr><td>Service providers</td><td>ROC or SAQ D for service providers, depending on level</td><td>A QSA company, or you for SAQ D</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-secondary mt-3 mb-0">Levels and thresholds are set by each card brand and your acquiring bank. Your acquirer confirms which validation applies to you.</p>
+  </div>
+</section>
+
+<section class="section section-wash" aria-labelledby="do-h">
+  <div class="container">
+    <h2 id="do-h" class="h-section mb-5">What we do</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4" data-reveal><div class="card-tl"><span class="rule"></span><h3>Scoping and CDE definition</h3><p>Map where card data is stored, processed and transmitted, and which systems connect to it.</p></div></div>
+      <div class="col-md-6 col-lg-4" data-reveal><div class="card-tl"><span class="rule"></span><h3>Scope reduction</h3><p>Cut the number of in-scope systems through segmentation, hosted payment pages, or tokenization and vaulting services such as Basis Theory, Evervault and VGS.</p></div></div>
+      <div class="col-md-6 col-lg-4" data-reveal><div class="card-tl"><span class="rule"></span><h3>Gap assessment</h3><p>Test your environment against every applicable PCI DSS v4.0 requirement and rank the gaps.</p></div></div>
+      <div class="col-md-6 col-lg-4" data-reveal><div class="card-tl"><span class="rule"></span><h3>Remediation support</h3><p>Policies, targeted risk analyses, logging, access controls and secure configuration across AWS, Google Cloud and Azure.</p></div></div>
+      <div class="col-md-6 col-lg-4" data-reveal><div class="card-tl"><span class="rule"></span><h3>SAQ preparation support</h3><p>Pick the right SAQ type and prepare evidence for each answer before you sign.</p></div></div>
+      <div class="col-md-6 col-lg-4" data-reveal><div class="card-tl"><span class="rule"></span><h3>QSA coordination</h3><p>Help you choose a QSA and manage evidence requests during the ROC.</p></div></div>
+      <div class="col-md-6 col-lg-4" data-reveal><div class="card-tl"><span class="rule"></span><h3>PCI DSS v4.0 and cloud workshops</h3><p>Short sessions for engineering and compliance teams on what changed in v4.0.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="get-h">
+  <div class="container narrow">
+    <h2 id="get-h" class="h-section mb-4">What you receive</h2>
+    <ul class="chips">
+      <li>CDE data-flow diagram and scope statement</li>
+      <li>Scope-reduction options paper</li>
+      <li>Gap assessment report with a prioritised remediation plan</li>
+      <li>Targeted risk analysis templates</li>
+      <li>Policy set</li>
+      <li>SAQ evidence pack or ROC readiness checklist</li>
+    </ul>
+    <p class="mt-4 mb-0"><strong>Related:</strong> <a href="/soc-readiness.html">SOC 2</a> · <a href="/iso-27001.html">ISO 27001</a> · <a href="/nist.html">NIST</a></p>
+  </div>
+</section>

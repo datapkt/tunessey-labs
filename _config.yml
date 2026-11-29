@@ -1,0 +1,15 @@
+title: Tunessey Labs
+url: "https://tunesseylabs.com"
+baseurl: ""
+description: Compliance readiness for SOC 2, ISO 27001, PCI DSS, HITRUST, NIST and ITGC.
+lang: en-IN
+markdown: kramdown
+permalink: pretty
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - .gitignore
+  - node_modules
+  - tools
+  - _bmad
+  - _bmad-output
