@@ -1,0 +1,161 @@
+---
+layout: default
+styles: [illustrations.css]
+title: "HIPAA and HITRUST for Indian Health-Tech | Tunessey Labs"
+description: "Readiness for Indian health-tech, RCM and medical coding BPOs serving the US: HIPAA business associate duties, HITRUST e1/i1/r2, SOC 2, DPDPA and ABDM."
+faqs:
+  - q: "Is an Indian medical billing or coding company a HIPAA business associate?"
+    a: "Usually, yes. HHS lists claims processing, billing and data analysis among the functions that make a vendor a business associate, and a subcontractor that handles PHI for a business associate is itself one."
+  - q: "Is there a HIPAA certification we can get?"
+    a: "No. HIPAA is a US law, not a certification scheme. Buyers ask for HITRUST certification, a SOC 2 report, or both, as evidence that your controls protect PHI."
+  - q: "Should we get HITRUST or SOC 2?"
+    a: "Ask the customer. US hospitals and payers often name HITRUST; health-tech software buyers often accept SOC 2. Many firms end up with both, built on one control set."
+  - q: "Which HITRUST assessment should we start with?"
+    a: "If your contract does not name one, e1 is the quickest route: 43 foundational controls, certified for one year. Its requirements sit inside the i1, which sits inside the r2, so the work carries forward."
+  - q: "How fast must we report a breach to our US client?"
+    a: "HIPAA allows a business associate up to 60 days from discovery to notify the covered entity, without unreasonable delay. Your business associate agreement may set a shorter deadline, and that is the one to plan for."
+  - q: "Does the DPDP Act apply to US patient data we process in India?"
+    a: "Mostly not. Section 17(1)(d) exempts much of the processing of data about people outside India under a contract with a person outside India, but the security safeguards duty in section 8(5) still applies. Ask counsel how this fits your contracts."
+  - q: "Do we need to integrate with ABDM?"
+    a: "Only if you serve the Indian health system and choose to connect to it. If you do, data sharing on the ABDM network is consent-based and follows the National Health Authority's Health Data Management Policy."
+  - q: "Can Tunessey Labs certify us for HITRUST or issue our SOC 2?"
+    a: "No. HITRUST issues certification after a validated assessment by an Authorized External Assessor, and a licensed CPA firm issues a SOC 2 report. We get you ready for both."
+---
+<section class="page-hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-8">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/industries/">Industries</a><span aria-hidden="true">/</span><span aria-current="page">Health-tech</span></nav>
+    <h1 class="mt-4 mb-4">HIPAA, HITRUST and SOC 2 readiness for Indian health-tech and RCM firms</h1>
+    <p class="mb-5">Your US client signs a business associate agreement and then asks for proof. We help health-tech platforms, revenue cycle management firms and medical billing and coding BPOs build that proof, and meet Indian rules for Indian patient data.</p>
+    <a class="btn btn-brand btn-lg" href="/contact.html">Book a readiness call</a>
+      </div>
+      <div class="col-lg-4"><img class="hero-illus" src="/assets/img/illustrations/healthtech.svg" alt="" width="240" height="160"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section pb-0">
+  <div class="container narrow">
+    <div class="signer">
+      <strong>Who certifies and who reports</strong>
+      <p class="mb-0 mt-2">HITRUST issues certification after a validated assessment by an Authorized HITRUST External Assessor. SOC 2 reports are issued by licensed CPA firms. HIPAA has no certificate at all. Tunessey Labs prepares your controls and evidence and supports your assessor or auditor.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <article class="prose">
+      <p>If your team in India codes charts, processes claims, works denials or hosts a clinical platform for a US hospital, payer or physician group, you are almost certainly a HIPAA business associate or a subcontractor of one. HIPAA itself does not certify anyone, so your client will ask for evidence, usually a HITRUST certification, a SOC 2 report or both. If you also handle Indian patients' data, the DPDP Act applies in full, and ABDM rules apply if you connect to the national health network.</p>
+
+      <nav class="toc" aria-label="On this page">
+        <strong>On this page</strong>
+        <ol>
+          <li><a href="#ba">Why you are a business associate</a></li>
+          <li><a href="#evidence">HITRUST, SOC 2 or both</a></li>
+          <li><a href="#delivery">Controls that matter in a delivery centre</a></li>
+          <li><a href="#rules">The rules that apply, and how readiness helps</a></li>
+          <li><a href="#india">Indian patient data: DPDPA and ABDM</a></li>
+          <li><a href="#clocks">One incident, several clocks</a></li>
+          <li><a href="#approach">What we do</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="ba">Why you are a business associate</h2>
+      <p>HIPAA applies to covered entities, such as US health plans and providers, and to their business associates. The US Department of Health and Human Services describes a business associate as a person or organisation that performs functions for a covered entity involving protected health information (PHI), and lists claims processing or administration, data analysis, billing and practice management as examples. Any subcontractor that creates, receives, maintains or transmits PHI on behalf of a business associate is itself a business associate.</p>
+      <p>That chain matters in Indian outsourcing. Many Indian RCM and coding firms do not contract with the hospital directly; they work for a US billing company that does. You are still a business associate, one level down, and you need a business associate agreement (BAA) with the company above you before you receive PHI.</p>
+      <p>Three consequences follow:</p>
+      <ul>
+        <li><strong>Direct liability.</strong> HHS states that business associates are directly liable for complying with certain provisions of the HIPAA Rules, not only through the contract.</li>
+        <li><strong>Security Rule standards.</strong> Your BAA must require you to comply with the applicable Security Rule standards and to report security incidents, including breaches of unsecured PHI.</li>
+        <li><strong>Breach notice.</strong> After a breach of unsecured PHI, a business associate must notify the covered entity without unreasonable delay and no later than 60 days from discovery, identifying each affected individual where possible.</li>
+      </ul>
+
+      <h2 id="evidence">HITRUST, SOC 2 or both</h2>
+      <p>Your customer decides what counts as evidence, so start with their contract or vendor form. The table shows what each option gives you.</p>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Option</th><th scope="col">What it is</th><th scope="col">Validity</th><th scope="col">When it fits</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>HITRUST e1</strong></td><td>43 foundational security controls</td><td>1 year</td><td>Smaller or newer firms, or when the customer has not named a tier</td></tr>
+            <tr><td><strong>HITRUST i1</strong></td><td>182 control requirements</td><td>1 year</td><td>Firms with an established programme, or contracts that name i1</td></tr>
+            <tr><td><strong>HITRUST r2</strong></td><td>The largest set, tailored to your risk profile and chosen sources such as HIPAA</td><td>2 years, with a required interim assessment</td><td>Large health systems and payers with strict vendor requirements</td></tr>
+            <tr><td><strong>SOC 2</strong></td><td>A CPA firm's report on controls against the Trust Services Criteria</td><td>Type II covers a past period, usually renewed yearly</td><td>Health-tech software sold to providers and US technology buyers</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The HITRUST tiers nest: all e1 requirements are in the i1, and all i1 requirements are in the r2 baseline. Starting with e1 does not waste work if a customer later asks for r2. Our <a href="/hitrust.html">HITRUST readiness page</a> covers timelines, and <a href="/soc-readiness.html">SOC readiness</a> covers the SOC 2 side, including <a href="/guides/soc-2-type-1-vs-type-2.html">Type 1 vs Type 2</a>.</p>
+
+      <h2 id="delivery">Controls that matter in a delivery centre</h2>
+      <p>For a BPO, the hard part of HITRUST or SOC 2 is not the policy set. It is proving that hundreds of people working on client systems cannot take PHI out. Assessors and client auditors look closely at:</p>
+      <ul>
+        <li><strong>Access path.</strong> Work done through VDI or the client's own systems, with no local storage of PHI on endpoints.</li>
+        <li><strong>Endpoint lockdown.</strong> USB storage blocked, printing restricted, screen capture and personal email blocked, phones kept out of production floors where the client requires it.</li>
+        <li><strong>Joiners and leavers.</strong> Background checks, HIPAA training before access, same-day removal of access on exit, and quarterly access reviews per client.</li>
+        <li><strong>Minimum necessary.</strong> Each team sees only the client and data fields its process needs.</li>
+        <li><strong>Client-imposed location rules.</strong> Many US clients limit where PHI may be stored and who may reach it from India. Write those limits into your assessment scope so the report reflects them.</li>
+        <li><strong>Monitoring.</strong> Logs that show who touched which record, kept long enough to meet every rule that applies, including CERT-In's 180 days in India.</li>
+      </ul>
+
+      <h2 id="rules">The rules that apply, and how readiness helps</h2>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Rule</th><th scope="col">Applies when</th><th scope="col">What it asks</th><th scope="col">How readiness helps</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>HIPAA</strong> (US HHS)</td><td>You handle PHI for a US covered entity or its business associate</td><td>BAA; Security Rule safeguards; breach notice to the covered entity within 60 days of discovery</td><td>BAA obligations mapped to controls; incident runbook; evidence of safeguards</td></tr>
+            <tr><td><strong>HITRUST</strong></td><td>Your customer asks for e1, i1 or r2</td><td>Validated assessment by an Authorized External Assessor, submitted to HITRUST</td><td>Tier choice, gap analysis, remediation, MyCSF evidence ready for the assessor</td></tr>
+            <tr><td><strong>SOC 2</strong> (AICPA)</td><td>Your customer asks for an attestation report</td><td>CPA firm's examination against the Trust Services Criteria</td><td>Shared control set with HITRUST; system description; audit coordination</td></tr>
+            <tr><td><strong>DPDP Act 2023 and Rules 2025</strong></td><td>You process Indian patients' or staff data; foreign client data is largely exempt under section 17(1)(d) except security safeguards</td><td>Notice, consent, safeguards, breach report to the Board within 72 hours, retention; main duties from 13 May 2027</td><td>Data inventory separating Indian and foreign data; DPDPA gap assessment</td></tr>
+            <tr><td><strong>CERT-In Directions</strong>, 28 April 2022</td><td>You are a body corporate or service provider in India</td><td>Report listed incidents within 6 hours; keep ICT logs for 180 days within India</td><td>Logging and reporting procedure alongside HIPAA notice</td></tr>
+            <tr><td><strong>ABDM</strong> (National Health Authority)</td><td>You connect to the ABDM network as a health information provider or user</td><td>Consent-based sharing under the Health Data Management Policy; a security audit before going live from the sandbox</td><td>Consent and access controls documented; audit preparation</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="india">Indian patient data: DPDPA and ABDM</h2>
+      <p>Many Indian health-tech companies serve both markets: US clients through a BPO or software line, and Indian hospitals, clinics or patients directly. The DPDP Act treats these very differently. US patient data processed under a contract with a US company falls largely under the section 17(1)(d) exemption, though the section 8(5) duty to take reasonable security safeguards still applies. Indian patients' data is fully in scope: you need a notice and a lawful basis, security safeguards, breach intimation to the Data Protection Board and affected patients, retention limits and a way to handle rights requests. The main obligations apply from 13 May 2027, and failing to take reasonable security safeguards can draw a penalty of up to ₹250 crore. Unlike the GDPR, the Act does not create a separate class of sensitive data, so health data gets the same legal duties as other personal data; your security controls should still treat it as your most sensitive category.</p>
+      <p>The Ayushman Bharat Digital Mission, launched on 27 September 2021, is relevant only if you connect to the national digital health network as a health information provider or user. If you do, data moves between participants only with the patient's consent, under the National Health Authority's Health Data Management Policy, which sets minimum privacy and data protection standards. ABDM's sandbox guidelines make a security audit a mandatory step before production. Check the current integration process with ABDM before you plan, because the details change.</p>
+      <p>More on the Act in our <a href="/dpdpa.html">DPDPA service</a> and <a href="/guides/dpdpa-vs-gdpr.html">DPDPA vs GDPR</a>.</p>
+
+      <h2 id="clocks">One incident, several clocks</h2>
+      <p>A single security incident at an Indian RCM firm can start a CERT-In report within 6 hours, a notice to your US client under your BAA (HIPAA's outer limit is 60 days; your BAA may set a shorter one), and, where Indian patients are affected and from 13 May 2027, a detailed report to the Data Protection Board within 72 hours. Build one runbook that names who decides, who notifies whom, and by when. Then run a tabletop exercise, because HITRUST and SOC 2 assessors will ask for evidence that you tested it.</p>
+
+      <h2 id="approach">What we do</h2>
+      <ol>
+        <li><strong>Scoping.</strong> Find where PHI and Indian patient data live and flow, across delivery centres, VDI, client systems and your own platforms.</li>
+        <li><strong>Evidence choice.</strong> Read your contracts and BAAs, and recommend HITRUST tier, SOC 2 or both.</li>
+        <li><strong>Gap analysis and remediation</strong> on one control set mapped to HITRUST, SOC 2, HIPAA Security Rule obligations, DPDP Rules and CERT-In.</li>
+        <li><strong>Delivery-centre controls</strong> designed with your operations and IT teams, not only on paper.</li>
+        <li><strong>Assessor support</strong> through to submission to HITRUST or your CPA firm's report.</li>
+      </ol>
+      <p>Fees: HITRUST readiness {% include price.html key="hitrust" %}; SOC 2 Type II readiness {% include price.html key="soc2_type2" %}; DPDPA gap assessment {% include price.html key="dpdpa_gap" %}. External Assessor, HITRUST and CPA firm fees are paid to them directly.</p>
+      <p class="mb-0"><strong>Related:</strong> <a href="/hitrust.html">HITRUST</a> · <a href="/soc-readiness.html">SOC readiness</a> · <a href="/iso-27001.html">ISO 27001</a> · <a href="/dpdpa.html">DPDPA</a> · <a href="/guides/who-can-sign-a-soc-2-report.html">Who can sign a SOC 2 report</a> · <a href="/guides/soc-2-cost-india.html">SOC 2 cost in India</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="section pt-0">
+  <div class="container narrow">
+    <section class="sources" aria-labelledby="src-h">
+      <h2 id="src-h" class="h5">Sources</h2>
+      <ul>
+        <li>US HHS, <a href="https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html">Business associates</a></li>
+        <li>US HHS, <a href="https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html">Breach Notification Rule</a> (45 CFR 164.400–414)</li>
+        <li>HITRUST, <a href="https://hitrustalliance.net/assessment-and-certifications">Assessments and certifications</a></li>
+        <li>HITRUST, <a href="https://www.manula.com/manuals/hitrust/hitrust-assessment-handbook/1/en/topic/assessment-types">Assessment Handbook: assessment types</a></li>
+        <li>AICPA &amp; CIMA, <a href="https://www.aicpa-cima.com/resources/article/2017-trust-services-criteria-with-revised-points-of-focus-2022">2017 Trust Services Criteria (with revised points of focus, 2022)</a></li>
+        <li>India Code, <a href="https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf">Digital Personal Data Protection Act, 2023</a>, sections 2, 8 and 17</li>
+        <li>PIB, <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf">Digital Personal Data Protection Rules, 2025</a> and <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2336151">Consent Manager Registration Framework comes into effect</a>, 14 November 2026</li>
+        <li>DSCI, <a href="https://www.dsci.in/files/content/knowledge-centre/2025/Insight-Brief-on-DPDP-Rules.pdf">Insight brief on the DPDP Rules</a> (Rule 7)</li>
+        <li>CERT-In, <a href="https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf">Directions under section 70B(6) of the IT Act, 28 April 2022</a></li>
+        <li>ABDM, <a href="https://abdm.gov.in/">Ayushman Bharat Digital Mission</a> and <a href="https://abdm.gov.in:8081/uploads/sandbox_guidelines_b39bcce23e.pdf">Sandbox guidelines</a></li>
+        <li>PIB, <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=1942715">Ministry of Health and Family Welfare on ABDM data privacy and the Health Data Management Policy</a></li>
+      </ul>
+    </section>
+  </div>
+</section>

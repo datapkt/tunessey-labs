@@ -21,6 +21,7 @@
               <li><a class="dropdown-item" href="/dpdpa.html">DPDPA</a></li>
             </ul>
           </li>
+          <li class="nav-item"><a class="nav-link" href="/industries/"{% if page.url contains '/industries/' %} aria-current="page"{% endif %}>Industries</a></li>
           <li class="nav-item"><a class="nav-link" href="/guides/"{% if page.url contains '/guides/' or page.url contains '/resources/' %} aria-current="page"{% endif %}>Guides</a></li>
           <li class="nav-item"><a class="nav-link" href="/platforms.html"{% if page.url == '/platforms.html' %} aria-current="page"{% endif %}>Platforms</a></li>
           <li class="nav-item"><a class="nav-link" href="/about.html"{% if page.url == '/about.html' %} aria-current="page"{% endif %}>About</a></li>

@@ -1,0 +1,149 @@
+---
+layout: default
+styles: [illustrations.css]
+title: "Fintech Compliance: RBI, SEBI CSCRF, PCI DSS | Tunessey Labs"
+description: "Compliance readiness for Indian payments, lending and broking firms: PCI DSS, RBI outsourcing and cyber directions, card storage, SEBI CSCRF and ISO 27001."
+faqs:
+  - q: "Is the RBI Master Direction on IT outsourcing of 2023 still in force?"
+    a: "Its rules carry on, but not under that name. On 28 November 2025 RBI moved them, as-is, into entity-wise Managing Risks in Outsourcing Directions, 2025, such as the one for NBFCs."
+  - q: "What replaced the RBI IT Governance Master Direction of November 2023?"
+    a: "On 31 July 2026 RBI issued entity-wise Cybersecurity, Technology: Risk, Resilience and Assurance Framework Directions, 2026, for commercial banks, NBFCs and others, which repeal the earlier IT governance instructions for those entities."
+  - q: "Can a SOC 2 report or ISO 27001 certificate replace our bank client's audit of us?"
+    a: "It can, if the bank decides so. RBI's outsourcing directions let regulated entities rely on globally recognised third-party certifications instead of their own audits, depending on their risk assessment, but the choice is theirs."
+  - q: "Is PCI DSS mandatory for payment aggregators in India?"
+    a: "Yes. RBI's Master Direction on Regulation of Payment Aggregators of 15 September 2025 requires PAs to follow PCI DSS and PCI SSF, submit the AOC and ROC to their IT committee, and check merchants' PCI DSS status at onboarding."
+  - q: "Can our app store customers' card numbers?"
+    a: "No. Since 1 October 2022, entities in the card payment chain other than card issuers and card networks may not store actual card data; card-on-file payments run on tokens."
+  - q: "Does SEBI CSCRF require ISO 27001?"
+    a: "For market infrastructure institutions and Qualified REs, yes. Other categories are not required to certify, though ISO 27001 controls cover much of what CSCRF asks."
+  - q: "Can Tunessey Labs do our CERT-In audit or PCI ROC?"
+    a: "No. CSCRF and payment aggregator audits must be done by CERT-In empanelled auditors, and a ROC by a PCI SSC-qualified QSA. We prepare you for them and coordinate the evidence."
+  - q: "Do we still need DPDPA work if we follow RBI rules?"
+    a: "Yes. RBI rules cover security and outsourcing; the DPDP Act adds notice, consent, rights, retention and breach intimation to the Data Protection Board. The security controls overlap and can be built once."
+---
+<section class="page-hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-8">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/industries/">Industries</a><span aria-hidden="true">/</span><span aria-current="page">Fintech</span></nav>
+    <h1 class="mt-4 mb-4">Compliance readiness for Indian fintech: payments, lending and broking</h1>
+    <p class="mb-5">RBI and SEBI rules are binding, card-network rules are contractual, and your bank partners add their own. We map them to one control set and get you ready for the auditors each one names.</p>
+    <a class="btn btn-brand btn-lg" href="/contact.html">Book a readiness call</a>
+      </div>
+      <div class="col-lg-4"><img class="hero-illus" src="/assets/img/illustrations/fintech.svg" alt="" width="240" height="160"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section pb-0">
+  <div class="container narrow">
+    <div class="signer">
+      <strong>Who audits what</strong>
+      <p class="mb-0 mt-2">PCI DSS Reports on Compliance are completed by QSA companies qualified by the PCI Security Standards Council. RBI's payment aggregator audits and SEBI CSCRF audits are done by CERT-In empanelled auditors. ISO 27001 certificates come from accredited certification bodies. Tunessey Labs is none of these: we do the readiness work and coordinate with them.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <article class="prose">
+      <p>An Indian fintech's compliance load depends on what it is licensed for and who it serves. A payment aggregator lives under RBI's PA directions and PCI DSS. A lending app partners with banks and NBFCs that must meet RBI's outsourcing and digital lending rules, and pass those duties on. A broker or wealth platform falls under SEBI's Cybersecurity and Cyber Resilience Framework. All three sit under CERT-In's directions and the DPDP Act. Most of the controls overlap, so readiness work done once can serve several regulators.</p>
+
+      <nav class="toc" aria-label="On this page">
+        <strong>On this page</strong>
+        <ol>
+          <li><a href="#changed">RBI's rules changed shape in 2025 and 2026</a></li>
+          <li><a href="#map">Regulator, obligation, and how readiness helps</a></li>
+          <li><a href="#payments">Payments: PCI DSS, tokenisation and PA rules</a></li>
+          <li><a href="#lending">Lending and vendors to banks and NBFCs</a></li>
+          <li><a href="#broking">Wealth and broking: SEBI CSCRF</a></li>
+          <li><a href="#approach">What we do for fintech teams</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="changed">RBI's rules changed shape in 2025 and 2026</h2>
+      <p>Many compliance checklists still cite two 2023 RBI Master Directions: Outsourcing of Information Technology Services (10 April 2023) and IT Governance, Risk, Controls and Assurance Practices (7 November 2023). Both have since been reorganised:</p>
+      <ul>
+        <li><strong>28 November 2025.</strong> RBI issued 238 consolidated Master Directions, organised by type of regulated entity, and withdrew 9,445 circulars. RBI said the existing instructions were carried over as-is. The IT outsourcing rules now sit in entity-wise "Managing Risks in Outsourcing" Directions, 2025; the NBFC version, for example, repeals the earlier outsourcing instructions for NBFCs.</li>
+        <li><strong>31 July 2026.</strong> RBI issued entity-wise "Cybersecurity, Technology: Risk, Resilience and Assurance Framework" Directions, 2026, for commercial banks, NBFCs, All India Financial Institutions and others, effective immediately. They repeal the existing IT governance and cyber security instructions for those entities.</li>
+      </ul>
+      <p>The substance a vendor feels has not softened. If your bank or NBFC client's vendor form still quotes the 2023 paragraph numbers, the obligations are the same; the citation is just out of date.</p>
+
+      <h2 id="map">Regulator, obligation, and how readiness helps</h2>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Regulator and rule</th><th scope="col">Obligation</th><th scope="col">How readiness helps</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>RBI</strong>, Managing Risks in Outsourcing Directions, 2025 (NBFC version: Middle Layer and above for the IT chapter)</td><td>Audit rights over IT service providers and their sub-contractors; regular, risk-based audits; incidents reported to RBI within 6 hours of the service provider detecting them; data stored only in India where rules require it</td><td>Contract-ready controls, an incident runbook with the 6-hour chain, and evidence your client's auditors can test</td></tr>
+            <tr><td><strong>RBI</strong>, Cybersecurity, Technology: Risk, Resilience and Assurance Framework Directions, 2026</td><td>For banks, and for NBFCs in the Middle Layer and above: VA at least every six months and PT at least every 12 months for critical and customer-facing DMZ systems; cyber incidents to RBI within six hours on the DAKSH platform; vendor certificates that applications are free of known vulnerabilities and malware</td><td>VA/PT programme design and tracking, incident reporting procedure, secure development evidence for vendors</td></tr>
+            <tr><td><strong>RBI</strong>, Master Direction on Regulation of Payment Aggregators, 15 September 2025</td><td>PCI DSS and PCI SSF; AOC and ROC submitted to the IT committee; merchant PCI DSS checks at onboarding; no card credentials on merchant-accessible servers; annual audit by CERT-In empanelled auditors</td><td>PCI DSS scoping and gap closure before the QSA; merchant onboarding checks; audit evidence pack</td></tr>
+            <tr><td><strong>RBI</strong>, Restriction on Storage of Actual Card Data, 28 July 2022</td><td>No entity in the card chain other than issuers and networks may store card-on-file data; existing data purged by 1 October 2022</td><td>Data discovery to prove no card data is stored, and tokenisation flows that shrink PCI scope</td></tr>
+            <tr><td><strong>RBI</strong>, Digital Lending Directions, 8 May 2025</td><td>All data stored only on servers in India; data processed abroad deleted and brought back within 24 hours; lending service providers keep only basic minimal data</td><td>Data flow mapping and storage location evidence for your lender partners</td></tr>
+            <tr><td><strong>SEBI</strong>, CSCRF, circular of 20 August 2024</td><td>Category-based controls; ISO 27001 for MIIs and Qualified REs; audits by CERT-In empanelled auditors; SOC monitoring; RE solely accountable for third parties; regulatory data kept within India</td><td>Category check, ISO 27001 readiness, gap assessment against CSCRF, audit preparation</td></tr>
+            <tr><td><strong>CERT-In</strong>, Directions of 28 April 2022</td><td>Report listed incidents within 6 hours; keep ICT logs for 180 days within India; sync clocks to NIC or NPL</td><td>Logging architecture and retention evidence; one runbook for RBI, SEBI and CERT-In clocks</td></tr>
+            <tr><td><strong>MeitY</strong>, DPDP Act 2023 and Rules 2025</td><td>Notice, consent, security safeguards, breach intimation to the Board within 72 hours, retention, rights; main duties from 13 May 2027</td><td>Personal data inventory and DPDPA gap assessment on the same control set</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="payments">Payments: PCI DSS, tokenisation and PA rules</h2>
+      <p>For payment aggregators, PCI DSS is not just a card-network contract term. RBI's PA Master Direction, which covers online, physical and cross-border aggregators, names PCI DSS and PCI SSF, requires the AOC and ROC to go to the PA's IT committee, and makes the PA responsible for checking merchants' PCI DSS status at onboarding. PAs must also follow RBI's April 2018 rules on storing payment system data and have an annual system and cyber security audit by CERT-In empanelled auditors.</p>
+      <p>The card storage restriction is your best tool for keeping PCI scope small. Since 1 October 2022 only card issuers and card networks may store actual card data; merchants and PAs use tokens instead. For guest checkout, the merchant or PA involved in settlement may keep card data until settlement, up to T+4 days, and only for settlement. The systems that receive card data before tokenisation or during that window stay in scope, so map them precisely.</p>
+      <p>PCI DSS v4.0.1 is the only version you can be assessed against now, and its future-dated requirements, including the payment page script controls in 6.4.3 and 11.6.1, have applied since 31 March 2025. More on levels, SAQs and QSAs on our <a href="/pci-dss.html">PCI DSS readiness page</a>.</p>
+
+      <h2 id="lending">Lending and vendors to banks and NBFCs</h2>
+      <p>If you are a lending service provider, a loan management platform or any IT vendor to a bank or NBFC, RBI's rules reach you through your client's contract. Under the NBFC outsourcing directions, the contract must give the NBFC the right to audit you, including through external auditors, and the IT chapter applies to NBFCs in the Middle Layer and above. You must report cyber incidents to your client without undue delay so that it can tell RBI within six hours of your detection. Data must be stored only in India where existing rules require it.</p>
+      <p>There is one point that matters for your evidence strategy. The directions let the NBFC, depending on its risk assessment, rely on globally recognised third-party certifications instead of auditing you itself, though it stays responsible for assurance over your data security controls. A current ISO 27001 certificate or SOC 2 report can save you repeated client audits, but whether it is accepted is the client's decision. Ask early.</p>
+      <p>Digital lending adds data rules of its own. The Digital Lending Directions of 8 May 2025 require all data to be stored on servers in India, any data processed abroad to be deleted there and brought back within 24 hours, and lending service providers to hold only basic minimal personal data. Data collection must be need-based, and lending apps are told to keep away from phone resources such as files and media, contact lists and call logs.</p>
+
+      <h2 id="broking">Wealth and broking: SEBI CSCRF</h2>
+      <p>SEBI's Cybersecurity and Cyber Resilience Framework (circular SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113, 20 August 2024) sorts regulated entities into five categories: market infrastructure institutions, Qualified REs, mid-size REs, small-size REs and self-certification REs. What follows from that:</p>
+      <ul>
+        <li><strong>ISO 27001</strong> certification is mandatory for MIIs and Qualified REs.</li>
+        <li><strong>Cyber audits</strong> must be done by CERT-In empanelled IS auditing organisations, at least twice a year for MIIs and Qualified REs and at least once a year for most others. Self-certification REs need only a VAPT audit.</li>
+        <li><strong>Security monitoring</strong> through a Security Operations Centre is required; small-size and self-certification REs are onboarded to the Market SOC set up by NSE and BSE.</li>
+        <li><strong>Third parties.</strong> REs are solely accountable for all aspects of third-party services, so SaaS and IT vendors to brokers and fund managers should expect CSCRF terms in their contracts.</li>
+        <li><strong>Data location.</strong> Regulatory data must be stored within India.</li>
+      </ul>
+      <p>The original compliance dates were 1 January and 1 April 2025. SEBI later extended them; its circular of 30 June 2025 moved the deadline to 31 August 2025 for all REs other than MIIs, KRAs and Qualified RTAs. If you are not yet compliant, you are late, and your next cyber audit will show it.</p>
+
+      <h2 id="approach">What we do for fintech teams</h2>
+      <ol>
+        <li><strong>Regulatory map.</strong> Which RBI, SEBI, CERT-In and DPDPA duties apply to your licence and your clients' licences, with the current instrument names.</li>
+        <li><strong>Gap assessment</strong> against PCI DSS v4.0.1, ISO 27001 and the relevant RBI or SEBI controls, ranked by audit date and risk.</li>
+        <li><strong>Scope reduction</strong> through tokenisation, hosted payment pages and segmentation.</li>
+        <li><strong>Remediation</strong> of policies, VA/PT tracking, logging, incident runbooks with the 6-hour clocks, vendor management.</li>
+        <li><strong>Audit preparation</strong> for your QSA, CERT-In empanelled auditor or certification body, and evidence packs for bank partners' vendor reviews.</li>
+      </ol>
+      <p>Fees: PCI DSS readiness {% include price.html key="pci_dss" %}; ISO 27001 readiness {% include price.html key="iso27001" %}; SOC 2 Type II readiness {% include price.html key="soc2_type2" %}. Assessor and auditor fees are paid to them directly.</p>
+      <p class="mb-0"><strong>Related:</strong> <a href="/pci-dss.html">PCI DSS</a> · <a href="/iso-27001.html">ISO 27001</a> · <a href="/soc-readiness.html">SOC readiness</a> · <a href="/itgc.html">ITGC</a> · <a href="/dpdpa.html">DPDPA</a> · <a href="/guides/iso-27001-cost-india.html">ISO 27001 cost in India</a> · <a href="/guides/dpdp-rules-checklist.html">DPDP Rules 2025 checklist</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="section pt-0">
+  <div class="container narrow">
+    <section class="sources" aria-labelledby="src-h">
+      <h2 id="src-h" class="h5">Sources</h2>
+      <ul>
+        <li>RBI, <a href="https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61705">Press release on consolidated Master Directions</a>, 28 November 2025</li>
+        <li>RBI, <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12486&amp;Mode=0">Master Direction on Outsourcing of Information Technology Services</a>, 10 April 2023</li>
+        <li>RBI, <a href="https://rbi.org.in/scripts/NotificationUser.aspx?Id=12941&amp;Mode=0">Reserve Bank of India (Non-Banking Financial Companies – Managing Risks in Outsourcing) Directions, 2025</a>, 28 November 2025</li>
+        <li>RBI, <a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12562">Master Direction on IT Governance, Risk, Controls and Assurance Practices</a>, 7 November 2023</li>
+        <li>RBI, <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13643">Commercial Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework Directions, 2026</a>, 31 July 2026</li>
+        <li>RBI, <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13592">Non-Banking Financial Companies – Cybersecurity, Technology: Risk, Resilience and Assurance Framework Directions, 2026</a>, 31 July 2026</li>
+        <li>RBI, <a href="https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12896&amp;Mode=0">Master Direction on Regulation of Payment Aggregator (PA)</a>, 15 September 2025, as updated</li>
+        <li>RBI, <a href="https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12363">Restriction on Storage of Actual Card Data (Card-on-File)</a>, 28 July 2022</li>
+        <li>RBI, <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848">Reserve Bank of India (Digital Lending) Directions, 2025</a>, 8 May 2025</li>
+        <li>SEBI, <a href="https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html">Cybersecurity and Cyber Resilience Framework for SEBI Regulated Entities</a>, 20 August 2024</li>
+        <li>SEBI circular SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2025/96 of 30 June 2025 on the CSCRF extension, <a href="https://www.msei.in/SX-Content/Circulars/2025/July/Circular-17462.pdf">as circulated by MSE</a></li>
+        <li>PCI SSC blog, <a href="https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1">Just published: PCI DSS v4.0.1</a> and <a href="https://blog.pcisecuritystandards.org/now-is-the-time-for-organizations-to-adopt-the-future-dated-requirements-of-pci-dss-v4-x">future-dated requirements of PCI DSS v4.x</a></li>
+        <li>CERT-In, <a href="https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf">Directions under section 70B(6) of the IT Act, 28 April 2022</a></li>
+        <li>PIB, <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2336151">Consent Manager Registration Framework comes into effect</a>, 14 November 2026 (main obligations from 13 May 2027)</li>
+        <li>DSCI, <a href="https://www.dsci.in/files/content/knowledge-centre/2025/Insight-Brief-on-DPDP-Rules.pdf">Insight brief on the DPDP Rules</a> (Rule 7)</li>
+      </ul>
+    </section>
+  </div>
+</section>

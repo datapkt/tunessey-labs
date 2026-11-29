@@ -243,3 +243,6 @@ a.card-tl:active { transform: scale(.99); }
   .tick li { break-inside: avoid; }
   a { color: inherit; text-decoration: none; }
 }
+.diagram { margin: 2rem 0 2.5rem; }
+.diagram img { display: block; width: 100%; height: auto; border: 1px solid var(--tl-line); border-radius: .375rem; background: #fff; padding: .75rem; }
+.diagram figcaption { font-size: .95rem; color: var(--tl-muted); margin-top: .6rem; }

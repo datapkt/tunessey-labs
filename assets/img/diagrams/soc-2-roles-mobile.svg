@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640" font-family="Inter, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Who does what in a SOC 2: your company, Tunessey Labs, the CPA firm, the report and your customer</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2E3338"/></marker></defs>
+<rect width="360" height="640" fill="#fff"/>
+<g fill="#fff" stroke="#2E3338" stroke-width="1.5">
+<rect x="20" y="10" width="320" height="86" rx="8"/>
+<rect x="20" y="126" width="320" height="86" rx="8"/>
+<rect x="20" y="242" width="320" height="86" rx="8" fill="#FFFBE6" stroke="#F5C808" stroke-width="2.5"/>
+<rect x="20" y="358" width="320" height="86" rx="8"/>
+<rect x="20" y="474" width="320" height="86" rx="8"/>
+</g>
+<g stroke="#2E3338" stroke-width="1.5" marker-end="url(#a)"><path d="M180 99v24"/><path d="M180 215v24"/><path d="M180 331v24"/><path d="M180 447v24"/></g>
+<g font-size="16" font-weight="700" fill="#2E3338">
+<text x="36" y="36">Your company</text>
+<text x="36" y="152">Tunessey Labs</text>
+<text x="36" y="268">CPA firm</text>
+<text x="36" y="384">SOC 2 report</text>
+<text x="36" y="500">Your customer</text>
+</g>
+<g font-size="14" fill="#50565C">
+<text x="36" y="57">Responsible party</text>
+<text x="36" y="173">Readiness firm</text>
+<text x="36" y="289">Service auditor, licensed in a US state</text>
+<text x="36" y="405">Attestation</text>
+<text x="36" y="521">Report user</text>
+</g>
+<g font-size="14" fill="#2E3338">
+<text x="36" y="81">Owns and runs the controls</text>
+<text x="36" y="197">Prepares you, coordinates the audit</text>
+<text x="36" y="313">Tests controls, signs the report</text>
+<text x="36" y="429">An opinion, not a certificate</text>
+<text x="36" y="545">Reads it under NDA</text>
+</g>
+<g font-size="14" fill="#50565C" text-anchor="middle">
+<text x="180" y="596">A firm that designed your controls</text>
+<text x="180" y="616">cannot be the one that audits them.</text>
+</g>
+</svg>

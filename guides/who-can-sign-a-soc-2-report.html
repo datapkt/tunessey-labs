@@ -86,6 +86,7 @@ faqs:
       <p>What an Indian CA firm can do is issue a service organisation controls report under ICAI's own standard, SAE 3402, "Assurance Reports on Controls at a Service Organization", effective for reports covering periods ending on or after 1 April 2011. It is a legitimate report, but it is not a SOC 2: it deals with controls likely to be relevant to user entities' internal control as it relates to financial reporting, not with the Trust Services Criteria. If your US customer's contract says SOC 2, an SAE 3402 report will usually not satisfy it. Ask the customer before you commission one.</p>
       <h3>Consultancies, readiness firms and platforms</h3>
       <p>Readiness firms like Tunessey Labs, compliance automation platforms, penetration testers and security consultancies are not CPA firms and cannot perform attest engagements. They can prepare you, build evidence and coordinate the audit. The opinion must come from the CPA firm.</p>
+      <figure class="diagram"><picture><source media="(max-width:575.98px)" srcset="/assets/img/diagrams/soc-2-roles-mobile.svg" width="360" height="640"><img src="/assets/img/diagrams/soc-2-roles.svg" alt="Flow of five boxes. Your company, the responsible party, owns and runs the controls and evidence. Tunessey Labs, the readiness firm, prepares you, helps fix gaps and coordinates the audit. The CPA firm, the service auditor licensed in a US state, tests the controls and signs the report. The SOC 2 report is an attestation: an opinion on your controls, not a certificate. Your customer reads it under NDA for vendor due diligence. Readiness is done by you and Tunessey Labs, which never audits; the examination is done by the CPA firm only. A firm that designed your controls cannot be the one that audits them." width="800" height="300" loading="lazy" decoding="async"></picture><figcaption>Who does what in a SOC 2: Tunessey Labs prepares you; an independent CPA firm examines your controls and signs the report.</figcaption></figure>
       <h3>Network firms</h3>
       <p>Large accounting networks have separate legal entities in each country. The Indian member of a network and its US member are different firms. Check which entity's name appears on the independent service auditor's report and confirm that entity is a licensed CPA firm.</p>
 
@@ -156,7 +157,7 @@ faqs:
       <h2 id="india">India context</h2>
       <p>Indian customers' regulators set their own assurance expectations, and a SOC 2 report fits some of them better than others:</p>
       <ul>
-        <li><strong>RBI-regulated banks and NBFCs.</strong> The RBI's Master Direction on Outsourcing of IT Services (10 April 2023) requires a right to audit service providers, but allows reliance on globally recognised certifications in place of independent audits, based on the regulated entity's risk assessment. A SOC 2 from a properly licensed firm helps here; one from an unverifiable firm will not.</li>
+        <li><strong>RBI-regulated banks and NBFCs.</strong> The RBI's Master Direction on Outsourcing of IT Services (10 April 2023) <em>(carried over unchanged into RBI's consolidated &ldquo;Managing Risks in Outsourcing&rdquo; Directions, 2025, issued per type of entity on 28 November 2025; see <a href="/industries/fintech.html">fintech</a>)</em> requires a right to audit service providers, but allows reliance on globally recognised certifications in place of independent audits, based on the regulated entity's risk assessment. A SOC 2 from a properly licensed firm helps here; one from an unverifiable firm will not.</li>
         <li><strong>SEBI-regulated entities.</strong> SEBI's Cybersecurity and Cyber Resilience Framework (20 August 2024) requires cyber audits by CERT-In empanelled auditing organisations. CERT-In empanelment is a separate credential from a CPA firm licence, and a SOC 2 report does not replace that audit.</li>
         <li><strong>CERT-In directions.</strong> Covered entities must report specified incidents within 6 hours and keep logs for 180 days within India. Your SOC 2 auditor will test the controls you claim, so describe these accurately in your system description.</li>
         <li><strong>DPDPA.</strong> SOC 2 security controls support the "reasonable security safeguards" duty under the Digital Personal Data Protection framework, but they do not prove DPDPA compliance. See our <a href="/guides/dpdp-rules-checklist.html">DPDP Rules checklist</a>.</li>
@@ -184,7 +185,8 @@ faqs:
           <li>Reserve Bank of India, Master Direction on Outsourcing of Information Technology Services, 10 April 2023: <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12486" rel="noopener">rbi.org.in</a></li>
           <li>SEBI circular SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113, 20 August 2024 (as reproduced by NSE): <a href="https://nsearchives.nseindia.com/content/circulars/INSP63502.pdf" rel="noopener">nseindia.com</a></li>
           <li>CERT-In, Directions No. 20(3)/2022-CERT-In, 28 April 2022: <a href="https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf" rel="noopener">cert-in.org.in</a></li>
-        </ul>
+          <li><a href="https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61705">RBI press release on consolidated Master Directions</a>, 28 November 2025</li>
+      </ul>
       </section>
     </article>
   </div>

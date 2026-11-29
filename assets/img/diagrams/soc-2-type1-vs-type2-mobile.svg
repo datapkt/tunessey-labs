@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 610" width="360" height="610" font-family="Inter, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">SOC 2 Type 1 is checked at one point in time; Type 2 runs an observation period, then fieldwork and report</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2E3338"/></marker></defs>
+<rect width="360" height="610" fill="#fff"/>
+<rect x="20" y="10" width="320" height="96" rx="8" fill="#E6E7E8"/>
+<text x="36" y="38" font-size="16" font-weight="700" fill="#2E3338">Readiness<tspan font-size="14" font-weight="400" fill="#50565C" dx="10">Weeks 1–14</tspan></text>
+<text x="36" y="64" font-size="14" fill="#2E3338">Scoping, assessment, remediation,</text>
+<text x="36" y="84" font-size="14" fill="#2E3338">dry run <tspan fill="#50565C">· same for both types</tspan></text>
+<path d="M20 132h320" stroke="#2E3338" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="180" cy="132" r="5" fill="#F5C808"/>
+<text x="180" y="156" text-anchor="middle" font-size="14" font-weight="700" fill="#2E3338">Audit-ready</text>
+<g text-anchor="middle">
+<text x="97" y="190" font-size="16" font-weight="700" fill="#2E3338">Type 1</text>
+<text x="262" y="190" font-size="16" font-weight="700" fill="#2E3338">Type 2</text>
+<text x="97" y="209" font-size="14" fill="#50565C">point in time</text>
+<text x="262" y="209" font-size="14" fill="#50565C">over a period</text>
+</g>
+<rect x="20" y="222" width="155" height="56" rx="8" fill="#fff" stroke="#2E3338" stroke-width="1.5"/>
+<rect x="20" y="310" width="155" height="74" rx="8" fill="#fff" stroke="#2E3338" stroke-width="1.5"/>
+<rect x="185" y="222" width="155" height="178" rx="8" fill="#FFFBE6" stroke="#F5C808" stroke-width="2"/>
+<rect x="185" y="432" width="155" height="92" rx="8" fill="#fff" stroke="#2E3338" stroke-width="1.5"/>
+<g stroke="#2E3338" stroke-width="1.5" marker-end="url(#a)"><path d="M97 281v26"/><path d="M262 403v26"/></g>
+<g text-anchor="middle" font-size="14">
+<text x="97" y="245" fill="#2E3338">Design checked</text>
+<text x="97" y="264" fill="#50565C">as of one date</text>
+<text x="97" y="333" font-weight="600" fill="#2E3338">Fieldwork and</text>
+<text x="97" y="351" font-weight="600" fill="#2E3338">report</text>
+<text x="97" y="371" fill="#50565C">a few weeks later</text>
+<text x="262" y="250" font-weight="600" fill="#2E3338">Observation</text>
+<text x="262" y="268" font-weight="600" fill="#2E3338">period</text>
+<text x="262" y="292" fill="#50565C">commonly 3 to</text>
+<text x="262" y="310" fill="#50565C">12 months</text>
+<text x="262" y="455" font-weight="600" fill="#2E3338">Fieldwork and</text>
+<text x="262" y="473" font-weight="600" fill="#2E3338">report</text>
+<text x="262" y="493" fill="#50565C">after the period</text>
+<text x="262" y="511" fill="#50565C">ends</text>
+<text x="97" y="556" fill="#50565C">Rough total</text>
+<text x="262" y="556" fill="#50565C">Rough total</text>
+<text x="97" y="576" fill="#2E3338">about 4 to 5 months</text>
+<text x="262" y="576" fill="#2E3338">about 7 to 12 months</text>
+<text x="262" y="596" fill="#50565C">for a first report</text>
+</g>
+</svg>

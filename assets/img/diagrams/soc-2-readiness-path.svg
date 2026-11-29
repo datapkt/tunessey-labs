@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Inter, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">SOC 2 readiness phases by week: scoping, readiness assessment, remediation, evidence dry run, audit-ready sign-off, then the audit</title>
+<rect width="800" height="420" fill="#fff"/>
+<path d="M290 44v334M319 44v334M348 44v334M377 44v334M406 44v334M435 44v334M464 44v334M493 44v334M522 44v334M551 44v334M580 44v334M609 44v334M638 44v334M667 44v334M696 44v334M708 44v334M780 44v334" stroke="#E6E7E8" stroke-width="1"/>
+<text x="20" y="34" font-size="14" font-weight="700" fill="#2E3338">Phase</text>
+<g text-anchor="middle" font-size="14" fill="#50565C"><text x="304.5" y="34">1</text><text x="333.5" y="34">2</text><text x="362.5" y="34">3</text><text x="391.5" y="34">4</text><text x="420.5" y="34">5</text><text x="449.5" y="34">6</text><text x="478.5" y="34">7</text><text x="507.5" y="34">8</text><text x="536.5" y="34">9</text><text x="565.5" y="34">10</text><text x="594.5" y="34">11</text><text x="623.5" y="34">12</text><text x="652.5" y="34">13</text><text x="681.5" y="34">14</text><text x="744" y="34">After</text></g>
+<text x="282" y="34" text-anchor="end" font-size="14" fill="#50565C">Week</text>
+<text x="20" y="72" font-size="15" font-weight="700" fill="#2E3338">Scoping</text><text x="20" y="92" font-size="14" fill="#50565C">Scope, criteria, report type</text>
+<rect x="290" y="60" width="58" height="32" rx="5" fill="#E6E7E8"/>
+<text x="319" y="81" text-anchor="middle" font-size="14" font-weight="600" fill="#2E3338">1–2</text>
+<text x="20" y="126" font-size="15" font-weight="700" fill="#2E3338">Readiness assessment</text><text x="20" y="146" font-size="14" fill="#50565C">Ranked gap report</text>
+<rect x="348" y="114" width="58" height="32" rx="5" fill="#E6E7E8"/>
+<text x="377" y="135" text-anchor="middle" font-size="14" font-weight="600" fill="#2E3338">3–4</text>
+<text x="20" y="180" font-size="15" font-weight="700" fill="#2E3338">Remediation</text><text x="20" y="200" font-size="14" fill="#50565C">The heaviest phase: close gaps</text>
+<rect x="406" y="168" width="232" height="32" rx="5" fill="#E6E7E8"/>
+<text x="522" y="189" text-anchor="middle" font-size="14" font-weight="600" fill="#2E3338">5–12</text>
+<text x="20" y="234" font-size="15" font-weight="700" fill="#2E3338">Evidence dry run</text><text x="20" y="254" font-size="14" fill="#50565C">Auditor-style sample tests</text>
+<rect x="580" y="222" width="87" height="32" rx="5" fill="#E6E7E8"/>
+<text x="623.5" y="243" text-anchor="middle" font-size="14" font-weight="600" fill="#2E3338">11–13</text>
+<text x="20" y="288" font-size="15" font-weight="700" fill="#2E3338">Audit-ready sign-off</text><text x="20" y="308" font-size="14" fill="#50565C">CPA firm engaged</text>
+<rect x="638" y="276" width="58" height="32" rx="5" fill="#F5C808"/>
+<text x="667" y="297" text-anchor="middle" font-size="14" font-weight="600" fill="#2E3338">13–14</text>
+<text x="20" y="342" font-size="15" font-weight="700" fill="#2E3338">Audit</text><text x="20" y="362" font-size="14" fill="#50565C">Dates set by your CPA firm</text>
+<rect x="710" y="330" width="68" height="32" rx="5" fill="#fff" stroke="#2E3338" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="744" y="351" text-anchor="middle" font-size="14" font-weight="600" fill="#2E3338">After</text>
+<text x="20" y="406" font-size="14" fill="#50565C">Type I: fieldwork as of one date. Type II: controls run for the observation period, then fieldwork.</text>
+</svg>

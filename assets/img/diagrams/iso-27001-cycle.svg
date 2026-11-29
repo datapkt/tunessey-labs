@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280" font-family="Inter, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">ISO 27001 three-year cycle: Stage 1, Stage 2, certificate, surveillance audits in years 1 and 2, recertification in year 3</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2E3338"/></marker></defs>
+<rect width="800" height="280" fill="#fff"/>
+<path d="M315 56v-12h395v12" fill="none" stroke="#50565C" stroke-width="1.5"/>
+<text x="512" y="34" text-anchor="middle" font-size="14" fill="#50565C">Three-year cycle starts on the certification decision</text>
+<g fill="#fff" stroke="#2E3338" stroke-width="1.5">
+<rect x="20" y="64" width="110" height="130" rx="8"/>
+<rect x="140" y="64" width="110" height="130" rx="8"/>
+<rect x="260" y="64" width="110" height="130" rx="8" fill="#FFFBE6" stroke="#F5C808" stroke-width="2.5"/>
+<rect x="380" y="64" width="120" height="130" rx="8"/>
+<rect x="510" y="64" width="120" height="130" rx="8"/>
+<rect x="640" y="64" width="140" height="130" rx="8"/>
+</g>
+<g text-anchor="middle" font-size="15" font-weight="700" fill="#2E3338">
+<text x="75" y="92">Stage 1</text>
+<text x="195" y="92">Stage 2</text>
+<text x="315" y="92">Certificate</text>
+<text x="440" y="92">Surveillance</text><text x="440" y="111">audit 1</text>
+<text x="570" y="92">Surveillance</text><text x="570" y="111">audit 2</text>
+<text x="710" y="92">Recertification</text>
+</g>
+<g text-anchor="middle" font-size="14" fill="#50565C">
+<text x="75" y="118">Documented</text><text x="75" y="137">ISMS and</text><text x="75" y="156">readiness</text>
+<text x="195" y="118">Is the system</text><text x="195" y="137">implemented</text><text x="195" y="156">and effective?</text>
+<text x="315" y="118">Granted once</text><text x="315" y="137">any major</text><text x="315" y="156">nonconformity</text><text x="315" y="175">is closed</text>
+<text x="440" y="137">No more than</text><text x="440" y="156">12 months after</text><text x="440" y="175">the decision</text>
+<text x="570" y="137">Samples part</text><text x="570" y="156">of the ISMS</text>
+<text x="710" y="118">Completed</text><text x="710" y="137">before expiry</text>
+</g>
+<path d="M20 222h756" stroke="#2E3338" stroke-width="1.5" marker-end="url(#a)"/>
+<g fill="#2E3338"><circle cx="75" cy="222" r="4"/><circle cx="195" cy="222" r="4"/><circle cx="315" cy="222" r="5" fill="#F5C808"/><circle cx="440" cy="222" r="4"/><circle cx="570" cy="222" r="4"/><circle cx="710" cy="222" r="4"/></g>
+<path d="M22 236v6h346v-6" fill="none" stroke="#50565C" stroke-width="1.5"/>
+<g text-anchor="middle" font-size="15" font-weight="700" fill="#2E3338">
+<text x="195" y="264">Year 0</text><text x="440" y="264">Year 1</text><text x="570" y="264">Year 2</text><text x="710" y="264">Year 3</text>
+</g>
+</svg>

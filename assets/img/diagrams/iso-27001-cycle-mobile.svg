@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 680" width="360" height="680" font-family="Inter, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">ISO 27001 three-year cycle: Stage 1, Stage 2, certificate, surveillance audits in years 1 and 2, recertification in year 3</title>
+<rect width="360" height="680" fill="#fff"/>
+<path d="M34 44V575" stroke="#E6E7E8" stroke-width="3"/>
+<circle cx="34" cy="44" r="7" fill="#2E3338"/><text x="58" y="28" font-size="14" fill="#50565C">Year 0</text><text x="58" y="50" font-size="16" font-weight="700" fill="#2E3338">Stage 1</text><text x="58" y="71" font-size="14" fill="#2E3338">Review of the documented ISMS</text><text x="58" y="90" font-size="14" fill="#2E3338">and readiness for Stage 2</text>
+<circle cx="34" cy="154" r="7" fill="#2E3338"/><text x="58" y="138" font-size="14" fill="#50565C">Year 0</text><text x="58" y="160" font-size="16" font-weight="700" fill="#2E3338">Stage 2</text><text x="58" y="181" font-size="14" fill="#2E3338">Is the system implemented</text><text x="58" y="200" font-size="14" fill="#2E3338">and effective?</text>
+<circle cx="34" cy="264" r="8" fill="#F5C808"/><text x="58" y="248" font-size="14" fill="#50565C">Year 0</text><text x="58" y="270" font-size="16" font-weight="700" fill="#2E3338">Certificate</text><text x="58" y="291" font-size="14" fill="#2E3338">Granted once any major</text><text x="58" y="310" font-size="14" fill="#2E3338">nonconformity is closed</text>
+<circle cx="34" cy="374" r="7" fill="#2E3338"/><text x="58" y="358" font-size="14" fill="#50565C">Year 1</text><text x="58" y="380" font-size="16" font-weight="700" fill="#2E3338">Surveillance audit 1</text><text x="58" y="401" font-size="14" fill="#2E3338">No more than 12 months after</text><text x="58" y="420" font-size="14" fill="#2E3338">the certification decision</text>
+<circle cx="34" cy="484" r="7" fill="#2E3338"/><text x="58" y="468" font-size="14" fill="#50565C">Year 2</text><text x="58" y="490" font-size="16" font-weight="700" fill="#2E3338">Surveillance audit 2</text><text x="58" y="511" font-size="14" fill="#2E3338">Samples part of the ISMS</text>
+<circle cx="34" cy="575" r="7" fill="#2E3338"/><text x="58" y="559" font-size="14" fill="#50565C">Year 3</text><text x="58" y="581" font-size="16" font-weight="700" fill="#2E3338">Recertification</text><text x="58" y="602" font-size="14" fill="#2E3338">Completed before expiry</text>
+<text x="20" y="642" font-size="14" fill="#50565C">The three-year cycle starts on the</text>
+<text x="20" y="662" font-size="14" fill="#50565C">certification decision.</text>
+</svg>

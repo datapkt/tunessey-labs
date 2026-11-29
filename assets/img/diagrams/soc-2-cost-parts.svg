@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 328" width="800" height="328" font-family="Inter, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">SOC 2 cost components: readiness support, CPA audit fee, compliance platform, penetration test, tools and policy gaps, internal team time</title>
+<rect width="800" height="328" fill="#fff"/>
+<rect x="20" y="16" width="240" height="118" rx="8" fill="#fff" stroke="#2E3338" stroke-width="1.5"/>
+<text x="38" y="48" font-size="16" font-weight="700" fill="#2E3338">Readiness support</text>
+<text x="38" y="72" font-size="14" fill="#50565C">Readiness consultant</text>
+<text x="38" y="98" font-size="14" fill="#2E3338">Scoping, gaps, policies,</text>
+<text x="38" y="118" font-size="14" fill="#2E3338">audit coordination</text>
+<rect x="280" y="16" width="240" height="118" rx="8" fill="#fff" stroke="#2E3338" stroke-width="1.5"/>
+<text x="298" y="48" font-size="16" font-weight="700" fill="#2E3338">CPA audit fee</text>
+<text x="298" y="72" font-size="14" fill="#50565C">Licensed CPA firm</text>
+<text x="298" y="98" font-size="14" fill="#2E3338">Type 1 or Type 2</text>
+<text x="298" y="118" font-size="14" fill="#2E3338">examination</text>
+<rect x="540" y="16" width="240" height="118" rx="8" fill="#fff" stroke="#2E3338" stroke-width="1.5"/>
+<text x="558" y="48" font-size="16" font-weight="700" fill="#2E3338">Compliance platform</text>
+<text x="558" y="72" font-size="14" fill="#50565C">Platform vendor · optional</text>
+<text x="558" y="98" font-size="14" fill="#2E3338">Annual subscription,</text>
+<text x="558" y="118" font-size="14" fill="#2E3338">so it recurs</text>
+<rect x="20" y="150" width="240" height="118" rx="8" fill="#fff" stroke="#2E3338" stroke-width="1.5"/>
+<text x="38" y="182" font-size="16" font-weight="700" fill="#2E3338">Penetration test</text>
+<text x="38" y="206" font-size="14" fill="#50565C">Independent testing firm</text>
+<text x="38" y="232" font-size="14" fill="#2E3338">Expected at least</text>
+<text x="38" y="252" font-size="14" fill="#2E3338">annually</text>
+<rect x="280" y="150" width="240" height="118" rx="8" fill="#fff" stroke="#2E3338" stroke-width="1.5"/>
+<text x="298" y="182" font-size="16" font-weight="700" fill="#2E3338">Tools and policy gaps</text>
+<text x="298" y="206" font-size="14" fill="#50565C">Various vendors</text>
+<text x="298" y="232" font-size="14" fill="#2E3338">Depends on what</text>
+<text x="298" y="252" font-size="14" fill="#2E3338">you already have</text>
+<rect x="540" y="150" width="240" height="118" rx="8" fill="#FFFBE6" stroke="#F5C808" stroke-width="2.5"/>
+<text x="558" y="182" font-size="16" font-weight="700" fill="#2E3338">Internal team time</text>
+<text x="558" y="206" font-size="14" fill="#50565C">Your payroll</text>
+<text x="558" y="232" font-size="14" fill="#2E3338">Often the largest</text>
+<text x="558" y="252" font-size="14" fill="#2E3338">hidden cost</text>
+<path d="M20 284v8h760v-8" fill="none" stroke="#50565C" stroke-width="1.5"/>
+<text x="400" y="316" text-anchor="middle" font-size="14" font-weight="600" fill="#2E3338">Your SOC 2 budget is the total of these lines</text>
+</svg>

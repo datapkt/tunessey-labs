@@ -1,13 +1,73 @@
 ---
 layout: default
+styles: [illustrations.css]
 title: "Compliance Platforms We Work With | Tunessey Labs"
-description: "Tunessey Labs implements and runs compliance programmes on Vanta, Drata, Sprinto, Secureframe, OneTrust, Hyperproof and Apptega."
+description: "How compliance automation platforms like Vanta, Drata, Sprinto and OneTrust help with SOC 2 and ISO 27001, what they don't do, and how to choose one in India."
+faqs:
+  - q: "Do we need a compliance automation platform to pass SOC 2 or ISO 27001?"
+    a: "No. Auditors examine your controls and evidence, not the tool that stores them. A platform saves time when you have many systems, frequent audits or several frameworks."
+  - q: "Will a platform make us compliant?"
+    a: "No. It tells you which controls are failing and collects evidence for the ones that run. Someone still has to design the controls, fix the gaps and get people to follow them."
+  - q: "Which platform do you recommend?"
+    a: "It depends on your frameworks, your cloud and HR tools, and who will run it day to day. We compare two or three against those needs and will say so if you don't need one yet."
+  - q: "Are you tied to any one of these platforms?"
+    a: "No. These are platforms we work with, and we will set up or run whichever one you choose. Listing a platform here is not an endorsement."
+  - q: "Can the platform vendor or its listed auditors do our audit?"
+    a: "You are free to choose any licensed CPA firm, accredited certification body or QSA. Check that the auditor is independent and qualified for your framework."
+  - q: "We already bought a platform and it is half set up. Can you help?"
+    a: "Yes. We review what is connected, fix the control mapping, close the failing tests that matter for your audit and hand it back to an owner on your team."
 ---
 <section class="page-hero">
   <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-8">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Platforms</span></nav>
     <h1 class="mt-4 mb-4">Platforms we work with</h1>
     <p class="mb-0">Compliance automation platforms collect evidence and track controls. They don't design your programme or fix your gaps. We do that work on whichever platform you already use, or help you pick one.</p>
+      </div>
+      <div class="col-lg-4"><img class="hero-illus" src="/assets/img/illustrations/platforms.svg" alt="" width="240" height="160"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="do-h">
+  <div class="container narrow">
+    <h2 id="do-h" class="h-section mb-4">What compliance platforms do, and what they don't</h2>
+    <p>A compliance automation platform connects to your cloud accounts, identity provider, code repositories, HR system and endpoint tools. It runs automated checks against a library of controls, stores evidence, sends policy acknowledgements and training, and gives your auditor a workspace to review it all.</p>
+    <div class="table-wrap"><table class="table-tl">
+      <thead><tr><th scope="col">A platform does</th><th scope="col">A platform does not</th></tr></thead>
+      <tbody>
+        <tr><td>Pull configuration and user data from connected systems</td><td>Decide what is in scope for your audit</td></tr>
+        <tr><td>Flag failing tests, such as missing MFA or unencrypted storage</td><td>Fix the failing tests in your environment</td></tr>
+        <tr><td>Provide policy templates and track acknowledgements</td><td>Make templates match how your teams actually work</td></tr>
+        <tr><td>Map one control to several frameworks</td><td>Cover processes it cannot see, such as manual change approvals or physical security</td></tr>
+        <tr><td>Give your auditor a shared evidence workspace</td><td>Issue a SOC report, ISO certificate or PCI DSS Report on Compliance</td></tr>
+      </tbody>
+    </table></div>
+    <div class="callout"><p>A green dashboard is not an audit opinion. Auditors test samples and interview people, so controls that pass automated checks can still fail the audit.</p></div>
+  </div>
+</section>
+
+<section class="section section-wash" aria-labelledby="cmp-h">
+  <div class="container">
+    <h2 id="cmp-h" class="h-section mb-3">The seven platforms at a glance</h2>
+    <p class="lead-muted mb-4">Facts below come only from each vendor's own website, checked on 29 November 2026. Framework lists are examples the vendor names, not complete lists, and they change often. Where we could not confirm a fact on the vendor's site, the cell shows "—".</p>
+    <div class="table-wrap">
+      <table class="table-tl">
+        <thead>
+          <tr><th scope="col">Platform</th><th scope="col">Base (as stated by vendor)</th><th scope="col">Frameworks the vendor names</th><th scope="col">Buyers the vendor targets</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Vanta</strong></td><td>United States (San Francisco mailing address)</td><td>SOC 2, ISO 27001, ISO 42001, HIPAA, GDPR, HITRUST, NIS2, DORA, FedRAMP, CMMC, custom frameworks</td><td>Startups, mid-market and enterprise</td></tr>
+          <tr><td><strong>Drata</strong></td><td>—<br><span class="small">(offices listed in the US, UK and Australia)</span></td><td>SOC 2, ISO 27001, ISO 42001, HIPAA, GDPR, PCI DSS, HITRUST, DORA, FedRAMP, CMMC, custom frameworks</td><td>Startups, growth-stage companies and enterprises</td></tr>
+          <tr><td><strong>Sprinto</strong></td><td>India and United States (Sprinto Technology Private Limited and Sprinto, Inc)</td><td>SOC 2, ISO 27001, ISO 27701, ISO 42001, PCI DSS, HIPAA, GDPR, DPDP, NIST CSF, CSA STAR</td><td>Startups, mid-market and enterprise; SaaS, financial services and healthcare</td></tr>
+          <tr><td><strong>Secureframe</strong></td><td>—<br><span class="small">(offices listed in the US, Canada and UK)</span></td><td>SOC 2, ISO 27001, HIPAA, PCI DSS, GDPR, CCPA, CMMC 2.0</td><td>Small businesses, enterprises and defence contractors</td></tr>
+          <tr><td><strong>OneTrust</strong></td><td>United States (headquartered in Atlanta)</td><td>Privacy and AI governance: GDPR, US privacy laws, EU AI Act, India DPDPA</td><td>Large enterprises; privacy, security, risk and data teams</td></tr>
+          <tr><td><strong>Hyperproof</strong></td><td>United States (Seattle address)</td><td>SOC 2, ISO 27001, NIST CSF, NIST SP 800-53, PCI DSS, HIPAA, HITRUST, GDPR, DORA, NIS2, FedRAMP, CMMC</td><td>Mid-market and enterprise GRC teams</td></tr>
+          <tr><td><strong>Apptega</strong></td><td>United States (Atlanta address)</td><td>SOC 2, ISO 27001, PCI DSS, NIST CSF, NIST 800-53, NIST 800-171, HIPAA, GDPR, CCPA, CIS, CMMC</td><td>Managed security and IT service providers, consultants and in-house teams</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
@@ -34,12 +94,56 @@ description: "Tunessey Labs implements and runs compliance programmes on Vanta, 
   </div>
 </section>
 
+<section class="section section-wash" aria-labelledby="choose-h">
+  <div class="container narrow">
+    <h2 id="choose-h" class="h-section mb-4">How to choose a compliance platform</h2>
+    <p>Ask these before you sign:</p>
+    <ol>
+      <li><strong>Which frameworks do you need in the next two renewals?</strong> Confirm the platform supports them with one shared control set.</li>
+      <li><strong>Does it connect to the tools you already run?</strong> Every system without a connector becomes manual evidence.</li>
+      <li><strong>Who will run it every week?</strong> A platform without an owner fills up with failing tests.</li>
+      <li><strong>Does it fit Indian requirements?</strong> If you handle personal data of people in India, ask how the platform supports DPDPA duties such as consent records and breach handling. If you serve RBI- or SEBI-regulated clients, check whether you can add their requirements as a custom framework.</li>
+      <li><strong>Where is your data stored?</strong> The platform will hold sensitive configuration and employee data. Ask about hosting region, subprocessors and its own security reports.</li>
+      <li><strong>Can you leave?</strong> Confirm you can export policies, evidence and control mappings in a usable format if you change platforms.</li>
+    </ol>
+    <p class="mb-0">If you have only a few systems and one framework, a shared drive and a well-kept evidence calendar may be enough for a first <a href="/guides/soc-2-type-1-vs-type-2.html">SOC 2 Type I</a>. Our guide to <a href="/guides/soc-2-cost-india.html">SOC 2 cost in India</a> shows where platform fees fit in the overall budget.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="along-h">
+  <div class="container narrow">
+    <h2 id="along-h" class="h-section mb-4">How we work alongside a platform</h2>
+        <ul>
+      <li><strong>Scoping first.</strong> We agree what is in scope before connecting anything,.</li>
+      <li><strong>Control mapping.</strong> We adjust the platform's default control library to your environment and record why any control does not apply.</li>
+      <li><strong>Closing failing tests.</strong> We work with your engineers to fix the findings that matter for the audit, in order of risk.</li>
+      <li><strong>Manual evidence.</strong> We set up the evidence the platform cannot collect, such as change approvals, vendor reviews and incident drills.</li>
+      <li><strong>Audit preparation.</strong> We run a mock audit against the platform's evidence before your auditor sees it.</li>
+      <li><strong>Handover.</strong> We train the owner on your side so the programme keeps running after we step back.</li>
+    </ul>
+    <p class="mb-0">See our <a href="/soc-readiness.html">SOC readiness</a> and <a href="/iso-27001.html">ISO 27001</a> services, or <a href="/contact.html">book a readiness call</a>.</p>
+  </div>
+</section>
+
 <section class="section section-wash" aria-labelledby="audit-h">
   <div class="container narrow">
     <h2 id="audit-h" class="h-section">You choose your auditor</h2>
     <div class="signer">
       <p class="mb-0">Your report or certificate comes from an independent firm: a licensed CPA firm for SOC, a PCI SSC-qualified assessor for a PCI DSS Report on Compliance, or an accredited certification body for ISO. We help you shortlist and compare them, and we never audit work we designed.</p>
     </div>
+    <p class="mt-4">Read <a href="/guides/who-can-sign-a-soc-2-report.html">who can sign a SOC 2 report</a> before you accept an auditor suggested by anyone, including a platform.</p>
+    <section class="sources mt-5" aria-labelledby="src-h">
+      <h2 id="src-h" class="h5">Sources (vendor websites, checked 29 November 2026)</h2>
+      <ul>
+        <li>Vanta: <a href="https://www.vanta.com/" rel="noopener">vanta.com</a> (frameworks, buyer segments); <a href="https://www.vanta.com/legal/privacy" rel="noopener">privacy notice</a> (mailing address)</li>
+        <li>Drata: <a href="https://drata.com/about" rel="noopener">drata.com/about</a> (offices, frameworks, buyer segments)</li>
+        <li>Sprinto: <a href="https://sprinto.com/about-us/" rel="noopener">sprinto.com/about-us</a> (frameworks, buyer segments); <a href="https://sprinto.com/privacy-policy/" rel="noopener">privacy policy</a> (legal entities)</li>
+        <li>Secureframe: <a href="https://secureframe.com/about" rel="noopener">secureframe.com/about</a> (office locations, frameworks, solutions)</li>
+        <li>OneTrust: <a href="https://www.onetrust.com/about-us/" rel="noopener">onetrust.com/about-us</a> (headquarters, regulations, customers); <a href="https://www.onetrust.com/solutions/india-dpdpa-compliance/" rel="noopener">India DPDPA compliance</a></li>
+        <li>Hyperproof: <a href="https://hyperproof.io/about-us/" rel="noopener">hyperproof.io/about-us</a> (address, frameworks, buyer segments)</li>
+        <li>Apptega: <a href="https://www.apptega.com/about" rel="noopener">apptega.com/about</a> (address, frameworks, customers)</li>
+      </ul>
+    </section>
     <p class="small mt-4 mb-0 text-muted-tl">Platform names are trademarks of their respective owners. Listing does not imply endorsement or partnership.</p>
   </div>
 </section>

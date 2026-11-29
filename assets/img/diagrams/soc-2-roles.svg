@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="Inter, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Who does what in a SOC 2: your company, Tunessey Labs, the CPA firm, the report and your customer</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2E3338"/></marker></defs>
+<rect width="800" height="300" fill="#fff"/>
+<g fill="#fff" stroke="#2E3338" stroke-width="1.5">
+<rect x="5" y="20" width="134" height="180" rx="8"/>
+<rect x="169" y="20" width="134" height="180" rx="8"/>
+<rect x="333" y="20" width="134" height="180" rx="8" fill="#FFFBE6" stroke="#F5C808" stroke-width="2.5"/>
+<rect x="497" y="20" width="134" height="180" rx="8"/>
+<rect x="661" y="20" width="134" height="180" rx="8"/>
+</g>
+<g stroke="#E6E7E8" stroke-width="1.5"><path d="M17 98h110M181 98h110M345 98h110M509 98h110M673 98h110"/></g>
+<g stroke="#2E3338" stroke-width="1.5" marker-end="url(#a)"><path d="M142 110h23"/><path d="M306 110h23"/><path d="M470 110h23"/><path d="M634 110h23"/></g>
+<g text-anchor="middle" font-size="16" font-weight="700" fill="#2E3338">
+<text x="72" y="56">Your company</text>
+<text x="236" y="56">Tunessey Labs</text>
+<text x="400" y="56">CPA firm</text>
+<text x="564" y="56">SOC 2 report</text>
+<text x="728" y="56">Your customer</text>
+</g>
+<g text-anchor="middle" font-size="14" fill="#50565C">
+<text x="72" y="80">Responsible party</text>
+<text x="236" y="80">Readiness firm</text>
+<text x="400" y="80">Service auditor</text>
+<text x="564" y="80">Attestation</text>
+<text x="728" y="80">Report user</text>
+</g>
+<g text-anchor="middle" font-size="14" fill="#2E3338">
+<text x="72" y="124">Owns and runs</text><text x="72" y="144">the controls</text><text x="72" y="164">and evidence</text>
+<text x="236" y="124">Prepares you,</text><text x="236" y="144">helps fix gaps,</text><text x="236" y="164">coordinates</text><text x="236" y="184">the audit</text>
+<text x="400" y="124">Licensed in a</text><text x="400" y="144">US state; tests</text><text x="400" y="164">controls, signs</text><text x="400" y="184">the report</text>
+<text x="564" y="124">An opinion on</text><text x="564" y="144">your controls,</text><text x="564" y="164">not a certificate</text>
+<text x="728" y="124">Reads it under</text><text x="728" y="144">NDA for vendor</text><text x="728" y="164">due diligence</text>
+</g>
+<g fill="none" stroke="#50565C" stroke-width="1.5"><path d="M9 216v8h290v-8M337 216v8h290v-8"/></g>
+<g text-anchor="middle" font-size="14" font-weight="600" fill="#2E3338">
+<text x="154" y="248">Readiness: prepares, never audits</text>
+<text x="482" y="248">Examination: CPA firm only</text>
+</g>
+<text x="400" y="284" text-anchor="middle" font-size="14" fill="#50565C">A firm that designed your controls cannot be the one that audits them.</text>
+</svg>

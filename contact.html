@@ -1,14 +1,29 @@
 ---
 layout: default
+styles: [illustrations.css]
 title: "Contact Tunessey Labs | Book a Readiness Call"
 description: "Book a readiness call with Tunessey Labs. Tell us which audit your customer needs (SOC 2, ISO 27001, PCI DSS, HITRUST, NIST or ITGC) and when."
 hide_cta: true
+faqs:
+  - q: "Do we need to know which framework we need before booking?"
+    a: "No. Tell us you are not sure and send the customer's request. Working out what the buyer actually needs is part of the call."
+  - q: "What should we not send before the call?"
+    a: "Passwords, access keys or customers' personal data. We don't need any of it to scope the work, and access is set up properly only once an engagement starts."
+  - q: "Can you give us a price on the call?"
+    a: "We can usually tell you which services you need and roughly how long they take. A fixed quote follows in writing once we understand your scope."
+  - q: "Can our auditor or customer join the call?"
+    a: "Yes, if it helps. Hearing the customer's security contact describe what they expect can save a round of questions later. An auditor can join too, but they will stay independent of our plan."
 ---
 <section class="page-hero">
   <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-8">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Contact</span></nav>
     <h1 class="mt-4 mb-4">Book a readiness call</h1>
     <p class="mb-0">Tell us which audit your customer is asking for and when you need it. We reply within one working day with next steps.</p>
+      </div>
+      <div class="col-lg-4"><img class="hero-illus" src="/assets/img/illustrations/contact.svg" alt="" width="240" height="160"></div>
+    </div>
   </div>
 </section>
 
@@ -74,7 +89,43 @@ hide_cta: true
             {% if site.contact_email and site.contact_email != "" %}<a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>{% endif %}
           </address>
         </div>
+        <div class="mt-4">
+          <h2 class="h5">What to have ready</h2>
+          <ul class="mb-0">
+            <li>The customer's request: the email, contract clause or security questionnaire that asks for the audit</li>
+            <li>A list of the systems that hold or process customer data: cloud accounts, identity provider, code repositories, HR and ticketing tools</li>
+            <li>Your deadline, and whether it is fixed by a contract or a renewal</li>
+            <li>Any past audit reports, certificates or penetration test results</li>
+            <li>The compliance platform you use, if any</li>
+          </ul>
+          <p class="small mt-3 mb-0">Not all of it? Book anyway. A rough list is enough to start.</p>
+        </div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="section section-wash" aria-labelledby="call-h">
+  <div class="container narrow">
+    <h2 id="call-h" class="h-section mb-4">What happens on the readiness call</h2>
+    <p>The call is a working conversation with our readiness team, not a sales demo. We use it to understand four things:</p>
+    <ol>
+      <li><strong>What your customer has asked for.</strong> SOC 2 Type I or Type II, ISO 27001 certification, a PCI DSS assessment or a completed questionnaire. These need very different amounts of work.</li>
+      <li><strong>What is in scope.</strong> The product, the data and the systems the customer cares about, and which teams run them.</li>
+      <li><strong>What you already have.</strong> Policies, access reviews, backups, logging, vendor checks and any past audits.</li>
+      <li><strong>What else applies to you.</strong> Indian duties such as DPDPA, CERT-In incident reporting, or RBI and SEBI requirements passed down by regulated clients, so they can be planned into the same control set.</li>
+    </ol>
+    <p>We will also tell you plainly if you don't need us: for example, if a completed questionnaire will satisfy your customer, or if your team can handle the remaining gaps on its own.</p>
+
+    <h2 class="h-section mt-5 mb-4">What you get after the call</h2>
+    <ul>
+      <li>A short written summary of the scope we discussed and the framework and report type we recommend</li>
+      <li>The main gaps we heard about and what an auditor is likely to ask for</li>
+      <li>A realistic timeline from today to your audit window</li>
+      <li>A fixed quote for the readiness work, with what is included and what is not</li>
+      <li>Where relevant, the type of auditor you will need: a licensed CPA firm for SOC, an accredited certification body for ISO 27001 or a QSA for PCI DSS</li>
+    </ul>
+    <div class="callout"><p>We prepare you for audits. We do not issue SOC reports, ISO certificates or PCI DSS Reports on Compliance, and we never audit work we designed. Read <a href="/about.html">how we work</a> and see a <a href="/sample-readiness-report.html">sample readiness report</a>.</p></div>
+    <p class="mb-0">Before the call, you may find these useful: <a href="/guides/soc-2-type-1-vs-type-2.html">SOC 2 Type 1 vs Type 2</a>, <a href="/guides/soc-2-cost-india.html">SOC 2 cost in India</a> and the <a href="/guides/dpdp-rules-checklist.html">DPDP Rules checklist</a>.</p>
   </div>
 </section>

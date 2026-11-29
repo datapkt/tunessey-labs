@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" width="800" height="310" font-family="Inter, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">SOC 2 Type 1 is checked at one point in time; Type 2 runs an observation period, then fieldwork and report</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2E3338"/></marker></defs>
+<rect width="800" height="310" fill="#fff"/>
+<rect x="20" y="80" width="206" height="164" rx="8" fill="#E6E7E8"/>
+<text x="38" y="112" font-size="16" font-weight="700" fill="#2E3338">Readiness</text>
+<text x="38" y="134" font-size="14" fill="#50565C">Weeks 1–14</text>
+<path d="M38 150h170" stroke="#fff" stroke-width="2"/>
+<g font-size="14" fill="#2E3338"><text x="38" y="174">Scoping, assessment,</text><text x="38" y="194">remediation, dry run</text></g>
+<text x="38" y="226" font-size="14" fill="#50565C">Same for both types</text>
+<path d="M246 52v204" stroke="#2E3338" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="246" cy="52" r="5" fill="#F5C808"/>
+<text x="246" y="38" text-anchor="middle" font-size="14" font-weight="700" fill="#2E3338">Audit-ready</text>
+<text x="264" y="66" font-size="16" font-weight="700" fill="#2E3338">Type 1: point in time<tspan font-size="14" font-weight="400" fill="#50565C" dx="12">Rough total about 4 to 5 months</tspan></text>
+<circle cx="282" cy="108" r="7" fill="#2E3338"/>
+<text x="298" y="103" font-size="14" fill="#2E3338">Design checked</text>
+<text x="298" y="122" font-size="14" fill="#50565C">as of one date</text>
+<path d="M420 108h26" stroke="#2E3338" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="450" y="80" width="184" height="56" rx="8" fill="#fff" stroke="#2E3338" stroke-width="1.5"/>
+<text x="542" y="103" text-anchor="middle" font-size="14" font-weight="600" fill="#2E3338">Fieldwork and report</text>
+<text x="542" y="122" text-anchor="middle" font-size="14" fill="#50565C">a few weeks later</text>
+<text x="264" y="174" font-size="16" font-weight="700" fill="#2E3338">Type 2: over a period<tspan font-size="14" font-weight="400" fill="#50565C" dx="12">Rough total about 7 to 12 months for a first report</tspan></text>
+<rect x="262" y="188" width="300" height="56" rx="8" fill="#FFFBE6" stroke="#F5C808" stroke-width="2"/>
+<text x="412" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="#2E3338">Observation period</text>
+<text x="412" y="231" text-anchor="middle" font-size="14" fill="#50565C">commonly 3 to 12 months</text>
+<path d="M566 216h26" stroke="#2E3338" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="596" y="188" width="184" height="56" rx="8" fill="#fff" stroke="#2E3338" stroke-width="1.5"/>
+<text x="688" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="#2E3338">Fieldwork and report</text>
+<text x="688" y="231" text-anchor="middle" font-size="14" fill="#50565C">after the period ends</text>
+<path d="M20 276h756" stroke="#50565C" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="780" y="300" text-anchor="end" font-size="14" fill="#50565C">Time</text>
+</svg>
