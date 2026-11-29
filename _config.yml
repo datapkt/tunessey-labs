@@ -4,7 +4,10 @@ baseurl: ""
 description: Compliance readiness for SOC 2, ISO 27001, PCI DSS, HITRUST, NIST and ITGC.
 lang: en-IN
 markdown: kramdown
-permalink: pretty
+# Fill these before launch. Contact form shows only when form_endpoint is set (e.g. a Formspree URL).
+contact_email: ""
+form_endpoint: ""
+legal_name: "Tunessey Labs"
 exclude:
   - README.md
   - CONTRIBUTING.md

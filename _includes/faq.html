@@ -1,13 +1,17 @@
 <section class="section" aria-labelledby="faq-h">
-  <div class="container narrow">
-    <h2 id="faq-h" class="h-section">Frequently asked questions</h2>
-    <div class="faq">
-      {% for f in page.faqs %}
-      <details>
-        <summary>{{ f.q }}</summary>
-        <p>{{ f.a }}</p>
-      </details>
-      {% endfor %}
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4"><h2 id="faq-h" class="h-section">Frequently asked questions</h2></div>
+      <div class="col-lg-8">
+        <div class="faq">
+          {% for f in page.faqs %}
+          <details>
+            <summary>{{ f.q }}</summary>
+            <p>{{ f.a }}</p>
+          </details>
+          {% endfor %}
+        </div>
+      </div>
     </div>
   </div>
 </section>

@@ -6,16 +6,21 @@
   <title>{{ page.title }}</title>
   <meta name="description" content="{{ page.description }}">
   <meta name="robots" content="{% if page.noindex %}noindex, follow{% else %}index, follow, max-image-preview:large{% endif %}">
-  <link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+  {% unless page.noindex %}<link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">{% endunless %}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tunessey Labs">
   <meta property="og:title" content="{{ page.title }}">
   <meta property="og:description" content="{{ page.description }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
   <meta property="og:image" content="{{ site.url }}/assets/img/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tunessey Labs: SOC 2, ISO 27001, PCI DSS, HITRUST, NIST and ITGC readiness">
+  <meta property="og:locale" content="en_IN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#2E3338">
-  <link rel="icon" type="image/png" href="/assets/img/favicon-48.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png">
+  <link rel="apple-touch-icon" href="/assets/img/favicon-192.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,7 +48,8 @@
           "postalCode": "122018",
           "addressCountry": "IN"
         },
-        "areaServed": "IN",
+        "areaServed": "IN",{% if site.contact_email != "" %}
+        "email": "{{ site.contact_email }}",{% endif %}
         "knowsAbout": ["SOC 2", "ISO/IEC 27001", "PCI DSS", "HITRUST", "NIST Cybersecurity Framework", "IT general controls"]
       },
       {
