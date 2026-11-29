@@ -30,4 +30,38 @@ description: "Tunessey Labs is a compliance readiness and implementation firm in
   </div>
 </section>
 
-{% comment %} Leadership section: add real names, titles, credentials (CISA, ISO 27001 Lead Auditor, CCSFP) and LinkedIn links before showing. {% endcomment %}
+{% assign named = 0 %}{% for pair in site.data.authors %}{% if pair[1].name != "TBC" %}{% assign named = named | plus: 1 %}{% endif %}{% endfor %}{% if named > 0 %}
+<section class="section" aria-labelledby="team-h">
+  <div class="container">
+    <h2 id="team-h" class="h-section mb-3">Who does the work</h2>
+    <p class="lead-muted mb-5">Every engagement is led by a named practitioner, not passed to a junior team. Their credentials are listed here so you can check them.</p>
+    <div class="row g-4">
+      {% for pair in site.data.authors %}{% assign a = pair[1] %}{% if a.name != "TBC" %}
+      <div class="col-md-6"><div class="card-tl team-card">
+        <h3>{% if a.name != "TBC" %}{{ a.name }}{% else %}<span class="tbc">[EXPERT TBC]</span>{% endif %}</h3>
+        <p>{% if a.role != "TBC" %}{{ a.role }}{% else %}<span class="tbc">[ROLE TBC]</span>{% endif %}</p>
+        <p class="creds">{% if a.credentials != "TBC" %}{{ a.credentials }}{% else %}<span class="tbc">[CREDENTIALS TBC]</span>{% endif %}</p>
+        {% if a.linkedin != "" %}<a class="more" href="{{ a.linkedin }}">LinkedIn profile</a>{% endif %}
+      </div></div>
+      {% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="section section-wash" aria-labelledby="how-h">
+  <div class="container narrow">
+    <h2 id="how-h" class="h-section mb-4">How we work</h2>
+    <div class="table-wrap"><table class="table-tl">
+      <thead><tr><th scope="col">We do</th><th scope="col">We don't do</th></tr></thead>
+      <tbody>
+        <tr><td>Scope, gap assessment and readiness reports</td><td>Issue SOC reports (licensed CPA firms do)</td></tr>
+        <tr><td>Policies, controls and evidence design</td><td>Issue ISO certificates (accredited certification bodies do)</td></tr>
+        <tr><td>Remediation alongside your engineers</td><td>Sign PCI DSS Reports on Compliance (QSAs do)</td></tr>
+        <tr><td>Mock audits and auditor coordination</td><td>Audit work we designed</td></tr>
+        <tr><td>Compliance platform setup and evidence mapping</td><td>Give legal opinions (your counsel does)</td></tr>
+      </tbody>
+    </table></div>
+    <p class="mt-4 mb-0">See a <a href="/sample-readiness-report.html">sample readiness report</a> or read our <a href="/guides/">guides</a>.</p>
+  </div>
+</section>

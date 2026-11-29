@@ -1,0 +1,85 @@
+---
+layout: default
+title: "Sample SOC 2 Readiness Report | Tunessey Labs"
+description: "See what a Tunessey Labs SOC 2 readiness assessment delivers: scope, gap ratings, a remediation plan and audit timeline, shown on a fictional company."
+faqs:
+  - q: "Is this a real client?"
+    a: "No. Acme Ledger is a fictional company. The structure, ratings and plan are the same format we deliver to real clients, and real reports stay confidential."
+  - q: "How long does a readiness assessment take?"
+    a: "Usually two to four weeks, depending on scope, the number of systems and how quickly your team can share evidence."
+  - q: "Do we get the full report or just a summary?"
+    a: "The full report: every control, its rating, the evidence reviewed, the gap and the fix, plus the remediation plan in a tracker your team can work from."
+---
+<section class="page-hero">
+  <div class="container narrow">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/guides/">Guides</a><span aria-hidden="true">/</span><span aria-current="page">Sample readiness report</span></nav>
+    <p class="mt-4 mb-2"><span class="sample-flag">Sample: fictional company</span></p>
+    <h1 class="mb-4">What a SOC 2 readiness report looks like</h1>
+    <p class="mb-0">Below is a shortened sample of the report you receive at the end of a <a href="/soc-readiness.html">SOC 2 readiness assessment</a>. The company, findings and dates are invented to show the format. Real client reports are confidential.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <article class="prose">
+      <h2>1. Scope</h2>
+      <div class="table-wrap"><table class="table-tl">
+        <tbody>
+          <tr><th scope="row">Company</th><td>Acme Ledger Pvt Ltd (fictional), a 60-person B2B invoicing SaaS in Bengaluru</td></tr>
+          <tr><th scope="row">Trigger</th><td>A US enterprise prospect asked for a SOC 2 Type 2 report before contract renewal</td></tr>
+          <tr><th scope="row">Report targeted</th><td>SOC 2 Type 1, then Type 2 with a 6-month observation period</td></tr>
+          <tr><th scope="row">Criteria</th><td>Security (required) and Confidentiality (requested by the customer contract)</td></tr>
+          <tr><th scope="row">System boundary</th><td>Production app on AWS (Mumbai region), PostgreSQL, GitHub, Google Workspace, Okta, Slack, Jira</td></tr>
+          <tr><th scope="row">Out of scope</th><td>Internal marketing site and the HR system (no customer data)</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2>2. Readiness summary</h2>
+      <div class="table-wrap"><table class="table-tl">
+        <thead><tr><th scope="col">Area</th><th scope="col">Controls</th><th scope="col">Ready</th><th scope="col">Partial</th><th scope="col">Missing</th></tr></thead>
+        <tbody>
+          <tr><td>CC1–CC2 Governance and communication</td><td>14</td><td>5</td><td>6</td><td>3</td></tr>
+          <tr><td>CC3–CC5 Risk and control design</td><td>11</td><td>2</td><td>4</td><td>5</td></tr>
+          <tr><td>CC6 Access</td><td>12</td><td>7</td><td>4</td><td>1</td></tr>
+          <tr><td>CC7 Operations and incidents</td><td>10</td><td>4</td><td>3</td><td>3</td></tr>
+          <tr><td>CC8 Change management</td><td>5</td><td>4</td><td>1</td><td>0</td></tr>
+          <tr><td>CC9 and Confidentiality</td><td>7</td><td>2</td><td>2</td><td>3</td></tr>
+          <tr><td><strong>Total</strong></td><td><strong>59</strong></td><td><strong>24</strong></td><td><strong>20</strong></td><td><strong>15</strong></td></tr>
+        </tbody>
+      </table></div>
+      <p>Overall: <strong>about 12 weeks from Type 1 readiness</strong>. Engineering controls are strong; governance, risk and vendor records are the bottleneck.</p>
+
+      <h2>3. Sample findings</h2>
+      <div class="table-wrap"><table class="table-tl">
+        <thead><tr><th scope="col">Ref</th><th scope="col">Criterion</th><th scope="col">Finding</th><th scope="col">Rating</th><th scope="col">Fix</th><th scope="col">Owner</th></tr></thead>
+        <tbody>
+          <tr><td>F-03</td><td>CC3.1</td><td>No documented risk assessment; risks discussed in leadership meetings only</td><td><span class="rag rag-r">Missing</span></td><td>Run a risk workshop; build a risk register with owners and treatment</td><td>CTO</td></tr>
+          <tr><td>F-07</td><td>CC6.2</td><td>Leavers removed from Okta but not from the AWS root-adjacent IAM users</td><td><span class="rag rag-a">Partial</span></td><td>Move AWS access behind Okta SSO; add an exit checklist step</td><td>DevOps lead</td></tr>
+          <tr><td>F-11</td><td>CC6.3</td><td>No quarterly access review evidence</td><td><span class="rag rag-r">Missing</span></td><td>Quarterly review of AWS, GitHub, DB and admin roles, signed off in Jira</td><td>Security lead</td></tr>
+          <tr><td>F-15</td><td>CC7.3</td><td>Incident plan exists but has never been tested, and CERT-In 6-hour reporting is not in it</td><td><span class="rag rag-a">Partial</span></td><td>Add CERT-In step; run a tabletop exercise and record it</td><td>CTO</td></tr>
+          <tr><td>F-19</td><td>CC8.1</td><td>Branch protection on, but admins can bypass review</td><td><span class="rag rag-a">Partial</span></td><td>Remove admin bypass; log emergency changes</td><td>Eng manager</td></tr>
+          <tr><td>F-24</td><td>CC9.2</td><td>No vendor risk ratings; vendor SOC reports not collected</td><td><span class="rag rag-r">Missing</span></td><td>Vendor register; collect AWS, Okta, GitHub SOC 2 reports; annual review</td><td>Finance + Security</td></tr>
+          <tr><td>F-28</td><td>CC6.1</td><td>MFA enforced on all production and business systems</td><td><span class="rag rag-g">Ready</span></td><td>Keep evidence: Okta policy export, quarterly</td><td>Security lead</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2>4. Remediation plan</h2>
+      <div class="table-wrap"><table class="table-tl">
+        <thead><tr><th scope="col">Weeks</th><th scope="col">Workstream</th><th scope="col">Output</th></tr></thead>
+        <tbody>
+          <tr><td>1–3</td><td>Policies and governance</td><td>14 policies approved, owners named, training launched</td></tr>
+          <tr><td>2–5</td><td>Risk and vendors</td><td>Risk register, vendor register, vendor reports collected</td></tr>
+          <tr><td>3–8</td><td>Access and operations</td><td>SSO for AWS, first access review, incident tabletop, restore test</td></tr>
+          <tr><td>6–10</td><td>Evidence and platform</td><td>Compliance platform connected; evidence mapped to each control</td></tr>
+          <tr><td>10–12</td><td>Mock audit</td><td>Walkthrough of every control as the auditor will test it</td></tr>
+          <tr><td>12+</td><td>CPA firm engaged</td><td>Type 1 examination by an independent CPA firm, then the Type 2 window starts</td></tr>
+        </tbody>
+      </table></div>
+
+      <div class="callout"><p><strong>Who signs the report:</strong> Tunessey Labs prepares you and coordinates the audit. The SOC 2 report itself is issued by an independent, licensed CPA firm that you engage. See <a href="/guides/who-can-sign-a-soc-2-report.html">who can sign a SOC 2 report</a>.</p></div>
+
+      <h2>Want this for your company?</h2>
+      <p>Start with the free <a href="/resources/soc-2-readiness-checklist.html">SOC 2 readiness checklist</a>, or <a href="/contact.html">book a readiness call</a> and we'll scope your assessment.</p>
+    </article>
+  </div>
+</section>

@@ -1,0 +1,11 @@
+# Named experts for bylines. Fill name, role and credentials before merge.
+lead:
+  name: TBC
+  role: TBC
+  credentials: TBC
+  linkedin: ""
+reviewer_cpa:
+  name: TBC
+  role: TBC
+  credentials: TBC
+  linkedin: ""

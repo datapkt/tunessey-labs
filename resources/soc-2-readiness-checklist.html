@@ -1,0 +1,124 @@
+---
+layout: default
+title: "SOC 2 Readiness Checklist (Free, Printable) | Tunessey Labs"
+description: "A free, printable SOC 2 readiness checklist organised by the AICPA Common Criteria CC1 to CC9. Tick off what you have, then see where your gaps are."
+guide: true
+h1: "SOC 2 readiness checklist"
+author: lead
+updated: 2026-11-29
+faqs:
+  - q: "Does completing this checklist mean we are SOC 2 compliant?"
+    a: "No. It shows how ready you are. Only a licensed CPA firm's examination results in a SOC 2 report, and the auditor tests evidence, not ticks."
+  - q: "Which criteria does this checklist cover?"
+    a: "The Security category, which every SOC 2 includes. It is organised by the Common Criteria CC1 to CC9 in the AICPA Trust Services Criteria."
+  - q: "How many items do we need ticked before booking an audit?"
+    a: "There is no pass mark. Every unticked item is either a gap to fix or something you must explain as out of scope. Most companies close the gaps first, then book a Type 1."
+  - q: "Can we use this with Vanta, Drata or Sprinto?"
+    a: "Yes. Platforms automate evidence collection, but you still need the policies, owners and processes listed here."
+---
+<section class="page-hero">
+  <div class="container narrow">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/guides/">Guides</a><span aria-hidden="true">/</span><span aria-current="page">SOC 2 readiness checklist</span></nav>
+    <h1 class="mt-4 mb-3">SOC 2 readiness checklist</h1>
+    {% include byline.html %}
+    <p class="mb-4">Use this to see how close you are to a SOC 2 audit before you spend anything. It follows the nine Common Criteria (CC1 to CC9) that make up the Security category, which every SOC 2 report covers. Tick what you can already show evidence for. Every unticked line is a gap.</p>
+    <button type="button" class="btn btn-ink" onclick="window.print()">Print or save as PDF</button>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <article class="prose checklist">
+      <div class="callout"><p><strong>How to use it:</strong> only tick an item if you could hand the evidence to an auditor today, such as a signed policy, a ticket, a log or a screenshot with a date. "We do this informally" is a gap.</p></div>
+
+      <h2 id="cc1">CC1 Control environment</h2>
+      <ul class="tick">
+        <li><label><input type="checkbox"> A board, founder or leadership group formally owns information security</label></li>
+        <li><label><input type="checkbox"> An organisation chart with security roles and reporting lines</label></li>
+        <li><label><input type="checkbox"> A code of conduct that staff acknowledge on joining and every year</label></li>
+        <li><label><input type="checkbox"> Background checks for new hires, as Indian law and your policy allow</label></li>
+        <li><label><input type="checkbox"> Job descriptions that include security responsibilities</label></li>
+      </ul>
+
+      <h2 id="cc2">CC2 Communication and information</h2>
+      <ul class="tick">
+        <li><label><input type="checkbox"> An information security policy, approved and dated</label></li>
+        <li><label><input type="checkbox"> Security awareness training at joining and every year, with completion records</label></li>
+        <li><label><input type="checkbox"> A system description: what the service is, its boundaries, its infrastructure and its data flows</label></li>
+        <li><label><input type="checkbox"> A way for customers and staff to report security issues</label></li>
+        <li><label><input type="checkbox"> Customer-facing commitments (MSA, SLA, DPA) listed and mapped to controls</label></li>
+      </ul>
+
+      <h2 id="cc3">CC3 Risk assessment</h2>
+      <ul class="tick">
+        <li><label><input type="checkbox"> A risk register with owners, ratings and treatment decisions</label></li>
+        <li><label><input type="checkbox"> A risk assessment done at least once a year, and after major changes</label></li>
+        <li><label><input type="checkbox"> Fraud risk considered as part of the risk assessment</label></li>
+        <li><label><input type="checkbox"> A vendor list with risk ratings for vendors that touch customer data</label></li>
+      </ul>
+
+      <h2 id="cc4">CC4 Monitoring activities</h2>
+      <ul class="tick">
+        <li><label><input type="checkbox"> Periodic review of whether controls are working, such as an internal audit or control self-assessment</label></li>
+        <li><label><input type="checkbox"> Deficiencies tracked to closure with owners and dates</label></li>
+        <li><label><input type="checkbox"> Vendor SOC reports or security reviews collected and reviewed every year</label></li>
+      </ul>
+
+      <h2 id="cc5">CC5 Control activities</h2>
+      <ul class="tick">
+        <li><label><input type="checkbox"> Policies for access, change, incident response, backup, vendor management and data retention</label></li>
+        <li><label><input type="checkbox"> Each policy has an owner and a review date</label></li>
+        <li><label><input type="checkbox"> Controls mapped to the risks they address</label></li>
+      </ul>
+
+      <h2 id="cc6">CC6 Logical and physical access</h2>
+      <ul class="tick">
+        <li><label><input type="checkbox"> SSO or a central identity provider for production and business systems</label></li>
+        <li><label><input type="checkbox"> MFA on every system holding customer data, and on cloud consoles</label></li>
+        <li><label><input type="checkbox"> Access granted by ticket with approval; removed within a defined time after an exit</label></li>
+        <li><label><input type="checkbox"> Quarterly access reviews of production, cloud and admin accounts, with evidence</label></li>
+        <li><label><input type="checkbox"> Encryption of customer data at rest and in transit</label></li>
+        <li><label><input type="checkbox"> Laptops managed: disk encryption, screen lock, patching, endpoint protection</label></li>
+        <li><label><input type="checkbox"> Office or data-centre physical access controlled, or inherited from your cloud provider's SOC report</label></li>
+      </ul>
+
+      <h2 id="cc7">CC7 System operations</h2>
+      <ul class="tick">
+        <li><label><input type="checkbox"> Centralised logging and alerting for production</label></li>
+        <li><label><input type="checkbox"> Vulnerability scanning on a schedule, with remediation timelines by severity</label></li>
+        <li><label><input type="checkbox"> An annual penetration test, with findings tracked to closure</label></li>
+        <li><label><input type="checkbox"> An incident response plan, tested at least once a year (a tabletop counts)</label></li>
+        <li><label><input type="checkbox"> CERT-In reporting within 6 hours built into the incident plan</label></li>
+        <li><label><input type="checkbox"> Backups that run on schedule, plus a restore test with a record of it</label></li>
+      </ul>
+
+      <h2 id="cc8">CC8 Change management</h2>
+      <ul class="tick">
+        <li><label><input type="checkbox"> Code changes go through pull requests with peer review</label></li>
+        <li><label><input type="checkbox"> No one can push straight to production without review (branch protection)</label></li>
+        <li><label><input type="checkbox"> Separate development, test and production environments</label></li>
+        <li><label><input type="checkbox"> Infrastructure changes tracked, for example as infrastructure-as-code or tickets</label></li>
+        <li><label><input type="checkbox"> An emergency change process, with approval after the fact</label></li>
+      </ul>
+
+      <h2 id="cc9">CC9 Risk mitigation</h2>
+      <ul class="tick">
+        <li><label><input type="checkbox"> A business continuity and disaster recovery plan, tested</label></li>
+        <li><label><input type="checkbox"> Vendor contracts with security and confidentiality clauses</label></li>
+        <li><label><input type="checkbox"> Cyber insurance considered and the decision recorded</label></li>
+      </ul>
+
+      <h2 id="next">What next</h2>
+      <p>Count the unticked items. If most sit in CC6 to CC8, the technical work is the bottleneck. If most sit in CC1 to CC5, you mainly need policies, owners and records, which usually go faster. Either way, a <a href="/soc-readiness.html">readiness assessment</a> turns this list into a dated plan your CPA firm can audit against.</p>
+      <p>Related: <a href="/guides/soc-2-type-1-vs-type-2.html">SOC 2 Type 1 vs Type 2</a> · <a href="/guides/soc-2-cost-india.html">SOC 2 cost in India</a> · <a href="/guides/who-can-sign-a-soc-2-report.html">Who can sign a SOC 2 report?</a></p>
+
+      <section class="sources">
+        <h2>Sources</h2>
+        <ul>
+          <li><a href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022">AICPA, 2017 Trust Services Criteria (with revised points of focus, 2022)</a></li>
+          <li><a href="https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf">CERT-In Directions under section 70B(6), 28 April 2022 (6-hour incident reporting)</a></li>
+        </ul>
+      </section>
+    </article>
+  </div>
+</section>

@@ -1,23 +1,33 @@
 ---
 layout: default
 styles: [illustrations.css]
-title: "ITGC Design, Testing & Remediation | Tunessey Labs"
-description: "IT general controls for SOX, statutory audits and SOC 1: access, change management, operations and backup controls designed, tested and fixed."
+title: "ITGC Testing & Remediation in India | Tunessey Labs"
+description: "ITGC testing in India for IFC reporting, SOX and SOC 1: access, change, operations and program development controls designed, tested and fixed before audit."
 service: "IT general controls (ITGC) design, testing and remediation"
 faqs:
   - q: "Can you be our external ITGC auditor?"
-    a: "No. The auditor who signs your financial statements tests ITGCs for their opinion. We prepare and test as your internal team."
+    a: "No. The auditor who signs your financial statements tests ITGCs for their own opinion. We prepare and test as your internal or co-sourced team, and hand over evidence the auditor can review."
   - q: "How is ITGC different from SOC 1?"
-    a: "ITGCs are the controls themselves. A SOC 1 report is a CPA firm's opinion on a service organisation's controls, and ITGCs make up a large part of it."
+    a: "ITGCs are the controls themselves. A SOC 1 report is a CPA firm's opinion on a service organisation's controls relevant to its customers' financial reporting, and ITGCs make up a large part of it."
   - q: "Do Indian companies need ITGC testing?"
-    a: "Yes, wherever internal financial controls are reported under the Companies Act, 2013. Auditors test ITGCs as part of that work."
+    a: "Where the statutory auditor must report on internal financial controls under section 143(3)(i) of the Companies Act, 2013, the auditor will look at ITGCs as part of that work. Some private companies are exempt from that auditor reporting, but their boards still own the controls."
+  - q: "Are private limited companies exempt from IFC reporting?"
+    a: "Some are. Since June 2017, auditors of one person companies, small companies, and private companies below the turnover or borrowing limits in the MCA notification need not report on internal financial controls. Check the current limits with your auditor before you rely on the exemption."
+  - q: "Does Ind AS change what ITGCs we need?"
+    a: "Not directly. The IFC reporting duty comes from the Companies Act, whichever accounting framework you use. Ind AS can add new systems and reports, such as lease or revenue engines, that then fall into ITGC scope."
+  - q: "Which systems are in scope?"
+    a: "Systems that produce or hold data that ends up in the financial statements: the ERP, payroll, billing, banking interfaces, and the databases, servers, cloud accounts and directories underneath them."
+  - q: "How long does ITGC remediation take?"
+    a: "A first test cycle usually takes a few weeks. Fixing a weak access or change process and then showing it has run long enough for testing usually takes one to two quarters."
+  - q: "Can ITGC work also help with DPDPA?"
+    a: "Partly. Access control, logging and backup controls tested for ITGC are also the kind of security safeguards the DPDP Act expects, so the same evidence can serve both."
 ---
 <section class="page-hero">
   <div class="container">
     <div class="row align-items-center g-5">
       <div class="col-lg-8">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Services</span><span aria-hidden="true">/</span><span aria-current="page">ITGC</span></nav>
-    <h1 class="mt-4 mb-4">IT general controls (ITGC): design, testing and remediation</h1>
+    <h1 class="mt-4 mb-4">IT general controls (ITGC) in India: design, testing and remediation</h1>
     <p class="mb-5">Get through your statutory audit, SOX review or SOC 1 without IT findings. We design the controls, test them as your auditor will, and fix what fails before the auditor arrives.</p>
     <a class="btn btn-brand btn-lg" href="/contact.html">Book a readiness call</a>
       </div>
@@ -34,66 +44,105 @@ faqs:
   </div>
 </section>
 
-<section class="section" aria-labelledby="what-h">
+<section class="section">
   <div class="container narrow">
-    <h2 id="what-h" class="h-section">What ITGCs are</h2>
-    <p class="lead-muted">ITGCs are the base-level IT controls that keep the systems behind your financial and operational reporting accurate and secure. If they fail, auditors cannot rely on any report those systems produce.</p>
-  </div>
-</section>
+    <article class="prose">
+      <p>ITGC testing in India usually starts because a statutory auditor, a US parent or a customer's auditor needs to rely on your systems. IT general controls are the base-level controls over who can get into your financial systems, how those systems change, and how they run day to day. If they fail, the auditor cannot rely on the reports and automated calculations those systems produce, and has to test far more by hand.</p>
 
-<section class="section section-wash" aria-labelledby="areas-h">
-  <div class="container narrow">
-    <h2 id="areas-h" class="h-section mb-4">The four ITGC areas we cover</h2>
-    <div class="table-wrap">
-      <table class="table-tl">
-        <thead><tr><th scope="col">Area</th><th scope="col">What we test</th></tr></thead>
-        <tbody>
-          <tr><td>Access to programs and data</td><td>User provisioning and removal, privileged access, periodic access reviews, password and MFA settings</td></tr>
-          <tr><td>Program change management</td><td>Change approval, testing, segregation of duties between developers and deployers, emergency changes</td></tr>
-          <tr><td>Computer operations</td><td>Job scheduling, monitoring, incident handling, backups and restores</td></tr>
-          <tr><td>Program development</td><td>System implementations, data migration and go-live controls</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
+      <nav class="toc" aria-label="On this page">
+        <strong>On this page</strong>
+        <ol>
+          <li><a href="#domains">The four ITGC domains</a></li>
+          <li><a href="#india">ITGC and IFC reporting in India</a></li>
+          <li><a href="#sox">ITGC for SOX and US parents</a></li>
+          <li><a href="#soc1">ITGC inside a SOC 1 report</a></li>
+          <li><a href="#approach">How we test</a></li>
+          <li><a href="#effort">Effort, timeline and fees</a></li>
+          <li><a href="#receive">What you receive</a></li>
+        </ol>
+      </nav>
 
-<section class="section" aria-labelledby="who-h">
-  <div class="container narrow">
-    <h2 id="who-h" class="h-section">Who needs ITGC work</h2>
-    <ul class="lead-muted">
-      <li>Listed companies and their subsidiaries under SOX or Indian internal financial controls (IFC) reporting</li>
-      <li>Service organisations preparing a SOC 1 report</li>
-      <li>Companies moving ERPs, finance systems or to the cloud</li>
-      <li>Any business whose auditor raised IT findings last year</li>
-    </ul>
-  </div>
-</section>
+      <h2 id="domains">The four ITGC domains</h2>
+      <p>Most auditors group ITGCs into four domains. The names vary between firms, but the content is consistent. ICAI's guidance on auditing internal financial controls uses similar headings: access security, system change control, and data centre and network operations.</p>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead><tr><th scope="col">Domain</th><th scope="col">Typical controls</th><th scope="col">Where findings usually come from</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Access to programs and data</strong></td><td>User provisioning and removal, privileged access, periodic user access reviews, password and MFA settings, segregation of duties in the ERP</td><td>Leavers still active, shared admin accounts, reviews done without evidence of action</td></tr>
+            <tr><td><strong>Program change management</strong></td><td>Change requests, testing, approval before release, separation between developers and people who deploy, emergency change follow-up</td><td>Developers with production access, changes with no approval trail, direct database edits</td></tr>
+            <tr><td><strong>Computer operations</strong></td><td>Batch job scheduling and monitoring, interface error handling, incident management, backups and restore tests</td><td>Failed jobs nobody followed up, backups never restored, no log of interface errors</td></tr>
+            <tr><td><strong>Program development</strong></td><td>Project governance for new systems, data migration checks, user acceptance testing, go-live sign-off</td><td>ERP migrations with no reconciliation of opening balances</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Cloud and SaaS do not remove these controls; they move them. In AWS, Azure or Google Cloud, access is managed through identity roles and change through CI/CD pipelines, and the auditor will ask for evidence from those tools instead of from a server room.</p>
 
-<section class="section section-wash" aria-labelledby="why-h">
-  <div class="container">
-    <h2 id="why-h" class="h-section mb-5">Why Tunessey Labs for ITGC</h2>
-    <div class="row g-4">
-      <div class="col-md-6 col-lg-4"><div class="card-tl"><h3>Risk-based, not a checklist</h3><p>We focus testing on the systems and risks that matter to your reporting.</p></div></div>
-      <div class="col-md-6 col-lg-4"><div class="card-tl"><h3>Modern environments</h3><p>AWS, Azure, GCP, Active Directory and Entra ID, CI/CD pipelines and SaaS ERPs.</p></div></div>
-      <div class="col-md-6 col-lg-4"><div class="card-tl"><h3>Audit-grade documentation</h3><p>Walkthroughs, test scripts and evidence your external auditor can rely on.</p></div></div>
-      <div class="col-md-6 col-lg-4"><div class="card-tl"><h3>Low disruption</h3><p>We collect evidence in planned batches, not ad hoc requests.</p></div></div>
-      <div class="col-md-6 col-lg-4"><div class="card-tl"><h3>Control ownership</h3><p>We leave your team owning the controls, with a monitoring calendar.</p></div></div>
-      <div class="col-md-6 col-lg-4"><div class="card-tl"><h3>Training</h3><p>Short sessions for control owners on what auditors will ask.</p></div></div>
-    </div>
-  </div>
-</section>
+      <h2 id="india">ITGC and IFC reporting in India</h2>
+      <p>In India, the main driver is the Companies Act, 2013. Section 143(3)(i) requires the statutory auditor's report to state whether the company has an adequate internal financial controls system in place and whether those controls operate effectively. Section 134(5)(e) puts the duty to lay down and maintain internal financial controls on the board, and defines them broadly: the policies and procedures that keep the business orderly and efficient, safeguard assets, prevent and detect fraud and error, and keep accounting records accurate, complete and on time.</p>
+      <p>ICAI's Guidance Note on Audit of Internal Financial Controls Over Financial Reporting, issued in September 2015, is the reference most Indian auditors follow. It treats general IT controls, such as program change and access controls, as part of the control environment the auditor must understand.</p>
+      <div class="callout"><p><strong>Private company exemption.</strong> Since June 2017, the auditor of a private company need not report on internal financial controls if it is a one person company or small company, or meets the turnover or borrowing limits in the MCA notification (turnover below ₹50 crore, or borrowings below ₹25 crore). The board still owns the controls, and investors, lenders and acquirers often test them anyway.</p></div>
+      <p>Whether you report under Ind AS or the older Indian accounting standards, the IFC duty is the same. What changes is the system landscape: new revenue, lease or expected-credit-loss calculations often sit in spreadsheets or add-on tools that need their own ITGC coverage.</p>
+      <h3>Where other Indian rules overlap</h3>
+      <ul>
+        <li><strong>DPDP Act, 2023 and DPDP Rules, 2025:</strong> access, logging and backup controls tested for ITGC also support the reasonable security safeguards a data fiduciary must keep. See our <a href="/dpdpa.html">DPDPA service</a> and <a href="/guides/dpdp-rules-checklist.html">DPDP Rules checklist</a>.</li>
+        <li><strong>CERT-In directions of 28 April 2022:</strong> issued under section 70B(6) of the IT Act, they cover incident reporting and logging. Log retention and time synchronisation controls can be tested in the same cycle as ITGC operations controls.</li>
+        <li><strong>RBI and SEBI regulated entities:</strong> banks, NBFCs, payment aggregators and SEBI-regulated entities have their own IT and cyber audit requirements. ITGC testing does not replace those audits, but the evidence often overlaps.</li>
+      </ul>
 
-<section class="section" aria-labelledby="get-h">
-  <div class="container narrow">
-    <h2 id="get-h" class="h-section mb-4">What you receive</h2>
-    <ul class="chips">
-      <li>ITGC risk and control matrix</li>
-      <li>Walkthrough narratives</li>
-      <li>Test results and exception log</li>
-      <li>Remediation plan</li>
-      <li>Control owner calendar</li>
-    </ul>
-    <p class="mt-4 mb-0"><strong>Related:</strong> <a href="/soc-readiness.html">SOC 1</a> · <a href="/soc-readiness.html">SOC 2</a> · <a href="/nist.html">NIST</a></p>
+      <h2 id="sox">ITGC for SOX and US parents</h2>
+      <p>Indian subsidiaries and global capability centres of US-listed groups usually test ITGCs for the group's Sarbanes-Oxley programme. Section 404(a) requires management to report on internal control over financial reporting, and section 404(b) adds the external auditor's attestation for filers it applies to. The group auditor will send instructions, a control list and testing deadlines; your job is to have evidence that matches.</p>
+      <p>We work to the group's control matrix and testing templates, so your results roll into the parent's SOX file without rework.</p>
+
+      <h2 id="soc1">ITGC inside a SOC 1 report</h2>
+      <p>If you run payroll, billing, payments, fund administration or finance and accounting work for clients, their auditors may ask for a SOC 1 report. SOC 1 is a CPA firm's examination of controls at a service organisation that are likely to be relevant to its customers' internal control over financial reporting. ITGCs over the systems you use for that service form much of the report. A licensed CPA firm issues it; we prepare you. See <a href="/soc-readiness.html">SOC 1, SOC 2 and SOC 3 readiness</a>, <a href="/guides/who-can-sign-a-soc-2-report.html">who can sign a SOC report</a> and <a href="/guides/soc-2-type-1-vs-type-2.html">Type 1 vs Type 2</a>, which applies to SOC 1 as well.</p>
+
+      <h2 id="approach">How we test</h2>
+      <ol>
+        <li><strong>Scope.</strong> List the financial statement areas, the applications behind them, and the databases, operating systems, cloud accounts and directories underneath.</li>
+        <li><strong>Risk and control matrix.</strong> Map each ITGC risk to a control, an owner and the evidence it produces.</li>
+        <li><strong>Walkthroughs.</strong> Follow one example of each control end to end and document it, so design gaps show up early.</li>
+        <li><strong>Operating effectiveness testing.</strong> Pick samples the way an auditor would, test them, and log every exception with its cause.</li>
+        <li><strong>Reports from the system.</strong> Check that the user lists, change logs and job reports used as evidence are complete and accurate, because auditors will not rely on them otherwise.</li>
+        <li><strong>Remediation and retest.</strong> Fix the process, let it run, then retest before the auditor's period-end.</li>
+      </ol>
+
+      <h2 id="effort">Effort, timeline and fees</h2>
+      <p>Indicative, for a mid-sized company with one ERP and a small number of supporting systems. More entities, systems or locations add time.</p>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead><tr><th scope="col">Phase</th><th scope="col">Typical duration</th><th scope="col">Your team's time</th></tr></thead>
+          <tbody>
+            <tr><td>Scoping and risk and control matrix</td><td>1 to 2 weeks</td><td>IT head and finance controller, a few hours each</td></tr>
+            <tr><td>Walkthroughs and design review</td><td>1 to 2 weeks</td><td>Control owners, about an hour per control</td></tr>
+            <tr><td>Operating effectiveness testing</td><td>2 to 4 weeks</td><td>Evidence in planned batches</td></tr>
+            <tr><td>Remediation</td><td>1 to 2 quarters, depending on findings</td><td>Owners of the failing controls</td></tr>
+            <tr><td>Retest and auditor handover</td><td>1 to 2 weeks</td><td>Light</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Fees for an ITGC engagement: {% include price.html key="itgc" %}. We confirm a fixed quote after the scoping call.</p>
+
+      <h2 id="receive">What you receive</h2>
+      <ul class="chips">
+        <li>ITGC risk and control matrix</li>
+        <li>Walkthrough narratives</li>
+        <li>Test results and exception log</li>
+        <li>Remediation plan</li>
+        <li>Control owner calendar</li>
+      </ul>
+      <p class="mt-4"><strong>Related:</strong> <a href="/soc-readiness.html">SOC 1 readiness</a> · <a href="/iso-27001.html">ISO 27001</a> · <a href="/nist.html">NIST</a> · <a href="/dpdpa.html">DPDPA</a></p>
+
+      <section class="sources" aria-labelledby="src-h">
+        <h2 id="src-h">Sources</h2>
+        <ul>
+          <li>ICAI, <a href="https://www.icai.org/post/11919">Guidance Note on Audit of Internal Financial Controls Over Financial Reporting</a> (September 2015), and the <a href="https://kb.icai.org/pdfs/PDFFile5b276a4c148d73.52290639.pdf">full text</a>, which covers sections 143(3)(i) and 134(5)(e) and general IT controls.</li>
+          <li>KPMG India, <a href="https://assets.kpmg.com/content/dam/kpmg/in/pdf/2017/06/FirstNotes-MCA-issues-relaxations-Companies-Act-2013.pdf">First Notes on MCA relaxations for private companies</a> (June 2017), on the section 143(3)(i) exemption published on 13 June 2017.</li>
+          <li>US SEC, <a href="https://www.sec.gov/rules/2006/08/internal-control-over-financial-reporting-exchange-act-periodic-reports-non">release on internal control over financial reporting</a>, covering sections 404(a) and 404(b).</li>
+          <li>AICPA &amp; CIMA, <a href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-1">SOC 1</a>.</li>
+          <li>PIB, <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=1826388">CERT-In directions under section 70B(6) of the IT Act</a>.</li>
+          <li>PIB, <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf">DPDP Rules, 2025 explainer</a> (17 November 2025).</li>
+        </ul>
+      </section>
+    </article>
   </div>
 </section>

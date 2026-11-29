@@ -1,28 +1,36 @@
 ---
 layout: default
 styles: [illustrations.css]
-title: "ISO 27001 Implementation & Readiness | Tunessey Labs"
-description: "ISO 27001 implementation for Indian companies: ISMS design, risk assessment, Statement of Applicability and internal audit before certification."
+title: "ISO 27001 Certification in India: Readiness | Tunessey Labs"
+description: "ISO 27001 certification in India: ISMS implementation, risk assessment, Statement of Applicability, internal audit and support up to your accredited audit."
 service: "ISO 27001 implementation and certification readiness"
 faqs:
   - q: "Can Tunessey Labs issue our ISO 27001 certificate?"
-    a: "No. Only an accredited certification body can. We implement your ISMS and prepare you for their audit."
-  - q: "How do we check a certificate is genuine?"
-    a: "Ask which accreditation body accredited the certification body (for example NABCB, UKAS or ANAB), then check the accreditation body's register."
+    a: "No. Only a certification body accredited for ISO/IEC 27001 can issue it. We implement your ISMS, run your internal audit and prepare you for that body's Stage 1 and Stage 2 audits."
+  - q: "How long does ISO 27001 certification take in India?"
+    a: "For a single-site company with a clear scope, we plan for about five to six months from kick-off to the end of Stage 2. Larger scopes, several sites or a weak starting point take longer."
+  - q: "Is our ISO 27001:2013 certificate still valid?"
+    a: "No. The transition period ended on 31 October 2025, and 2013 certificates are no longer valid after that date. You need an audit against ISO/IEC 27001:2022."
+  - q: "How many Annex A controls are there in ISO 27001:2022?"
+    a: "93, grouped into four themes: organisational (37), people (8), physical (14) and technological (34). You do not have to implement all of them, but you must justify every exclusion in your Statement of Applicability."
+  - q: "How do we check that a certification body is accredited?"
+    a: "Ask which accreditation body accredited it for ISO/IEC 27001, check that body's published list (NABCB in India), and look the certificate up on IAF CertSearch."
   - q: "What is a Statement of Applicability?"
-    a: "A document listing every Annex A control, whether it applies to you, and why. Auditors review it first."
+    a: "A document listing every Annex A control, whether it applies to you, why, and whether it is implemented. Certification auditors review it early and test against it."
   - q: "What is the difference between a major and a minor nonconformity?"
-    a: "A major one means a requirement is missing or failing, and it blocks certification until fixed. A minor one is a lapse that you must correct within an agreed time."
+    a: "A major nonconformity means a requirement is missing or not working, and certification cannot be granted until it is fixed and verified. A minor one is a lapse you must correct through an agreed corrective action plan."
+  - q: "Does ISO 27001 satisfy CERT-In, RBI or DPDPA requirements?"
+    a: "Not on its own. It gives you a management system that can absorb those requirements, but you still have to meet each regulation's specific rules, such as CERT-In's 6-hour incident reporting."
   - q: "We already have SOC 2. How much extra work is ISO 27001?"
-    a: "Many controls overlap. The main new work is the management system itself: risk assessment, the Statement of Applicability, internal audit and management review."
+    a: "Many controls overlap. The main new work is the management system itself: context and scope, risk assessment, the Statement of Applicability, internal audit and management review."
 ---
 <section class="page-hero">
   <div class="container">
     <div class="row align-items-center g-5">
       <div class="col-lg-8">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Services</span><span aria-hidden="true">/</span><span aria-current="page">ISO 27001</span></nav>
-    <h1 class="mt-4 mb-4">ISO 27001 implementation and certification readiness</h1>
-    <p class="mb-5">We build your management system, run your internal audit and prepare you for an accredited certification body, so the certificate arrives on the first attempt.</p>
+    <h1 class="mt-4 mb-4">ISO 27001 certification in India: implementation and readiness</h1>
+    <p class="mb-5">ISO 27001 certification in India is issued by an accredited certification body after a two-stage audit of your information security management system (ISMS). As your ISO 27001 consultant in India, we build that system, run your internal audit and prepare you for the certification body, so the audit finds a working system rather than a folder of policies.</p>
     <a class="btn btn-brand btn-lg" href="/contact.html">Book a readiness call</a>
       </div>
       <div class="col-lg-4"><img class="hero-illus" src="/assets/img/illustrations/iso-27001.svg" alt="" width="240" height="160"></div>
@@ -34,14 +42,166 @@ faqs:
   <div class="container narrow">
     <div class="signer">
       <strong>Who issues your certificate</strong>
-      <p class="mb-0 mt-2">ISO certificates are issued only by certification bodies accredited under ISO/IEC 17021-1, such as those accredited by NABCB in India. Because certification bodies may not consult for the clients they certify, implementation is our job and certification is theirs.</p>
+      <p class="mb-0 mt-2">ISO itself does not certify anyone. ISO 27001 certificates are issued by certification bodies accredited under ISO/IEC 17021-1, such as those accredited by NABCB in India. NABCB's own guidance is that consultancy and certification should be bought separately, so implementation is our job and certification is theirs.</p>
     </div>
   </div>
 </section>
 
 <section class="section" aria-labelledby="std-h">
   <div class="container">
-    <h2 id="std-h" class="h-section">The standards we implement</h2>
+    <h2 id="std-h" class="h-section">What ISO/IEC 27001:2022 actually requires</h2>
+    <p class="lead-muted mt-3">The standard has two parts. Clauses 4 to 10 are the management system: mandatory, with no exclusions. Annex A is a reference list of 93 controls that you select from, based on your risk assessment.</p>
+    <div class="table-wrap mt-4">
+      <table class="table-tl">
+        <thead>
+          <tr><th scope="col">Clause</th><th scope="col">Topic</th><th scope="col">What the auditor expects to see</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>4</strong></td><td>Context of the organisation</td><td>Internal and external issues, interested parties and their requirements, a defined ISMS scope, and the processes the ISMS needs</td></tr>
+          <tr><td><strong>5</strong></td><td>Leadership</td><td>Top management commitment, an information security policy, assigned roles and responsibilities</td></tr>
+          <tr><td><strong>6</strong></td><td>Planning</td><td>Risk assessment and treatment method, Statement of Applicability, security objectives, and planned handling of changes (new in 2022 as 6.3)</td></tr>
+          <tr><td><strong>7</strong></td><td>Support</td><td>Resources, competence, awareness, communication and controlled documented information</td></tr>
+          <tr><td><strong>8</strong></td><td>Operation</td><td>Risk assessments and treatment actually carried out, at planned intervals and after significant change</td></tr>
+          <tr><td><strong>9</strong></td><td>Performance evaluation</td><td>Monitoring and measurement, an internal audit programme and management review</td></tr>
+          <tr><td><strong>10</strong></td><td>Improvement</td><td>Continual improvement, and nonconformities handled through corrective action</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="mt-5">Annex A: 93 controls in four themes</h3>
+    <div class="table-wrap mt-3">
+      <table class="table-tl">
+        <thead>
+          <tr><th scope="col">Theme</th><th scope="col">Controls</th><th scope="col">Examples</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Organisational (A.5)</strong></td><td>37</td><td>Policies, asset inventory, supplier security, cloud services, incident management, ICT readiness for business continuity</td></tr>
+          <tr><td><strong>People (A.6)</strong></td><td>8</td><td>Screening, terms of employment, awareness training, remote working, reporting security events</td></tr>
+          <tr><td><strong>Physical (A.7)</strong></td><td>14</td><td>Secure areas, physical entry, physical security monitoring, equipment and media handling</td></tr>
+          <tr><td><strong>Technological (A.8)</strong></td><td>34</td><td>Access rights, secure configuration, logging, monitoring, data masking, data leakage prevention, secure coding</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-3 mb-0">The 2022 edition cut the control count from 114 to 93 by merging older controls and added 11 new ones, including threat intelligence, information security for cloud services, configuration management, data masking, monitoring activities and secure coding.</p>
+  </div>
+</section>
+
+<section class="section pt-0" aria-labelledby="trans-h">
+  <div class="container narrow">
+    <h2 id="trans-h" class="h-section">Still holding a 2013 certificate?</h2>
+    <div class="callout">
+      <p>The transition period from ISO/IEC 27001:2013 to the 2022 edition ended on <strong>31 October 2025</strong>. A 2013 certificate is no longer valid after that date. If yours was not transitioned in time, you need a fresh audit against ISO/IEC 27001:2022, and any customer contract or tender that asks for a current certificate will treat the old one as lapsed.</p>
+    </div>
+    <p class="mb-0">Certification bodies also moved to a new rulebook for themselves. ISO/IEC 27006-1:2024 replaced the 2015 edition, with all clients to be audited under it by 31 March 2026. It changed how audit time is calculated, which is why some renewal quotes now look different from the last cycle.</p>
+  </div>
+</section>
+
+<section class="section section-wash" aria-labelledby="phase-h">
+  <div class="container">
+    <h2 id="phase-h" class="h-section">Implementation phases and timeline</h2>
+    <p class="lead-muted mt-3">Indicative weeks for a single-site company of up to a few hundred people with a clear scope. Your plan is set after scoping.</p>
+    <div class="table-wrap mt-4">
+      <table class="table-tl">
+        <thead>
+          <tr><th scope="col">Phase</th><th scope="col">Weeks</th><th scope="col">Who</th><th scope="col">Main outputs</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>1. Scope and gap assessment</strong></td><td>1–3</td><td>Tunessey, with your leadership</td><td>Scope statement, context and interested parties, gap report against clauses 4–10 and Annex A</td></tr>
+          <tr><td><strong>2. Risk assessment and treatment</strong></td><td>3–6</td><td>Tunessey, with asset and process owners</td><td>Risk method, risk register, treatment plan, draft Statement of Applicability</td></tr>
+          <tr><td><strong>3. Policies and controls</strong></td><td>5–14</td><td>Your teams, guided by Tunessey</td><td>Policy and procedure set, technical controls in place, supplier and HR controls, awareness training</td></tr>
+          <tr><td><strong>4. Operate and collect evidence</strong></td><td>10–18</td><td>Your teams</td><td>Records that controls are running: access reviews, logs, incident tickets, training records</td></tr>
+          <tr><td><strong>5. Internal audit</strong></td><td>16–20</td><td>Tunessey (independent of the people who built each area)</td><td>Internal audit report against every clause and selected controls, corrective actions</td></tr>
+          <tr><td><strong>6. Management review</strong></td><td>18–21</td><td>Your top management, facilitated by Tunessey</td><td>Minuted review with decisions on risks, objectives and resources</td></tr>
+          <tr><td><strong>7. Certification audits</strong></td><td>20–26</td><td>Accredited certification body</td><td>Stage 1 and Stage 2 reports, then the certification decision</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-3 mb-0">The biggest swing factor is phase 4. Auditors want to see controls operating, not just written down, so a few weeks of real records before Stage 2 saves trouble later.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="audit-h">
+  <div class="container">
+    <h2 id="audit-h" class="h-section">Stage 1, Stage 2 and the three-year cycle</h2>
+    <div class="row g-4 mt-2">
+      <div class="col-md-6"><div class="card-tl h-100"><h3>Stage 1</h3><p class="mb-0">The certification body reviews your documented ISMS and judges whether you are ready for Stage 2: scope, risk assessment, Statement of Applicability, internal audit and management review. Gaps found here are cheaper to fix than at Stage 2.</p></div></div>
+      <div class="col-md-6"><div class="card-tl h-100"><h3>Stage 2</h3><p class="mb-0">The auditors evaluate whether the system is implemented and effective: they interview staff, sample records and test controls across the scope. Any major nonconformity must be corrected and verified before a certificate is granted.</p></div></div>
+    </div>
+    <div class="table-wrap mt-5">
+      <table class="table-tl">
+        <thead>
+          <tr><th scope="col">When</th><th scope="col">Audit</th><th scope="col">Rule</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Year 0</strong></td><td>Initial certification (Stage 1 + Stage 2)</td><td>The three-year cycle starts on the certification decision</td></tr>
+          <tr><td><strong>Year 1</strong></td><td>First surveillance audit</td><td>No more than 12 months after the initial certification decision</td></tr>
+          <tr><td><strong>Year 2</strong></td><td>Second surveillance audit</td><td>At least once each calendar year outside recertification years</td></tr>
+          <tr><td><strong>Year 3</strong></td><td>Recertification audit</td><td>Completed before expiry to keep the certificate continuous</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-3 mb-0">Surveillance audits sample part of the ISMS each year, but internal audit, management review and corrective action must be running every year. That is what our ongoing support covers.</p>
+  </div>
+</section>
+
+<section class="section section-wash" aria-labelledby="acc-h">
+  <div class="container narrow">
+    <h2 id="acc-h" class="h-section">How to check a certification body is accredited</h2>
+    <p class="mt-3">An ISO 27001 certificate is only as credible as the body that issued it. Before you sign a quote:</p>
+    <ol>
+      <li><strong>Ask who accredited them for ISO/IEC 27001 specifically.</strong> Accreditation for ISO 9001 does not cover information security.</li>
+      <li><strong>Check the accreditation body.</strong> It should be a signatory to the international recognition arrangement run by IAF, now part of Global Accreditation Cooperation Incorporated. In India that is NABCB, under the Quality Council of India, which is an IAF MLA signatory for ISO/IEC 27001. NABCB publishes its list of accredited management system certification bodies on its website.</li>
+      <li><strong>Search IAF CertSearch.</strong> It holds only accredited certificates. If a body's certificates for other clients do not appear there, ask why.</li>
+      <li><strong>Read the scope on a sample certificate.</strong> It should name the ISMS scope and the Statement of Applicability version, not just "information security".</li>
+      <li><strong>Be wary of accreditation bodies you have never heard of.</strong> NABCB warns that private "accreditation" bodies outside the IAF arrangement are not overseen and their credentials are largely unknown.</li>
+    </ol>
+    <p class="mb-0">STQC, under MeitY, is one example of an Indian certification body whose ISMS scheme is NABCB-accredited. We share a shortlist of accredited bodies and help you compare their proposals; you choose and contract with the certification body directly.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="cost-h">
+  <div class="container">
+    <h2 id="cost-h" class="h-section">What ISO 27001 costs</h2>
+    <p class="lead-muted mt-3">You pay two parties: us for readiness, and the certification body for its audits. They are separate contracts.</p>
+    <div class="table-wrap mt-4">
+      <table class="table-tl">
+        <thead>
+          <tr><th scope="col">Item</th><th scope="col">Paid to</th><th scope="col">Indicative fee</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>ISMS implementation and certification readiness</strong></td><td>Tunessey Labs</td><td>{% include price.html key="iso27001" %}</td></tr>
+          <tr><td><strong>Annual surveillance-year support</strong> (internal audit, management review, audit support)</td><td>Tunessey Labs</td><td>{% include price.html key="iso27001_surveillance" %} per year</td></tr>
+          <tr><td><strong>Stage 1 and Stage 2 audits</strong></td><td>Certification body</td><td>Quoted by the certification body: audit days multiplied by its day rate. No public rate card we could verify; varies by body and scope.</td></tr>
+          <tr><td><strong>Surveillance and recertification audits</strong></td><td>Certification body</td><td>Quoted by the certification body for each year of the cycle</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-3 mb-0">Certification-body audit time for an ISMS is calculated under Annex C of ISO/IEC 27006-1, mainly from the number of people working within your scope (including contractors) and the complexity of your environment. Ask every certification body for its audit-day calculation in writing. For a full breakdown of the three-year cost, see our <a href="/guides/iso-27001-cost-india.html">ISO 27001 certification cost in India guide</a>.</p>
+  </div>
+</section>
+
+<section class="section section-wash" aria-labelledby="india-h">
+  <div class="container">
+    <h2 id="india-h" class="h-section">ISO 27001 certification in India: overlap with Indian regulation</h2>
+    <p class="lead-muted mt-3">ISO 27001 is voluntary for most companies, but your ISMS is the natural place to run Indian regulatory controls. We build them into the risk register and Statement of Applicability so one system answers both.</p>
+    <div class="table-wrap mt-4">
+      <table class="table-tl">
+        <thead>
+          <tr><th scope="col">Regulation</th><th scope="col">Who it applies to</th><th scope="col">Where it meets ISO 27001</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>CERT-In Directions, 28 April 2022</strong></td><td>Service providers, intermediaries, data centres, body corporates and government organisations</td><td>Report specified incidents to CERT-In within 6 hours of noticing them; keep ICT logs for a rolling 180 days within India; sync clocks to NIC or NPL time servers. Maps to incident management (A.5.24–A.5.28), logging (A.8.15) and clock synchronisation (A.8.17).</td></tr>
+          <tr><td><strong>RBI Master Direction on IT Governance, Risk, Controls and Assurance Practices (7 November 2023)</strong></td><td>Banks, Top, Upper and Middle Layer NBFCs, credit information companies, all-India financial institutions; in effect from 1 April 2024</td><td>Requires vendor risk assessment for third-party arrangements and that service providers follow the entity's security policies. Your ISMS evidence answers the vendor due diligence that RBI-regulated customers send you.</td></tr>
+          <tr><td><strong>SEBI Cybersecurity and Cyber Resilience Framework (CSCRF), 20 August 2024</strong></td><td>SEBI-regulated entities</td><td>ISO 27001 certification is mandatory for market infrastructure institutions and Qualified REs. Their technology vendors are increasingly asked for the same.</td></tr>
+          <tr><td><strong>DPDP Act 2023 and DPDP Rules 2025 (notified 13 November 2025)</strong></td><td>Any Data Fiduciary processing digital personal data in India</td><td>Rule 6 lists reasonable security safeguards such as encryption, masking, access control and processor contract terms; Rule 7 sets a 72-hour breach report to the Data Protection Board. Failing to take safeguards can attract a penalty of up to ₹250 crore. Add ISO/IEC 27701 if you want a certifiable privacy extension. See our <a href="/dpdpa.html">DPDPA service</a>.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="stds-h">
+  <div class="container">
+    <h2 id="stds-h" class="h-section">Related ISO standards we implement</h2>
     <div class="table-wrap mt-4">
       <table class="table-tl">
         <thead>
@@ -59,24 +219,7 @@ faqs:
   </div>
 </section>
 
-<section class="section section-wash" aria-labelledby="journey-h">
-  <div class="container">
-    <h2 id="journey-h" class="h-section mb-5">The certification journey</h2>
-    <ol class="steps">
-      <li><h3>Scope and context</h3><p><strong>Tunessey.</strong> Define what the management system covers and why.</p></li>
-      <li><h3>Plan and implement</h3><p><strong>Tunessey.</strong> Risk assessment, risk treatment plan, Statement of Applicability, policies, Annex A controls.</p></li>
-      <li><h3>Internal audit and management review</h3><p><strong>Tunessey.</strong> A full rehearsal against every clause, required before certification.</p></li>
-      <li><h3>Stage 1 audit</h3><p><strong>Certification body.</strong> A review of your documentation and readiness.</p></li>
-      <li><h3>Stage 2 audit</h3><p><strong>Certification body.</strong> Tests that the system works in practice across the organisation.</p></li>
-      <li><h3>Close nonconformities</h3><p><strong>You, with Tunessey.</strong> Fix findings and show the fixes work.</p></li>
-      <li><h3>Certificate issued</h3><p><strong>Certification body.</strong> Valid for three years.</p></li>
-      <li><h3>Surveillance audits</h3><p><strong>Certification body,</strong> each year, with Tunessey keeping you ready.</p></li>
-      <li><h3>Recertification</h3><p><strong>Certification body,</strong> every three years.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="get-h">
+<section class="section pt-0" aria-labelledby="get-h">
   <div class="container">
     <h2 id="get-h" class="h-section mb-4">What you receive</h2>
     <ul class="chips">
@@ -84,10 +227,34 @@ faqs:
       <li>Risk assessment and treatment plan</li>
       <li>Statement of Applicability</li>
       <li>Policy and procedure set</li>
+      <li>Regulatory control mapping (CERT-In, RBI, SEBI, DPDPA)</li>
       <li>Internal audit report</li>
       <li>Management review pack</li>
-      <li>Certification-body shortlist</li>
+      <li>Accredited certification-body shortlist</li>
     </ul>
-    <p class="mt-5 mb-0"><strong>Related:</strong> <a href="/soc-readiness.html">SOC 2</a> · <a href="/nist.html">NIST</a> · <a href="/hitrust.html">HITRUST</a></p>
+    <p class="mt-5 mb-0"><strong>Related:</strong> <a href="/soc-readiness.html">SOC 2 readiness</a> · <a href="/nist.html">NIST</a> · <a href="/hitrust.html">HITRUST</a> · <a href="/guides/iso-27001-cost-india.html">ISO 27001 cost in India</a> · <a href="/guides/dpdp-rules-checklist.html">DPDP Rules checklist</a></p>
+  </div>
+</section>
+
+<section class="section pt-0">
+  <div class="container narrow">
+    <section class="sources" aria-labelledby="src-h">
+      <h2 id="src-h" class="h5">Sources</h2>
+      <ul>
+        <li>ANAB (ANSI National Accreditation Board), <a href="https://blog.ansi.org/anab/iso-iec-27001-2013-2022-comparison/" rel="noopener">ISO/IEC 27001:2013 and 2022 comparison</a>: 93 controls, 11 new, clause changes, transition dates</li>
+        <li>DQS, <a href="https://www.dqsglobal.com/blog/new-iso-27001-2022-key-changes" rel="noopener">ISO 27001:2022 key changes</a>: controls per theme</li>
+        <li>SGS, <a href="https://www.sgs.com/en/news/2025/09/last-chance-to-transition-to-iso-iec-27001-2022-and-next-steps-if-you-miss-the-deadline" rel="noopener">Transition deadline of 31 October 2025</a></li>
+        <li>IAF MD 29, <a href="https://sac-accreditation.gov.sg/files/Documents/IAF_MD_29_27006_1_Transition_21052024.pdf" rel="noopener">Transition requirements for ISO/IEC 27006-1:2024</a></li>
+        <li>ISO/IEC 17021-1:2015 clause 9, <a href="https://cdn-v2.iasonline.org/wp-content/uploads/2021/02/17021-1-2015-Section-9-1.pdf" rel="noopener">certification cycle, Stage 1, Stage 2, surveillance</a></li>
+        <li>ISO, <a href="https://help.iso.org/en/articles/424922-how-to-verify-an-accredited-certification" rel="noopener">How to verify an accredited certification</a></li>
+        <li>IAF, <a href="https://iaf.nu/articles/IAF_MEM_India/469" rel="noopener">NABCB MLA signatory scope</a> and <a href="https://iaf.nu/en/news/global-accreditation-cooperation-incorporated-launch-unifies-international-accreditation-organisations-and-strengthens-worldwide-trust/" rel="noopener">Global Accreditation Cooperation Incorporated launch</a></li>
+        <li>NABCB, <a href="https://nabcb.qci.org.in/wp-content/uploads/2023/08/BCB-601_Guidelines-for-Tenders_May-2020.pdf" rel="noopener">BCB 601 Guidelines for tenders</a> and <a href="https://nabcb.qci.org.in/wp-content/uploads/2026/06/Advisory.pdf" rel="noopener">Advisory on accredited conformity assessment</a></li>
+        <li>STQC, <a href="https://stqc.gov.in/information-security-management-system-isms" rel="noopener">ISMS certification scheme</a></li>
+        <li>CERT-In, <a href="https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf" rel="noopener">Directions under section 70B(6) of the IT Act, 28 April 2022</a></li>
+        <li>RBI, <a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12562" rel="noopener">Master Direction on IT Governance, Risk, Controls and Assurance Practices</a></li>
+        <li>SEBI, <a href="https://nsearchives.nseindia.com/content/circulars/INSP63502.pdf" rel="noopener">CSCRF circular SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113</a> (copy hosted by NSE)</li>
+        <li>PIB, <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf" rel="noopener">DPDP Rules 2025 notified</a>; DSCI, <a href="https://www.dsci.in/files/content/knowledge-centre/2025/Insight-Brief-on-DPDP-Rules.pdf" rel="noopener">Insight brief on DPDP Rules</a> (Rules 6 and 7)</li>
+      </ul>
+    </section>
   </div>
 </section>

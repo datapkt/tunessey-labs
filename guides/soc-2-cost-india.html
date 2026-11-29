@@ -1,0 +1,238 @@
+---
+layout: default
+title: "SOC 2 Certification Cost in India (2026) | Tunessey Labs"
+description: "SOC 2 certification cost in India for 2026: CPA audit fees, readiness, compliance platforms, pen testing, team time, Type 1 vs Type 2, renewals and red flags."
+h1: "SOC 2 certification cost in India: a line-by-line budget"
+author: lead
+reviewer: reviewer_cpa
+updated: 2026-11-29
+guide: true
+faqs:
+  - q: "How much does SOC 2 cost for an Indian company?"
+    a: "It is the sum of five lines: readiness work, the CPA firm's audit fee, any compliance platform, a penetration test and your own team's time. Public market data puts the auditor fee alone at roughly US$7,500 to over US$100,000 depending on company size and report type."
+  - q: "Is there such a thing as a SOC 2 certificate?"
+    a: "No. SOC 2 is an attestation report in which a licensed CPA firm gives its opinion on your controls. A provider selling a cheap SOC 2 certificate is a warning sign."
+  - q: "Why is a Type 2 more expensive than a Type 1?"
+    a: "A Type 2 tests whether controls worked over an observation period, so the auditor samples evidence across months instead of checking design at one date. You also carry the cost of running every control for the whole period."
+  - q: "Do we pay for SOC 2 every year?"
+    a: "Usually yes. Customers tend to ask for a current report, so most companies renew the Type 2 annually. The audit fee, platform subscription and penetration test recur; most readiness work does not."
+  - q: "Do we need a compliance automation platform?"
+    a: "No. It is optional. A platform can save evidence-collection time, but small teams with few systems can run SOC 2 on well-organised shared drives and a ticketing tool."
+  - q: "Can an Indian CA firm do our SOC 2 audit more cheaply?"
+    a: "An Indian CA firm cannot issue a SOC 2 report. The report must come from a CPA firm licensed by a US state board of accountancy."
+  - q: "Does SOC 2 cover our CERT-In and DPDPA obligations?"
+    a: "No, but the controls overlap. Logging, incident response and access control built for SOC 2 can be designed to meet CERT-In's 6-hour reporting and 180-day log retention and to support DPDPA security safeguards."
+  - q: "Is the penetration test mandatory for SOC 2?"
+    a: "The Trust Services Criteria do not name a specific test you must buy, but most auditors and enterprise customers expect regular independent security testing as evidence that your monitoring works."
+---
+<section class="page-hero">
+  <div class="container narrow">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/guides/">Guides</a><span aria-hidden="true">/</span><span aria-current="page">SOC 2 cost in India</span></nav>
+    <h1 class="mt-4 mb-3">SOC 2 certification cost in India: a line-by-line budget</h1>
+    {% include byline.html %}
+    <p class="mb-0">The SOC 2 certification cost for a company in India is the total of five lines: readiness work, the CPA firm's audit fee, a compliance platform (optional), a penetration test and your own team's time. Public market data puts the auditor's fee alone at roughly US$7,500 to US$60,000 for a Type 1 and US$12,000 to over US$100,000 for a Type 2, depending mainly on company size and scope. This guide breaks down each line, shows what changes between Type 1 and Type 2, what recurs every year, and how to spot offers that are too cheap to be real.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <article class="prose">
+      <nav class="toc" aria-label="On this page">
+        <strong>On this page</strong>
+        <ol>
+          <li><a href="#not-a-certificate">First: you are buying a report, not a certificate</a></li>
+          <li><a href="#components">SOC 2 cost components</a></li>
+          <li><a href="#by-size">SOC 2 cost by company size</a></li>
+          <li><a href="#drivers">What moves the auditor's quote</a></li>
+          <li><a href="#type1-type2">Type 1 vs Type 2: the cost difference</a></li>
+          <li><a href="#renewal">Annual renewal costs</a></li>
+          <li><a href="#india">SOC 2 certification cost in India: local factors</a></li>
+          <li><a href="#cut-cost">How to cut cost without cutting corners</a></li>
+          <li><a href="#red-flags">Red flags: cheap "SOC 2 certificates"</a></li>
+          <li><a href="#worksheet">Budget worksheet</a></li>
+          <li><a href="#sources">Sources</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="not-a-certificate">First: you are buying a report, not a certificate</h2>
+      <p>People search for "SOC 2 certification", but SOC 2 is not a certification. It is an examination-level attestation engagement: a licensed CPA firm tests your controls against the AICPA's Trust Services Criteria and issues a report containing its opinion. An AICPA vice president put it plainly in an April 2026 Journal of Accountancy interview: SOC 2 is not a certification.</p>
+      <p>This matters for your budget in two ways. First, there is no fixed "certificate fee". The audit is priced on the work the CPA firm has to do, which depends on your scope. Second, it explains why prices vary so much: a real examination involves planning, walkthroughs, sampling and testing by a firm that puts its licence behind the opinion. Anything priced as if it were a form to fill in deserves suspicion (see <a href="#red-flags">red flags</a>).</p>
+      <div class="callout"><p><strong>Who does what.</strong> Tunessey Labs does readiness: scoping, gap assessment, remediation and audit coordination. We do not audit, sign or issue SOC reports. Only a licensed CPA firm can. Read <a href="/guides/who-can-sign-a-soc-2-report.html">who can sign a SOC 2 report</a> before you shortlist auditors.</p></div>
+
+      <h2 id="components">SOC 2 cost components</h2>
+      <p>Every SOC 2 budget has the same lines. The third-party figures below are typical market ranges from public sources, in US dollars because most US CPA firms and platforms publish or quote in dollars. They vary with scope, and your quotes may fall outside them.</p>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Cost line</th><th scope="col">Who you pay</th><th scope="col">Typical market range (varies)</th><th scope="col">Notes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Readiness and remediation support</strong></td><td>A readiness consultant (not your auditor)</td><td>Tunessey Labs, Type 1 readiness: {% include price.html key="soc2_type1" %}<br>Tunessey Labs, Type 2 readiness: {% include price.html key="soc2_type2" %}<br>Market: gap assessment US$5,000–25,000 (Drata, 2026)</td><td>Scoping, gap assessment, policies, control design, evidence set-up, audit coordination. Optional if you have in-house SOC experience.</td></tr>
+            <tr><td><strong>CPA audit fee, Type 1</strong></td><td>A licensed CPA firm</td><td>US$7,500–15,000 for small and mid-size companies; US$20,000–60,000 for large organisations (Drata, 2026)</td><td>Tests control design at a single date.</td></tr>
+            <tr><td><strong>CPA audit fee, Type 2</strong></td><td>A licensed CPA firm</td><td>US$12,000–20,000 for small and mid-size companies; US$30,000–100,000+ for large organisations (Drata, 2026)</td><td>Tests whether controls operated over an observation period.</td></tr>
+            <tr><td><strong>Compliance platform subscription</strong></td><td>Platform vendor</td><td>Median annual contract about US$20,000–25,000; reported deals from about US$7,500 to US$68,000 a year (Vendr buyer data, February 2026)</td><td>Optional. Automates evidence collection and policy tracking. Annual, so it recurs.</td></tr>
+            <tr><td><strong>Penetration test</strong></td><td>An independent testing firm</td><td>US$5,000–15,000 (Drata, 2026)</td><td>Most auditors and buyers expect one at least annually. Price depends on the number of applications, APIs and environments.</td></tr>
+            <tr><td><strong>Internal team time</strong></td><td>Your payroll</td><td>No reliable public range; estimate it yourself (see <a href="#worksheet">worksheet</a>)</td><td>Often the largest hidden cost: engineering, IT, HR and a compliance owner.</td></tr>
+            <tr><td><strong>Tools and policy gaps</strong></td><td>Various vendors</td><td>Depends entirely on what you already have</td><td>Typical gaps: device management, centralised logging, vulnerability scanning, background checks, security awareness training, a ticketing tool for change management.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>A few points the table cannot show. The platform line is optional, and the median figures come from buyers of three well-known platforms in the US market; regional pricing and smaller vendors can be lower. Tool gaps are often cheaper than expected because many Indian SaaS companies already pay for cloud-native logging and identity tools they have not fully switched on. Internal time is the line most companies forget, and the one that most often delays the audit.</p>
+
+      <h2 id="by-size">SOC 2 cost by company size</h2>
+      <p>Two public sources give size-based ranges. We show them as published. They are planning figures, not quotes.</p>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Company profile</th><th scope="col">Illustrative first-year total, Type 2 (Drata, 2026)</th><th scope="col">What usually sits inside that total</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Startup</strong> (about 25 employees)</td><td>About US$28,000</td><td>Small-firm audit fee, a light gap assessment, a pen test, perhaps a platform</td></tr>
+            <tr><td><strong>Mid-size</strong> (about 100 employees)</td><td>About US$75,000</td><td>More systems in scope, more people to onboard into controls, a fuller readiness project</td></tr>
+            <tr><td><strong>Large</strong> (500+ employees)</td><td>About US$180,000+</td><td>Larger audit firm, multiple Trust Services Criteria categories, more locations and subservice organisations</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Audit fees also differ by type of CPA firm. SOC2Auditors.org, an ad-supported directory, publishes planning bands built from firms' own listed estimates (refreshed November 2026):</p>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Type of CPA firm</th><th scope="col">Type 1 planning band</th><th scope="col">Type 2 planning band</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Assurance specialist firms</td><td>US$10,000–24,000</td><td>US$15,000–45,000</td></tr>
+            <tr><td>Full-service mid-tier CPA firms</td><td>US$15,000–36,500</td><td>US$25,000–62,500</td></tr>
+            <tr><td>Big 4 firms</td><td>US$40,000–145,000</td><td>US$65,000–200,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The directory itself describes these as planning values, not observed transaction prices. Use them to sanity-check quotes, not to negotiate.</p>
+
+      <h2 id="drivers">What moves the auditor's quote</h2>
+      <p>CPA firms price on hours. These are the factors that change the hours:</p>
+      <ul>
+        <li><strong>Trust Services Criteria in scope.</strong> Security is always included. Each extra category (Availability, Processing Integrity, Confidentiality, Privacy) adds criteria to test. Add them only when a contract or service promise needs them.</li>
+        <li><strong>Systems and boundaries.</strong> One production platform on one cloud is cheaper to examine than three products, two clouds and an on-premises data centre.</li>
+        <li><strong>Report type and period.</strong> A Type 2 costs more than a Type 1; a longer observation period means more samples.</li>
+        <li><strong>Subservice organisations.</strong> Most Indian SaaS companies rely on AWS, Azure or Google Cloud. Using the "carve-out" method, where your report relies on the cloud provider's own SOC report rather than testing its controls, keeps scope down.</li>
+        <li><strong>Your readiness.</strong> Auditors spend more time, and sometimes charge more, when evidence is scattered, late or inconsistent. A clean evidence set is the single biggest lever you control.</li>
+        <li><strong>Locations and people.</strong> More offices, more teams and more joiners and leavers mean more samples for access and HR controls.</li>
+      </ul>
+
+      <h2 id="type1-type2">Type 1 vs Type 2: the cost difference</h2>
+      <p>A Type 1 report covers whether your controls are suitably designed and in place at a single date. A Type 2 covers whether they also operated effectively over an observation period agreed with your auditor. On the Drata ranges above, a small or mid-size company pays roughly US$4,500–5,000 more in audit fee for a Type 2, and a large organisation considerably more.</p>
+      <p>The bigger difference is not the audit fee. During a Type 2 observation period you must run every control, every time, and keep the evidence: quarterly access reviews, change approvals, vulnerability remediation, onboarding and offboarding checks, incident drills. That is sustained internal time, and if a control fails the exception appears in your report.</p>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Path</th><th scope="col">Audit fees paid in year one</th><th scope="col">When it makes sense</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Type 1 first, then Type 2</td><td>Two (Type 1, then Type 2)</td><td>A customer needs proof within weeks; you want a dry run with the auditor before the observation period</td></tr>
+            <tr><td>Straight to Type 2</td><td>One</td><td>No urgent deal pressure; controls are already running; you want to avoid paying twice</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Ask your auditor whether they discount a Type 2 that follows their own Type 1, since much of the planning carries over. For a full comparison, see <a href="/guides/soc-2-type-1-vs-type-2.html">SOC 2 Type 1 vs Type 2</a>.</p>
+
+      <h2 id="renewal">Annual renewal costs</h2>
+      <p>A SOC 2 report covers a past period, so it ages. Enterprise customers usually ask for the most recent report at each renewal, which in practice means an annual Type 2. Between reports, management may issue a "bridge letter" to cover the gap; it is a statement by your company, not by the auditor, so buyers treat it as a stopgap.</p>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Cost line</th><th scope="col">Year one</th><th scope="col">Year two onwards</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Readiness and remediation</td><td>Full project</td><td>Much smaller: scope changes, new systems, control refresh</td></tr>
+            <tr><td>CPA audit fee</td><td>Yes</td><td>Yes, every year</td></tr>
+            <tr><td>Compliance platform</td><td>Yes, if used</td><td>Yes, annual subscription</td></tr>
+            <tr><td>Penetration test</td><td>Yes</td><td>Yes, usually annually</td></tr>
+            <tr><td>Internal team time</td><td>High (building controls)</td><td>Steady (running controls)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Plan for criteria changes too. In October 2026 the AICPA's SOC 2 Working Group published an exposure draft revising the Trust Services Criteria, including new points of focus on AI governance and model monitoring. Comments close on 15 January 2027, and if approved the changes would apply to engagements beginning on or after 31 December 2027. Budget a small refresh of your control matrix before your 2028 audit cycle.</p>
+
+      <h2 id="india">SOC 2 certification cost in India: local factors</h2>
+      <p>Indian companies have some costs, and some savings, that US-focused cost guides miss.</p>
+      <h3>Currency</h3>
+      <p>US CPA firms and global platforms often invoice in US dollars. Agree the currency and any exchange-rate terms in the engagement letter, and keep a buffer in your rupee budget.</p>
+      <h3>CERT-In directions</h3>
+      <p>CERT-In's directions of 28 April 2022 require covered entities to report specified cyber incidents within 6 hours of noticing them and to keep ICT system logs for a rolling 180 days within Indian jurisdiction. Build your SOC 2 logging and incident-response controls to meet these from day one, so you pay for one design rather than two.</p>
+      <h3>RBI-regulated customers</h3>
+      <p>If you sell to banks or NBFCs, the RBI's Master Direction on Outsourcing of IT Services (10 April 2023, effective 1 October 2023) requires them to audit their service providers, but lets them rely on globally recognised certifications in place of independent audits based on their risk assessment. A current SOC 2 report can reduce the number of customer audits you host, which is a real saving in team time.</p>
+      <h3>SEBI-regulated customers</h3>
+      <p>SEBI's Cybersecurity and Cyber Resilience Framework (circular dated 20 August 2024) makes regulated entities accountable for third-party services and requires cyber audits by CERT-In empanelled auditing organisations. A SOC 2 report does not replace that audit. Budget for both if your customers are brokers, exchanges or other SEBI-regulated entities.</p>
+      <h3>DPDPA</h3>
+      <p>The Digital Personal Data Protection Rules, 2025 were notified on 13 November 2025, with phased compliance over 18 months. The highest penalty, up to ₹250 crore, applies to failure to take reasonable security safeguards. SOC 2 security controls give you documented, tested evidence of those safeguards; the privacy-specific obligations still need separate work. See our <a href="/dpdpa.html">DPDPA service</a>.</p>
+      <h3>ISO 27001 overlap</h3>
+      <p>If European or Asian customers want ISO 27001, run one control set for both. The shared work (risk assessment, policies, access control, logging, supplier management) is most of the effort. See <a href="/guides/iso-27001-cost-india.html">ISO 27001 cost in India</a>.</p>
+
+      <h2 id="cut-cost">How to cut cost without cutting corners</h2>
+      <ol>
+        <li><strong>Scope to the contract.</strong> Read what your customers actually asked for. Most ask for Security only. Every extra category is extra testing, every year.</li>
+        <li><strong>Draw a tight system boundary.</strong> Include the production service customers rely on, not every internal tool.</li>
+        <li><strong>Carve out your cloud provider.</strong> Rely on the hyperscaler's own SOC report for the infrastructure layer.</li>
+        <li><strong>Use what you already pay for.</strong> Cloud-native logging, identity provider reports and your existing ticketing tool can produce most evidence.</li>
+        <li><strong>Decide on a platform after scoping, not before.</strong> A platform is worth it when evidence volume is high; for a small, single-cloud company it may not be.</li>
+        <li><strong>Fix gaps before the auditor arrives.</strong> Exceptions found during fieldwork cost more in time and reputation than gaps fixed in readiness.</li>
+        <li><strong>Get a fixed fee with a written scope.</strong> Ask what triggers extra charges: scope changes, late evidence, extra locations.</li>
+        <li><strong>Combine frameworks.</strong> Map SOC 2, ISO 27001 and CERT-In requirements to one control set.</li>
+        <li><strong>Align the period with your sales cycle.</strong> Time the Type 2 period so the report is fresh when your largest renewals come up.</li>
+      </ol>
+      <p>What you should not cut: the independence of the auditor, the licence of the firm, real testing of controls, and the penetration test.</p>
+
+      <h2 id="red-flags">Red flags: cheap "SOC 2 certificates"</h2>
+      <p>The AICPA has warned publicly about vendors promising quick turnarounds and very low flat prices for what they call SOC certification, and about boilerplate reports signed off by a CPA who had no involvement in the work. It noted that unlicensed signatories, and CPAs not enrolled in peer review, are violating state law. Watch for these signs:</p>
+      <ul>
+        <li>The offer says "SOC 2 certificate" or "SOC 2 certified in X days".</li>
+        <li>A pass is guaranteed before any testing.</li>
+        <li>The price is far below the ranges above with no clear reason (such as a very small scope).</li>
+        <li>You cannot find the signing firm on a US state board of accountancy register.</li>
+        <li>The firm cannot show a recent peer review.</li>
+        <li>The same firm offers to design your controls and then audit them. That is an independence problem under the AICPA Code.</li>
+        <li>The auditor's fee, scope or timing appears to be set by a platform vendor rather than by the auditor.</li>
+        <li>The report arrives with no walkthroughs, no sample requests and no management representation letter.</li>
+      </ul>
+      <p>A report like that can fail a customer's vendor-risk review and leave you paying twice. Check the firm before you sign: <a href="/guides/who-can-sign-a-soc-2-report.html">how to verify a SOC 2 auditor</a>.</p>
+
+      <h2 id="worksheet">Budget worksheet</h2>
+      <p>Use this to build your own estimate before you ask for quotes.</p>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Line</th><th scope="col">How to estimate it</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Readiness</td><td>Quote from a readiness firm, or in-house hours if you have SOC experience</td></tr>
+            <tr><td>Audit fee</td><td>Two or three written quotes on the same scope, from licensed CPA firms</td></tr>
+            <tr><td>Platform</td><td>Annual subscription for your headcount, or zero</td></tr>
+            <tr><td>Penetration test</td><td>Quote based on number of applications, APIs and environments</td></tr>
+            <tr><td>Tool gaps</td><td>List each missing control, then the cheapest tool that closes it</td></tr>
+            <tr><td>Compliance owner</td><td>Share of one person's time for the project and the observation period</td></tr>
+            <tr><td>Engineering and IT</td><td>Hours to close technical gaps, plus monthly hours to run controls</td></tr>
+            <tr><td>HR and management</td><td>Hours for background checks, training records, policy sign-offs and reviews</td></tr>
+            <tr><td>Year two</td><td>Audit fee + platform + pen test + running hours; small refresh of readiness</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>If you want a scoped estimate for your company, start with a <a href="/soc-readiness.html">SOC 2 readiness assessment</a> or <a href="/contact.html">book a call</a>. We will tell you which lines you can skip.</p>
+
+      <section class="sources" id="sources" aria-labelledby="sources-h">
+        <h2 id="sources-h">Sources</h2>
+        <ul>
+          <li>Journal of Accountancy (AICPA), "The risks of quick-turn SOC engagements and what CPAs should know", podcast with Amy Pawlicki, 30 April 2026: <a href="https://www.journalofaccountancy.com/podcast/2026/apr/the-risks-of-quick%E2%80%91turn-soc-engagements-and-what-cpas-should-know/" rel="noopener">journalofaccountancy.com</a></li>
+          <li>Journal of Accountancy, "AICPA proposes improvements to SOC 2 trust services criteria", October 2026: <a href="https://www.journalofaccountancy.com/news/2026/oct/aicpa-proposes-improvements-to-soc-2-trust-services-criteria/" rel="noopener">journalofaccountancy.com</a></li>
+          <li>Drata, "How much does a SOC 2 audit cost?", 25 March 2026 (audit fee, pen test, gap assessment and size-based ranges): <a href="https://drata.com/learn/soc-2/cost" rel="noopener">drata.com/learn/soc-2/cost</a></li>
+          <li>Vendr buyer pricing data, last updated February 2026: <a href="https://vendr.com/marketplace/vanta" rel="noopener">Vanta</a>, <a href="https://vendr.com/marketplace/drata" rel="noopener">Drata</a>, <a href="https://vendr.com/marketplace/secureframe" rel="noopener">Secureframe</a></li>
+          <li>SOC2Auditors.org, auditor tier planning bands and methodology, refreshed 23 November 2026: <a href="https://soc2auditors.org/soc-2-audit-cost/sources/" rel="noopener">soc2auditors.org</a></li>
+          <li>AICPA, Ethics Staff Insights: Business Arrangements With SOC Tool Providers, 13 April 2026: <a href="https://www.aicpa-cima.com/resources/article/esi-soc" rel="noopener">aicpa-cima.com</a></li>
+          <li>CERT-In, Directions under section 70B(6) of the IT Act, 2000, No. 20(3)/2022-CERT-In, 28 April 2022: <a href="https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf" rel="noopener">cert-in.org.in</a></li>
+          <li>Reserve Bank of India, Master Direction on Outsourcing of Information Technology Services, 10 April 2023: <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12486" rel="noopener">rbi.org.in</a></li>
+          <li>SEBI circular SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113, Cybersecurity and Cyber Resilience Framework, 20 August 2024 (as reproduced by NSE): <a href="https://nsearchives.nseindia.com/content/circulars/INSP63502.pdf" rel="noopener">nseindia.com</a></li>
+          <li>PIB, Digital Personal Data Protection Rules, 2025 explainer, November 2025: <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf" rel="noopener">pib.gov.in</a></li>
+        </ul>
+      </section>
+    </article>
+  </div>
+</section>

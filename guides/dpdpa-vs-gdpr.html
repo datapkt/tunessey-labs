@@ -1,0 +1,148 @@
+---
+layout: default
+title: "DPDPA vs GDPR: Comparison With 2025 Rules | Tunessey Labs"
+description: "DPDPA vs GDPR, updated for the DPDP Rules 2025: scope, lawful bases, consent, children, breach timelines, transfers, DPO, rights, regulators and penalties."
+h1: "DPDPA vs GDPR: a side-by-side comparison updated for the 2025 Rules"
+author: lead
+updated: 2026-11-29
+guide: true
+faqs:
+  - q: "If we comply with GDPR, are we compliant with the DPDP Act?"
+    a: "Not fully. A GDPR programme gives you a data inventory, processor contracts, rights handling and a breach process, but DPDPA differs on lawful grounds, the age of a child, breach reporting thresholds, notice content and grievance timelines."
+  - q: "Does the DPDP Act have legitimate interests like GDPR?"
+    a: "No. Processing must rest on consent or one of the legitimate uses listed in section 7, such as employment purposes, legal obligations or medical emergencies. There is no open balancing test."
+  - q: "What age counts as a child under DPDPA and GDPR?"
+    a: "Under DPDPA anyone under 18 is a child and needs verifiable parental consent. Under GDPR Article 8, for online services offered directly to children, the default age is 16 and member states may lower it to no less than 13."
+  - q: "How do breach notification timelines differ?"
+    a: "GDPR requires notice to the supervisory authority within 72 hours where feasible, unless the breach is unlikely to pose a risk. DPDP Rule 7 requires every breach to be reported to the Board and affected people without delay, with a detailed Board report within 72 hours."
+  - q: "Is India an adequate country under GDPR?"
+    a: "No. India is not on the European Commission's list of adequacy decisions, so transfers from the EU to India still need safeguards such as standard contractual clauses."
+  - q: "Who enforces each law?"
+    a: "DPDPA is enforced by the Data Protection Board of India, with appeals to TDSAT. GDPR is enforced by national supervisory authorities in each EU member state, coordinated through the European Data Protection Board."
+  - q: "Which law has higher fines?"
+    a: "It depends on company size. GDPR fines reach 4% of worldwide annual turnover or €20 million, whichever is higher. DPDPA sets fixed maximums per breach, up to ₹250 crore."
+---
+<section class="page-hero">
+  <div class="container narrow">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/guides/">Guides</a><span aria-hidden="true">/</span><span aria-current="page">DPDPA vs GDPR</span></nav>
+    <h1 class="mt-4 mb-3">DPDPA vs GDPR: a side-by-side comparison updated for the 2025 Rules</h1>
+    {% include byline.html %}
+    <p>DPDPA vs GDPR in one line: India's law is narrower in scope and lighter on documentation, but stricter on breach reporting, children and consent, and it has no legitimate-interests basis. A GDPR programme gives an Indian company a strong head start on the Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025, but the India-specific work (lawful grounds, notices, children, breach reporting and grievances) has to be done before the main obligations start on 13 May 2027.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <article class="prose">
+      <nav class="toc" aria-label="Contents">
+        <strong>Contents</strong>
+        <ol>
+          <li><a href="#status">Where each law stands</a></li>
+          <li><a href="#table">DPDPA vs GDPR comparison table</a></li>
+          <li><a href="#differences">The differences that change your programme</a></li>
+          <li><a href="#reuse">What you can reuse from GDPR</a></li>
+          <li><a href="#india">Indian companies serving EU clients</a></li>
+        </ol>
+      </nav>
+
+      <div class="callout"><p>This comparison is for planning a compliance programme. It is not legal advice, and Tunessey Labs is not a law firm. Confirm how either law applies to you with your counsel.</p></div>
+
+      <h2 id="status">Where each law stands</h2>
+      <p>The EU General Data Protection Regulation (Regulation (EU) 2016/679) has applied since 25 May 2018. India's DPDP Act received assent on 11 August 2023. Its Rules were published on 13 November 2025 and phase in over 18 months: the Data Protection Board was established at once, Consent Manager registration opened on 13 November 2026, and MeitY has confirmed that Data Principal rights, Data Fiduciary obligations and the Board's penalty powers start on 13 May 2027.</p>
+      <p>So for most of 2026 and early 2027, Indian companies are in a preparation window. EU-facing companies already run GDPR controls; the question is how much of that carries across.</p>
+
+      <h2 id="table">DPDPA vs GDPR comparison table</h2>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Topic</th><th scope="col">DPDP Act 2023 and Rules 2025</th><th scope="col">GDPR</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Material scope</strong></td><td>Digital personal data, including paper data later digitised. Excludes personal or domestic use, and data made public by the person or under a legal duty (s. 3)</td><td>Personal data processed by automated means, or held in a filing system (Art. 2)</td></tr>
+            <tr><td><strong>Territorial scope</strong></td><td>Processing in India, and processing outside India connected with offering goods or services to people in India (s. 3)</td><td>Establishments in the EU, and non-EU organisations offering goods or services to, or monitoring the behaviour of, people in the EU (Art. 3)</td></tr>
+            <tr><td><strong>Terms</strong></td><td>Data Principal, Data Fiduciary, Data Processor, Significant Data Fiduciary, Consent Manager</td><td>Data subject, controller, processor</td></tr>
+            <tr><td><strong>Special categories</strong></td><td>No separate category of sensitive data; all personal data treated alike, with extra rules for children</td><td>Special categories such as health, biometric and genetic data need an Art. 9 condition</td></tr>
+            <tr><td><strong>Lawful bases</strong></td><td>Consent, or a "legitimate use" listed in s. 7 (for example data given voluntarily for a specified purpose, State functions, legal obligations, court orders, medical emergencies, disasters, employment)</td><td>Six bases: consent, contract, legal obligation, vital interests, public task, legitimate interests (Art. 6(1))</td></tr>
+            <tr><td><strong>Legitimate interests</strong></td><td>Not available</td><td>Available, subject to a balancing test (Art. 6(1)(f))</td></tr>
+            <tr><td><strong>Consent standard</strong></td><td>Free, specific, informed, unconditional, unambiguous, by clear affirmative action, limited to necessary data; withdrawal as easy as giving it (s. 6)</td><td>Freely given, specific, informed, unambiguous; withdrawal as easy as giving it (Arts. 4(11), 7)</td></tr>
+            <tr><td><strong>Notice</strong></td><td>Standalone notice with an itemised list of data and purposes, links to withdraw, exercise rights and complain to the Board; in English or an Eighth Schedule language (s. 5; Rule 3)</td><td>Detailed information at collection (Arts. 13–14), no prescribed language list</td></tr>
+            <tr><td><strong>Consent Managers</strong></td><td>Board-registered Indian companies, net worth at least ₹2 crore, that let people manage consent across fiduciaries; registration open from 13 November 2026 (s. 6(7)–(9); Rule 4)</td><td>No equivalent</td></tr>
+            <tr><td><strong>Children</strong></td><td>Under 18. Verifiable parental consent; no tracking, behavioural monitoring or targeted ads directed at children (s. 9; Rule 10), with Fourth Schedule exemptions</td><td>For online services offered directly to a child: 16 by default, member states may lower to 13 (Art. 8)</td></tr>
+            <tr><td><strong>Breach notice to regulator</strong></td><td>Every breach: intimation to the Board without delay, detailed report within 72 hours of becoming aware (Rule 7(2))</td><td>Without undue delay and where feasible within 72 hours, unless unlikely to result in a risk (Art. 33)</td></tr>
+            <tr><td><strong>Breach notice to individuals</strong></td><td>Every affected Data Principal, without delay (s. 8(6); Rule 7(1))</td><td>Only where the breach is likely to result in a high risk, without undue delay (Art. 34)</td></tr>
+            <tr><td><strong>Data subject rights</strong></td><td>Information (summary of data and recipients), correction and erasure, grievance redressal, nomination (ss. 11–14)</td><td>Access, rectification, erasure, restriction, portability, objection, and rights on automated decisions (Arts. 15–22)</td></tr>
+            <tr><td><strong>Response time</strong></td><td>Grievances within a reasonable period not exceeding 90 days (Rule 14(3))</td><td>Within one month, extendable by two further months (Art. 12(3))</td></tr>
+            <tr><td><strong>Retention</strong></td><td>Erase when the purpose ends or consent is withdrawn; three-year inactivity rule with 48-hour warning for large e-commerce, gaming and social media platforms; logs kept at least one year (s. 8(7)–(8); Rules 6, 8)</td><td>Storage limitation principle; no fixed periods (Art. 5(1)(e))</td></tr>
+            <tr><td><strong>Cross-border transfers</strong></td><td>Allowed unless the Government restricts a country (negative list), subject to Rule 15 orders; SDFs may be told to keep specified data in India (s. 16; Rules 13(4), 15)</td><td>Allowed to adequate countries, or with safeguards such as standard contractual clauses or binding corporate rules (Arts. 45–46)</td></tr>
+            <tr><td><strong>DPO</strong></td><td>Mandatory only for Significant Data Fiduciaries, based in India and answerable to the board; others publish a contact person (s. 8(9), s. 10(2)(a); Rule 9)</td><td>Mandatory for public bodies, large-scale systematic monitoring, or large-scale special-category processing (Art. 37)</td></tr>
+            <tr><td><strong>Impact assessments and audits</strong></td><td>SDFs: DPIA and independent data audit every 12 months, report to the Board (s. 10; Rule 13)</td><td>DPIA where processing is likely to result in high risk (Art. 35); no mandatory external audit</td></tr>
+            <tr><td><strong>Records of processing</strong></td><td>No express register, though you need one in practice to answer s. 11 requests and Board inquiries</td><td>Records of processing activities required (Art. 30)</td></tr>
+            <tr><td><strong>Processors</strong></td><td>Fiduciary is responsible for its processors; engagement only under a valid contract (s. 8(1)–(2))</td><td>Mandatory processor terms and direct duties on processors (Art. 28)</td></tr>
+            <tr><td><strong>Regulator</strong></td><td>Data Protection Board of India, a digital office; appeals to TDSAT within 60 days (ss. 18, 29; Rules 20, 22)</td><td>National supervisory authorities, a lead authority for cross-border cases, and the European Data Protection Board (Arts. 51, 56, 68)</td></tr>
+            <tr><td><strong>Penalties</strong></td><td>Fixed maximums per breach: up to ₹250 crore (security safeguards), ₹200 crore (breach notice, children), ₹150 crore (SDF), ₹50 crore (other) (Schedule)</td><td>Up to €20 million or 4% of worldwide annual turnover, or €10 million or 2% for lower-tier breaches, whichever is higher (Art. 83)</td></tr>
+            <tr><td><strong>Duties on individuals</strong></td><td>Data Principals must not file false or frivolous complaints or impersonate others; penalty up to ₹10,000 (s. 15)</td><td>No equivalent</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="differences">The differences that change your programme</h2>
+      <h3>1. No legitimate interests</h3>
+      <p>Many GDPR programmes rest analytics, fraud prevention, product improvement and B2B marketing on legitimate interests. Under the DPDP Act each of those purposes needs consent or must fit a specific section 7 legitimate use. Section 7(a) covers data a person gave voluntarily for a specified purpose where they have not objected, and section 7(i) covers employment purposes, but neither is a general balancing test. Re-examine every purpose in your record of processing and ask counsel which ground holds.</p>
+
+      <h3>2. Every breach is reportable</h3>
+      <p>GDPR lets you skip notifying the authority if a breach is unlikely to result in a risk, and to tell individuals only when the risk is high. DPDP Rule 7 has no such threshold. Your incident triage must therefore treat any confirmed personal data breach as a Board and Data Principal notification, then add CERT-In's 6-hour reporting where the incident type is covered by the CERT-In Directions of 28 April 2022.</p>
+
+      <h3>3. Children means under 18</h3>
+      <p>A GDPR age gate set at 13 or 16 is not enough in India. Any service with users under 18 needs verifiable parental consent using the methods in Rule 10, and must stop tracking, behavioural monitoring and targeted advertising directed at children, unless a Fourth Schedule exemption applies.</p>
+
+      <h3>4. A prescribed notice, in Indian languages</h3>
+      <p>Rule 3 asks for a notice that stands on its own, itemises the data and purposes, and links to withdrawal, rights and a Board complaint. Section 5(3) requires it to be available in English or any Eighth Schedule language. A long GDPR privacy policy usually needs to be split into short, purpose-specific notices.</p>
+
+      <h3>5. Consent Managers</h3>
+      <p>No GDPR concept matches India's Consent Managers: registered intermediaries through which people give, review and withdraw consent across services. You do not have to use one, but your consent system should be able to accept and honour consent artefacts from one if users choose that route.</p>
+
+      <h3>6. Fixed rupee penalties</h3>
+      <p>GDPR fines scale with global turnover. DPDPA penalties are fixed maximums per breach, so they do not shrink for a smaller company: the ₹250 crore ceiling for a security failure is the same for a start-up as for a large platform, and the Board decides the actual amount using the factors in section 33.</p>
+
+      <h3>7. Retention floors as well as ceilings</h3>
+      <p>GDPR mostly pushes you to delete. The DPDP Rules also set a floor: Rules 6 and 8(3) require logs and related personal data to be kept for at least one year. Large e-commerce, gaming and social media platforms also get a fixed three-year inactivity erasure rule with a 48-hour warning.</p>
+
+      <h2 id="reuse">What you can reuse from GDPR</h2>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">GDPR artefact</th><th scope="col">Reuse for DPDPA?</th><th scope="col">What to change</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Record of processing (Art. 30)</td><td>Yes</td><td>Replace lawful basis column with consent or s. 7 ground; add data localisation and Third Schedule flags</td></tr>
+            <tr><td>Privacy notice</td><td>Partly</td><td>Rewrite to Rule 3 format; add Board complaint route; plan language versions</td></tr>
+            <tr><td>Consent management platform</td><td>Partly</td><td>Remove pre-ticked and bundled consents, add parental consent flow for under-18s, plan Consent Manager compatibility</td></tr>
+            <tr><td>Data subject request process</td><td>Yes</td><td>Add nomination and grievance handling, 90-day tracking and DPO or contact details in each response</td></tr>
+            <tr><td>Breach response plan</td><td>Partly</td><td>Drop the risk threshold for notification; add Board formats, Data Principal notices and CERT-In</td></tr>
+            <tr><td>Processor agreements (Art. 28)</td><td>Yes</td><td>Add Rule 6 security terms, fast breach notice to you, erasure on withdrawal</td></tr>
+            <tr><td>DPIA template (Art. 35)</td><td>Yes, for SDFs</td><td>Annual cycle and Board reporting; add algorithmic risk check (Rule 13(3))</td></tr>
+            <tr><td>Transfer impact assessments and SCCs</td><td>Not needed for DPDPA</td><td>Watch for s. 16 restricted countries and sector rules instead</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Security controls built for GDPR Article 32, ISO 27001 or SOC 2 cover much of Rule 6. See our <a href="/iso-27001.html">ISO 27001</a> page for how one control set can serve both.</p>
+
+      <h2 id="india">Indian companies serving EU clients</h2>
+      <p>Indian IT services, BPO and SaaS firms often sit under both laws at once. When you process EU residents' data for an EU client, you are usually that client's processor under GDPR, bound by Article 28 terms and the client's transfer safeguards, because India is not on the European Commission's adequacy list. Under the DPDP Act, section 17(1)(d) exempts much of the processing of data about people outside India done under a contract with a person outside India, but the section 8(5) security safeguards duty still applies, and your own employee and Indian customer data is fully in scope.</p>
+      <p>Sector rules add a third layer. Fintech and payments companies regulated by RBI, entities under SEBI's cyber security framework and insurers under IRDAI keep their sector obligations, and section 16(2) preserves any sector law that is stricter on transfers abroad. CERT-In's 6-hour incident reporting applies alongside both privacy laws.</p>
+      <p>The practical answer is one privacy programme with an Indian layer and an EU layer. Start with our <a href="/guides/dpdp-rules-checklist.html">DPDP Rules 2025 checklist</a>, or talk to us about <a href="/dpdpa.html">DPDPA compliance readiness</a>. If US clients are also asking for a SOC 2 report, see <a href="/guides/soc-2-type-1-vs-type-2.html">SOC 2 Type 1 vs Type 2</a>.</p>
+
+      <section class="sources" aria-labelledby="src-h">
+        <h2 id="src-h" class="h5">Sources</h2>
+        <ul>
+          <li>India Code, <a href="https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf" rel="noopener">Digital Personal Data Protection Act, 2023 (Act 22 of 2023)</a></li>
+          <li>MeitY, Digital Personal Data Protection Rules, 2025, G.S.R. 846(E), Gazette of India (Extraordinary), 13 November 2025</li>
+          <li>PIB, <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf" rel="noopener">DPDP Rules, 2025 notified</a> (17 November 2025) and <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2336151" rel="noopener">Consent Manager Registration Framework comes into effect</a> (14 November 2026)</li>
+          <li>Regulation (EU) 2016/679 (GDPR), text as adopted, via legislation.gov.uk: <a href="https://www.legislation.gov.uk/eur/2016/679/article/6/adopted" rel="noopener">Art. 6</a>, <a href="https://www.legislation.gov.uk/eur/2016/679/article/8/adopted" rel="noopener">Art. 8</a>, <a href="https://legislation.gov.uk/eur/2016/679/article/12/adopted" rel="noopener">Art. 12</a>, <a href="https://www.legislation.gov.uk/eur/2016/679/article/33/adopted" rel="noopener">Art. 33</a>, <a href="https://www.legislation.gov.uk/eur/2016/679/chapter/IV/section/2/data.htm?view=plain" rel="noopener">Art. 34</a>, <a href="https://legislation.gov.uk/eur/2016/679/article/37/adopted" rel="noopener">Art. 37</a>, <a href="https://www.legislation.gov.uk/eur/2016/679/article/83/adopted" rel="noopener">Art. 83</a></li>
+          <li>European Commission, <a href="https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en" rel="noopener">Adequacy decisions</a></li>
+          <li>CERT-In, <a href="https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf" rel="noopener">Directions under section 70B(6) of the IT Act, 28 April 2022</a></li>
+        </ul>
+      </section>
+    </article>
+  </div>
+</section>

@@ -1,8 +1,8 @@
 ---
 layout: default
 styles: [illustrations.css]
-title: "SOC 1, SOC 2 & SOC 3 Readiness | Tunessey Labs"
-description: "SOC 2 readiness for Indian SaaS and service companies: scoping, gap assessment, remediation and audit support through to your CPA firm's report."
+title: "SOC 2 Compliance India: SOC Readiness | Tunessey Labs"
+description: "SOC 2 compliance in India for SaaS, fintech and IT services firms: scoping, readiness assessment, remediation and audit support up to your CPA firm's report."
 service: "SOC 1, SOC 2 and SOC 3 readiness"
 faqs:
   - q: "Can Tunessey Labs issue our SOC 2 report?"
@@ -17,14 +17,22 @@ faqs:
     a: "Security is always included. Add others only when your contracts or service promises need them."
   - q: "Does SOC 2 replace ISO 27001?"
     a: "No. US buyers tend to ask for SOC 2, and European and Asian buyers for ISO 27001. We map one control set to both."
+  - q: "How long does a SOC 2 readiness assessment take?"
+    a: "The assessment itself usually takes two to four weeks. Fixing the gaps it finds takes longer and depends on how much is already in place."
+  - q: "Do we need a compliance automation platform?"
+    a: "No. A platform helps with evidence collection, but controls run on ordinary tools can be examined too. We work either way."
+  - q: "Does a SOC 2 report satisfy RBI or SEBI requirements?"
+    a: "Not on its own. It is useful evidence for a regulated client's vendor review, but RBI and SEBI rules set their own audit and reporting duties, which the regulated entity decides how to meet."
+  - q: "Is the SOC 2 framework changing?"
+    a: "The AICPA has proposed updated Trust Services Criteria. If approved, they would apply to engagements beginning on or after 31 December 2027, so current readiness work still uses the 2017 criteria."
 ---
 <section class="page-hero">
   <div class="container">
     <div class="row align-items-center g-5">
       <div class="col-lg-8">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Services</span><span aria-hidden="true">/</span><span aria-current="page">SOC readiness</span></nav>
-    <h1 class="mt-4 mb-4">SOC 1, SOC 2 and SOC 3 readiness</h1>
-    <p class="mb-5">Win the enterprise deal that's waiting on your SOC report. We get your controls, evidence and team ready, then guide you through the audit with an independent CPA firm.</p>
+    <h1 class="mt-4 mb-4">SOC 2 compliance in India: SOC 1, SOC 2 and SOC 3 readiness</h1>
+    <p class="mb-5">Win the enterprise deal that's waiting on your SOC report. We help Indian companies get SOC 2 compliance ready: controls, evidence and team, then guide you through the audit with an independent CPA firm.</p>
     <a class="btn btn-brand btn-lg" href="/contact.html">Book a readiness call</a>
       </div>
       <div class="col-lg-4"><img class="hero-illus" src="/assets/img/illustrations/soc.svg" alt="" width="240" height="160"></div>
@@ -36,12 +44,33 @@ faqs:
   <div class="container narrow">
     <div class="signer">
       <strong>Who signs your report</strong>
-      <p class="mb-0 mt-2">SOC reports are attestations issued only by licensed CPA firms under AICPA standards. Tunessey Labs does the readiness work and coordinates the audit; an independent CPA firm performs the examination and signs the report.</p>
+      <p class="mb-0 mt-2">SOC reports are attestations issued only by licensed CPA firms under AICPA standards. Tunessey Labs does the readiness work and coordinates the audit; an independent CPA firm performs the examination and signs the report. More on this in <a href="/guides/who-can-sign-a-soc-2-report.html">who can sign a SOC 2 report</a>.</p>
     </div>
   </div>
 </section>
 
-<section class="section" aria-labelledby="which-h">
+<section class="section" aria-labelledby="who-h">
+  <div class="container">
+    <h2 id="who-h" class="h-section">Who in India needs SOC 2, and why</h2>
+    <p class="lead-muted mt-4">SOC 2 is not an Indian legal requirement. Indian companies get it because their customers ask for it, usually in a security questionnaire, a procurement checklist or a contract clause. Most requests come from US enterprise buyers; Indian banks and large corporates ask too.</p>
+    <div class="table-wrap mt-4">
+      <table class="table-tl">
+        <thead>
+          <tr><th scope="col">If you are</th><th scope="col">Who is asking</th><th scope="col">Report usually requested</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>SaaS company</strong> selling to US or global enterprises</td><td>Customer security and procurement teams</td><td>SOC 2 Type II (Security, often Availability and Confidentiality)</td></tr>
+          <tr><td><strong>IT services or BPO firm</strong> running processes for overseas clients</td><td>Client vendor-risk teams and their auditors</td><td>SOC 2, plus SOC 1 where you touch billing, payroll or finance data</td></tr>
+          <tr><td><strong>Fintech or payments provider</strong></td><td>Banks, NBFCs and their auditors doing vendor due diligence</td><td>SOC 2, sometimes SOC 1; PCI DSS if you handle card data</td></tr>
+          <tr><td><strong>Health-tech company</strong> with US customers</td><td>Hospital and payer security teams</td><td>SOC 2, often alongside HIPAA or <a href="/hitrust.html">HITRUST</a> requests</td></tr>
+          <tr><td><strong>Data, analytics or AI vendor</strong> handling client data</td><td>Customer legal, privacy and security teams</td><td>SOC 2 with Confidentiality, and Privacy where you process personal data</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section section-wash" aria-labelledby="which-h">
   <div class="container">
     <h2 id="which-h" class="h-section">Which SOC report do you need?</h2>
     <div class="table-wrap mt-4">
@@ -56,7 +85,29 @@ faqs:
         </tbody>
       </table>
     </div>
-    <p class="lead-muted mt-4 mb-0"><strong>Type I or Type II?</strong> Type I checks whether your controls are designed properly at a single point in time. Type II tests whether they actually worked over an observation period, usually 3 to 12 months. Most enterprise buyers ask for Type II; a Type I can bridge the gap while the observation period runs.</p>
+    <p class="lead-muted mt-4 mb-0"><strong>Type I or Type II?</strong> Type I checks whether your controls are designed properly at a single point in time. Type II tests whether they actually worked over an observation period, usually 3 to 12 months. Most enterprise buyers ask for Type II; a Type I can bridge the gap while the observation period runs. Our guide to <a href="/guides/soc-2-type-1-vs-type-2.html">SOC 2 Type 1 vs Type 2</a> walks through the choice.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="tsc-h">
+  <div class="container">
+    <h2 id="tsc-h" class="h-section">The Trust Services Criteria, and when to include each</h2>
+    <p class="lead-muted mt-4">A SOC 2 examination measures your controls against the AICPA's 2017 Trust Services Criteria, whose points of focus were revised in 2022. Security is mandatory. The other four are optional, and each adds controls and audit testing.</p>
+    <div class="table-wrap mt-4">
+      <table class="table-tl">
+        <thead>
+          <tr><th scope="col">Category</th><th scope="col">What it asks</th><th scope="col">Include it when</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Security</strong> (required)</td><td>Is the system protected against unauthorised access, use and change? Covers governance, risk assessment, access, operations, change management and vendor risk.</td><td>Always. These are the common criteria every SOC 2 includes.</td></tr>
+          <tr><td><strong>Availability</strong></td><td>Is the system available for operation and use as committed?</td><td>You sign uptime SLAs, or customers depend on you to run their operations.</td></tr>
+          <tr><td><strong>Processing Integrity</strong></td><td>Is processing complete, valid, accurate, timely and authorised?</td><td>You process transactions, calculations or data pipelines whose output customers rely on.</td></tr>
+          <tr><td><strong>Confidentiality</strong></td><td>Is information designated confidential protected as committed?</td><td>You hold customer source code, contracts, financials or other data under NDA.</td></tr>
+          <tr><td><strong>Privacy</strong></td><td>Is personal information collected, used, retained, disclosed and disposed of as committed?</td><td>You collect personal data directly from individuals and customers ask about it. It is the heaviest add-on.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout"><p><strong>Change ahead.</strong> On 28 October 2026 the AICPA released an exposure draft of updated SOC 2 Trust Services Criteria, open for comment until 15 January 2027. If approved, the new criteria would apply to engagements beginning on or after 31 December 2027, with early adoption permitted. We build control sets that can be re-mapped to the final version.</p></div>
   </div>
 </section>
 
@@ -74,17 +125,119 @@ faqs:
   </div>
 </section>
 
-<section class="section" aria-labelledby="get-h">
+<section class="section" aria-labelledby="time-h">
+  <div class="container">
+    <h2 id="time-h" class="h-section">A SOC 2 readiness timeline, week by week</h2>
+    <p class="lead-muted mt-4">A typical plan for a company of 30 to 200 people with some security practice but no formal programme. More maturity means a shorter plan. Your CPA firm sets the audit dates.</p>
+    <div class="table-wrap mt-4">
+      <table class="table-tl">
+        <thead>
+          <tr><th scope="col">Weeks</th><th scope="col">Phase</th><th scope="col">What happens</th><th scope="col">Your team's time</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1–2</td><td>Scoping</td><td>Agree the service, systems, locations, vendors and criteria in scope; choose Type I or Type II; shortlist CPA firms</td><td>Founder or CTO, a few hours a week</td></tr>
+          <tr><td>3–4</td><td>Readiness assessment</td><td>Interviews, walkthroughs and evidence review against each criterion; ranked gap report</td><td>Engineering, HR and IT leads, interviews and document requests</td></tr>
+          <tr><td>5–12</td><td>Remediation</td><td>Policies approved, access reviews, change management, logging, backups, vendor reviews, security training, incident response tested</td><td>The heaviest phase: one owner plus engineering time to close gaps</td></tr>
+          <tr><td>11–13</td><td>Evidence dry run</td><td>We test samples the way an auditor would and fix what fails; system description drafted</td><td>Control owners pull evidence on request</td></tr>
+          <tr><td>13–14</td><td>Audit-ready sign-off</td><td>Readiness checklist closed; CPA firm engaged; Type I fieldwork date or Type II observation start agreed</td><td>Management sign-off</td></tr>
+          <tr><td>After</td><td>Audit</td><td>Type I: fieldwork as of one date. Type II: controls run for the observation period, then fieldwork. We answer auditor requests with you.</td><td>Control owners keep running controls and logging evidence</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section section-wash" aria-labelledby="get-h">
   <div class="container">
     <h2 id="get-h" class="h-section mb-4">What you receive</h2>
-    <ul class="chips">
-      <li>Scoping memo</li>
-      <li>Gap assessment report with a prioritised remediation plan</li>
-      <li>Policy set</li>
-      <li>Control matrix mapped to the Trust Services Criteria</li>
-      <li>System description draft</li>
-      <li>Audit-readiness sign-off checklist</li>
+    <div class="table-wrap">
+      <table class="table-tl">
+        <thead>
+          <tr><th scope="col">Deliverable</th><th scope="col">What it is for</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Scoping memo</td><td>What is in and out of scope, and why</td></tr>
+          <tr><td>Gap assessment report</td><td>Each gap, its risk, the fix, an owner and a target date</td></tr>
+          <tr><td>Policy set</td><td>The policies the criteria expect, written for your size</td></tr>
+          <tr><td>Control matrix</td><td>Each control mapped to the criteria, with owner, frequency and evidence; reusable for ISO 27001</td></tr>
+          <tr><td>System description draft</td><td>Management's description of the system, which the CPA firm reports on</td></tr>
+          <tr><td>Readiness checklist</td><td>A final check that evidence exists and controls have run before the auditor arrives</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="cost-h">
+  <div class="container">
+    <h2 id="cost-h" class="h-section">What SOC readiness and the audit cost</h2>
+    <p class="lead-muted mt-4">You pay two parties: us for readiness, and the CPA firm for the examination. Compare like with like: some CPA firms quote readiness separately.</p>
+    <div class="table-wrap mt-4">
+      <table class="table-tl">
+        <thead>
+          <tr><th scope="col">Engagement</th><th scope="col">Tunessey readiness fee</th><th scope="col">CPA firm audit fee (typical market range, varies)</th><th scope="col">Main effort drivers</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>SOC 2 Type I</strong></td><td>{% include price.html key="soc2_type1" %}</td><td>Around US$5,000–20,000 (Secureframe)</td><td>Number of criteria, systems and locations in scope; how many policies exist today</td></tr>
+          <tr><td><strong>SOC 2 Type II</strong></td><td>{% include price.html key="soc2_type2" %}</td><td>Around US$7,000–150,000 (Secureframe)</td><td>All of the above, plus length of the observation period and sample sizes</td></tr>
+          <tr><td><strong>SOC 1</strong></td><td>{% include price.html key="soc1" %}</td><td>SOC audits generally US$20,000–150,000, median around US$30,000 (Linford &amp; Co)</td><td>Number of control objectives, IT general controls, reliance on subservice providers such as cloud hosts</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Third-party ranges are from the public sources below and move with scope, firm and readiness. Linford notes that Big Four fees start in the low six figures. For a fuller breakdown, see <a href="/guides/soc-2-cost-india.html">SOC 2 cost in India</a>.</p>
+  </div>
+</section>
+
+<section class="section section-wash" aria-labelledby="india-h">
+  <div class="container">
+    <h2 id="india-h" class="h-section">SOC 2 compliance in India: overlap with CERT-In, RBI, SEBI and DPDPA</h2>
+    <p class="lead-muted mt-4">SOC 2 does not replace any Indian requirement, but the same controls do a lot of double duty. As your SOC 2 consultant in India, we map them once so the evidence serves each.</p>
+    <div class="table-wrap mt-4">
+      <table class="table-tl">
+        <thead>
+          <tr><th scope="col">Rule</th><th scope="col">What it requires</th><th scope="col">Where SOC 2 helps</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>CERT-In Directions, 28 April 2022</strong></td><td>Report specified cyber incidents to CERT-In within 6 hours of noticing them; keep ICT system logs for a rolling 180 days within Indian jurisdiction; sync clocks to NIC's NTP server</td><td>SOC 2 incident response and logging controls; we add the CERT-In timeline and log location</td></tr>
+          <tr><td><strong>RBI Master Direction on Outsourcing of IT Services, 10 April 2023</strong></td><td>Banks, NBFCs in the Top, Upper and Middle Layers and other regulated entities must keep audit rights over IT service providers and audit them on a risk basis; they may rely on globally recognised third-party certifications instead, depending on risk</td><td>Independent evidence for your bank or NBFC client's vendor review; whether it replaces their audit is their call</td></tr>
+          <tr><td><strong>SEBI CSCRF, circular of 20 August 2024</strong></td><td>SEBI-regulated entities stay accountable for third-party services; CSCRF audits must be done by CERT-In empanelled auditors; ISO 27001 is mandatory for market infrastructure institutions and qualified entities</td><td>Supports your client's vendor evidence but does not replace CSCRF audits. Pair with <a href="/iso-27001.html">ISO 27001</a> where required.</td></tr>
+          <tr><td><strong>DPDP Act 2023 and DPDP Rules 2025</strong></td><td>Rules notified 13 November 2025 with an 18-month phased compliance period; failing to maintain reasonable security safeguards carries a penalty of up to ₹250 crore</td><td>SOC 2 Security, Confidentiality and Privacy controls cover much of the safeguard work. See our <a href="/dpdpa.html">DPDPA service</a>.</td></tr>
+          <tr><td><strong>IRDAI Information and Cyber Security Guidelines, 2023</strong></td><td>IRDAI's information and cyber security guidelines for the insurance sector</td><td>Insurer clients run their own vendor security reviews; a SOC 2 report organises much of the evidence they ask for</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="rel-h">
+  <div class="container">
+    <h2 id="rel-h" class="h-section mb-4">SOC guides and related services</h2>
+    <ul>
+      <li><a href="/guides/soc-2-type-1-vs-type-2.html">SOC 2 Type 1 vs Type 2: which to get first</a></li>
+      <li><a href="/guides/soc-2-cost-india.html">SOC 2 cost in India: readiness, audit and internal effort</a></li>
+      <li><a href="/guides/who-can-sign-a-soc-2-report.html">Who can sign a SOC 2 report</a></li>
     </ul>
-    <p class="mt-5 mb-0"><strong>Related:</strong> <a href="/iso-27001.html">ISO 27001</a> · <a href="/itgc.html">ITGC (for SOC 1)</a> · <a href="/platforms.html">Platforms we work with</a></p>
+    <p class="mt-4 mb-0"><strong>Related:</strong> <a href="/iso-27001.html">ISO 27001</a> · <a href="/itgc.html">ITGC (for SOC 1)</a> · <a href="/dpdpa.html">DPDPA</a> · <a href="/platforms.html">Platforms we work with</a></p>
+  </div>
+</section>
+
+<section class="section pt-0">
+  <div class="container narrow">
+    <section class="sources" aria-labelledby="src-h">
+      <h2 id="src-h" class="h5">Sources</h2>
+      <ul>
+        <li>AICPA &amp; CIMA, <a href="https://www.aicpa-cima.com/resources/article/2017-trust-services-criteria-with-revised-points-of-focus-2022">2017 Trust Services Criteria (with revised points of focus, 2022)</a></li>
+        <li>AICPA &amp; CIMA, <a href="https://www.aicpa-cima.com/news/article/aicpa-proposes-update-of-soc-2-r-trust-services-criteria-to-enhance-the-relevance-usability-and-value-of-cpas-reports">AICPA proposes update of SOC 2 Trust Services Criteria</a>, 28 October 2026</li>
+        <li>AICPA &amp; CIMA, <a href="https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services">SOC suite of services</a></li>
+        <li>AICPA, SOC 2 Reporting on an Examination of Controls at a Service Organization (guide), <a href="https://catalogimages.wiley.com/images/db/pdf/9781945498602.excerpt.pdf">published excerpt</a></li>
+        <li>CERT-In, <a href="https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf">Directions under section 70B(6) of the IT Act, 28 April 2022</a></li>
+        <li>Reserve Bank of India, <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12486&amp;Mode=0">Master Direction on Outsourcing of Information Technology Services</a>, 10 April 2023</li>
+        <li>SEBI, <a href="https://nsearchives.nseindia.com/content/circulars/INSP63502.pdf">Cybersecurity and Cyber Resilience Framework for SEBI Regulated Entities</a>, circular dated 20 August 2024 (as circulated by NSE)</li>
+        <li>Press Information Bureau, <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf">Digital Personal Data Protection Rules, 2025</a></li>
+        <li>IRDAI, <a href="https://irdai.gov.in/document-detail?documentId=3314780">IRDAI Information and Cyber Security Guidelines, 2023</a></li>
+        <li>Secureframe, <a href="https://secureframe.com/hub/soc-2/audit-cost">How much does a SOC 2 audit cost</a> (typical market range, varies)</li>
+        <li>Linford &amp; Co, <a href="https://linfordco.com/blog/soc-audit-cost">SOC 1 and SOC 2 audit costs</a>, updated 4 February 2026 (typical market range, varies)</li>
+      </ul>
+    </section>
   </div>
 </section>

@@ -1,0 +1,1 @@
+{%- assign v = site.data.pricing[include.key] -%}{%- if v == nil or v == "TBC" -%}Quoted after scoping{%- else -%}{{ v }}{%- endif -%}
