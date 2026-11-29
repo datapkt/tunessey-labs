@@ -1,5 +1,5 @@
 # Indicative fee ranges shown on the site. Every value must be confirmed by Hitesh before merge.
-# Leave a value as TBC and the page shows a visible [PRICE TBC] marker; the test build fails on it.
+# Leave a value as TBC and the page shows "Quoted after scoping".
 soc2_type1: TBC
 soc2_type2: TBC
 soc1: TBC

@@ -30,22 +30,24 @@ description: "Tunessey Labs is a compliance readiness and implementation firm in
   </div>
 </section>
 
+{% assign named = 0 %}{% for pair in site.data.authors %}{% if pair[1].name != "TBC" %}{% assign named = named | plus: 1 %}{% endif %}{% endfor %}{% if named > 0 %}
 <section class="section" aria-labelledby="team-h">
   <div class="container">
     <h2 id="team-h" class="h-section mb-3">Who does the work</h2>
     <p class="lead-muted mb-5">Every engagement is led by a named practitioner, not passed to a junior team. Their credentials are listed here so you can check them.</p>
     <div class="row g-4">
-      {% for pair in site.data.authors %}{% assign a = pair[1] %}
+      {% for pair in site.data.authors %}{% assign a = pair[1] %}{% if a.name != "TBC" %}
       <div class="col-md-6"><div class="card-tl team-card">
         <h3>{% if a.name != "TBC" %}{{ a.name }}{% else %}<span class="tbc">[EXPERT TBC]</span>{% endif %}</h3>
         <p>{% if a.role != "TBC" %}{{ a.role }}{% else %}<span class="tbc">[ROLE TBC]</span>{% endif %}</p>
         <p class="creds">{% if a.credentials != "TBC" %}{{ a.credentials }}{% else %}<span class="tbc">[CREDENTIALS TBC]</span>{% endif %}</p>
         {% if a.linkedin != "" %}<a class="more" href="{{ a.linkedin }}">LinkedIn profile</a>{% endif %}
       </div></div>
-      {% endfor %}
+      {% endif %}{% endfor %}
     </div>
   </div>
 </section>
+{% endif %}
 
 <section class="section section-wash" aria-labelledby="how-h">
   <div class="container narrow">

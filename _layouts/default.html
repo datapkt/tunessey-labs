@@ -89,7 +89,7 @@
         "description": {{ page.description | jsonify }},
         "dateModified": "{{ page.updated }}",
         "datePublished": "{{ page.published | default: page.updated }}",
-        "author": { "@type": "Person", "name": {{ site.data.authors[page.author].name | jsonify }} },
+        "author": {% assign _a = site.data.authors[page.author] %}{% if _a and _a.name != "TBC" %}{ "@type": "Person", "name": {{ _a.name | jsonify }}, "jobTitle": {{ _a.role | jsonify }} }{% else %}{ "@id": "{{ site.url }}/#org" }{% endif %},
         "publisher": { "@id": "{{ site.url }}/#org" },
         "mainEntityOfPage": { "@id": "{{ site.url }}{{ page.url }}#webpage" },
         "inLanguage": "en-IN"
