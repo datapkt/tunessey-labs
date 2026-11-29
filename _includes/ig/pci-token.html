@@ -1,0 +1,141 @@
+<figure class="ig" data-ig="pci-token" aria-labelledby="ig-pci-token-t">
+  <div class="ig-head"><div><div class="ig-kicker">Scope reduction with tokenisation</div><p class="ig-title" id="ig-pci-token-t">Card data goes to the vault; your systems see a token</p></div><p class="ig-note">Scope reduction for PCI DSS v4.0.1</p></div>
+  <div class="ig-stage">
+    <svg class="ig-desktop" viewBox="0 0 1200 520" role="img" font-family="Inter, Arial, sans-serif" aria-label="Tokenisation and PCI DSS scope. A test card number, 4111 1111 1111 1111, is captured and passed to tokenisation. The card data is stored in a vault, while merchant systems receive and see only a token. The PCI DSS scope boundary shrinks from the whole estate to the capture point, tokenisation and the vault, because systems that receive card data before tokenisation stay in scope. Under RBI's circular of 28 July 2022, card-on-file payments run on tokens." focusable="false">
+      <defs>
+        <filter id="ptd-glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+        <linearGradient id="ptd-card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#363C42"/><stop offset="1" stop-color="#2A2F34"/></linearGradient>
+        <marker id="ptd-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#D9DBDD" stroke-opacity=".7" stroke-width="1.5"/></marker>
+        <marker id="ptd-ary" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#F5C808" stroke-width="1.5"/></marker>
+      </defs>
+      <!-- scope boundary: wide (start) and reduced (final) -->
+      <rect class="pt-big" x="24" y="70" width="1152" height="410" rx="20" fill="#F5C808" fill-opacity=".035" stroke="#F5C808" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="7 7" vector-effect="non-scaling-stroke" opacity="0"/>
+      <rect class="pt-small" x="24" y="70" width="616" height="410" rx="20" fill="#F5C808" fill-opacity=".035" stroke="#F5C808" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="7 7"/>
+      <rect class="pt-small" x="24" y="70" width="616" height="410" rx="20" fill="none" stroke="#F5C808" stroke-opacity=".18" stroke-width="6" filter="url(#ptd-glow)"/>
+      <text class="pt-k" x="48" y="100">PCI DSS scope</text>
+      <text class="pt-s pt-after" x="196" y="100">after tokenisation</text>
+      <text class="pt-s pt-foot" x="48" y="462">Systems that receive card data before tokenisation stay in scope</text>
+      <!-- flows -->
+      <path class="pt-ln" d="M380 205 H460" stroke="#F5C808" stroke-opacity=".6" stroke-width="1.5"/>
+      <path class="pt-ln" d="M510 255 V312" stroke="#F5C808" stroke-opacity=".6" stroke-width="1.5" marker-end="url(#ptd-ary)"/>
+      <path class="pt-ln" d="M560 205 H772" stroke="#D9DBDD" stroke-opacity=".55" stroke-width="1.5" marker-end="url(#ptd-ar)"/>
+      <path class="pt-pc" d="M380 205 H510 V318" fill="none" stroke="none"/>
+      <path class="pt-pt" d="M560 205 H772" fill="none" stroke="none"/>
+      <text class="pt-s pt-tl" x="666" y="190" text-anchor="middle">token</text>
+      <g class="pt-dc" fill="#F5C808">
+        <circle r="7" opacity=".35" filter="url(#ptd-glow)" transform="translate(420 205)"/><circle r="3.5" transform="translate(420 205)"/>
+        <circle r="7" opacity=".35" filter="url(#ptd-glow)" transform="translate(510 285)"/><circle r="3.5" transform="translate(510 285)"/>
+      </g>
+      <g class="pt-dt" fill="#E9EAEB">
+        <rect x="-7" y="-4" width="14" height="8" rx="4" transform="translate(620 205)"/>
+        <rect x="-7" y="-4" width="14" height="8" rx="4" transform="translate(712 205)"/>
+      </g>
+      <!-- capture -->
+      <g class="pt-n">
+        <text class="pt-t" x="60" y="136">Card data</text>
+        <rect x="60" y="150" width="320" height="110" rx="14" fill="url(#ptd-card)" stroke="#D9DBDD" stroke-opacity=".5" stroke-width="1.5"/>
+        <rect x="328" y="166" width="32" height="24" rx="5" fill="none" stroke="#F5C808" stroke-opacity=".8" stroke-width="1.5"/>
+        <path d="M328 178 H360 M344 166 V190" stroke="#F5C808" stroke-opacity=".5" stroke-width="1"/>
+        <text class="pt-s" x="82" y="184">test card number</text>
+        <text class="pt-num" x="82" y="232">4111 1111 1111 1111</text>
+      </g>
+      <!-- tokenisation -->
+      <g class="pt-n">
+        <text class="pt-t" x="510" y="136" text-anchor="middle">Tokenisation</text>
+        <rect x="460" y="155" width="100" height="100" rx="18" fill="url(#ptd-card)" stroke="#F5C808" stroke-opacity=".7" stroke-width="1.5"/>
+        <rect class="pt-gl" x="460" y="155" width="100" height="100" rx="18" fill="none" stroke="#F5C808" stroke-width="5" opacity=".3" filter="url(#ptd-glow)"/>
+        <path class="pt-ic" d="M531 190 A24 24 0 1 0 534 214" fill="none" stroke="#E9EAEB" stroke-width="1.75" stroke-linecap="round"/>
+        <path class="pt-ic" d="M524 186 L532 190 L528 198" fill="none" stroke="#E9EAEB" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="510" cy="205" r="4" fill="#F5C808"/>
+      </g>
+      <!-- vault -->
+      <g class="pt-n">
+        <rect x="380" y="320" width="240" height="110" rx="14" fill="url(#ptd-card)" stroke="#D9DBDD" stroke-opacity=".5" stroke-width="1.5"/>
+        <circle cx="432" cy="375" r="28" fill="none" stroke="#E9EAEB" stroke-opacity=".8" stroke-width="1.75"/>
+        <circle class="pt-gl" cx="432" cy="375" r="28" fill="none" stroke="#F5C808" stroke-width="4" opacity=".3" filter="url(#ptd-glow)"/>
+        <g class="pt-wh"><circle cx="432" cy="375" r="9" fill="none" stroke="#F5C808" stroke-width="1.75"/><path d="M432 356 V366 M432 384 V394 M413 375 H423 M441 375 H451" stroke="#F5C808" stroke-width="1.75" stroke-linecap="round"/></g>
+        <text class="pt-t" x="478" y="368">Vault</text>
+        <text class="pt-s" x="478" y="392">stores card data</text>
+      </g>
+      <!-- merchant -->
+      <g class="pt-n">
+        <text class="pt-t" x="780" y="136">Merchant systems</text>
+        <rect x="780" y="150" width="370" height="130" rx="14" fill="url(#ptd-card)" stroke="#D9DBDD" stroke-opacity=".5" stroke-width="1.5"/>
+        <text class="pt-s" x="804" y="184">token</text>
+        <text class="pt-num pt-tok" x="804" y="226">tok_8f3a91c2d07e</text>
+        <path d="M806 252 L812 258 L823 246" fill="none" stroke="#7BD389" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text class="pt-e" x="832" y="258">sees only the token</text>
+        <text class="pt-s" x="780" y="322">Card-on-file payments run on tokens</text>
+        <text class="pt-s" x="780" y="344">RBI circular, 28 July 2022</text>
+      </g>
+    </svg>
+    <svg class="ig-mobile" viewBox="0 0 360 560" role="img" font-family="Inter, Arial, sans-serif" aria-label="Tokenisation and PCI DSS scope. A test card number, 4111 1111 1111 1111, goes to tokenisation; card data is stored in a vault and merchant systems see only a token. The PCI DSS scope shrinks to the capture point, tokenisation and the vault." focusable="false">
+      <defs>
+        <filter id="ptm-glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+        <linearGradient id="ptm-card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#363C42"/><stop offset="1" stop-color="#2A2F34"/></linearGradient>
+        <marker id="ptm-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#D9DBDD" stroke-opacity=".7" stroke-width="1.5"/></marker>
+        <marker id="ptm-ary" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#F5C808" stroke-width="1.5"/></marker>
+      </defs>
+      <rect class="pt-big" x="10" y="12" width="340" height="518" rx="16" fill="#F5C808" fill-opacity=".035" stroke="#F5C808" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="6 6" vector-effect="non-scaling-stroke" opacity="0"/>
+      <rect class="pt-small" x="10" y="12" width="340" height="382" rx="16" fill="#F5C808" fill-opacity=".035" stroke="#F5C808" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="6 6"/>
+      <text class="pt-k" x="26" y="40">PCI DSS scope</text>
+      <text class="pt-s pt-after" x="158" y="40">after tokenisation</text>
+      <text class="pt-s pt-foot" x="26" y="362">Systems that receive card data</text>
+      <text class="pt-s pt-foot" x="26" y="382">before tokenisation stay in scope</text>
+      <path class="pt-ln" d="M70 140 V170" stroke="#F5C808" stroke-opacity=".6" stroke-width="1.5"/>
+      <path class="pt-ln" d="M70 230 V256" stroke="#F5C808" stroke-opacity=".6" stroke-width="1.5" marker-end="url(#ptm-ary)"/>
+      <path class="pt-ln" d="M100 214 H300 Q318 214 318 232 V412" fill="none" stroke="#D9DBDD" stroke-opacity=".55" stroke-width="1.5" marker-end="url(#ptm-ar)"/>
+      <path class="pt-pc" d="M70 140 V262" fill="none" stroke="none"/>
+      <path class="pt-pt" d="M100 214 H300 Q318 214 318 232 V412" fill="none" stroke="none"/>
+      <text class="pt-s pt-tl" x="306" y="252" text-anchor="end">token</text>
+      <g class="pt-dc" fill="#F5C808">
+        <circle r="6" opacity=".35" filter="url(#ptm-glow)" transform="translate(70 156)"/><circle r="3" transform="translate(70 156)"/>
+        <circle r="6" opacity=".35" filter="url(#ptm-glow)" transform="translate(70 244)"/><circle r="3" transform="translate(70 244)"/>
+      </g>
+      <g class="pt-dt" fill="#E9EAEB">
+        <rect x="-6" y="-3.5" width="12" height="7" rx="3.5" transform="translate(220 214)"/>
+        <rect x="-6" y="-3.5" width="12" height="7" rx="3.5" transform="translate(318 340) rotate(90)"/>
+      </g>
+      <g class="pt-n">
+        <rect x="26" y="58" width="270" height="82" rx="12" fill="url(#ptm-card)" stroke="#D9DBDD" stroke-opacity=".5" stroke-width="1.5"/>
+        <text class="pt-s" x="44" y="84">test card number</text>
+        <text class="pt-num" x="44" y="120">4111 1111 1111 1111</text>
+      </g>
+      <g class="pt-n">
+        <rect x="40" y="170" width="60" height="60" rx="14" fill="url(#ptm-card)" stroke="#F5C808" stroke-opacity=".7" stroke-width="1.5"/>
+        <rect class="pt-gl" x="40" y="170" width="60" height="60" rx="14" fill="none" stroke="#F5C808" stroke-width="4" opacity=".3" filter="url(#ptm-glow)"/>
+        <path class="pt-ic" d="M83 193 A15 15 0 1 0 85 208" fill="none" stroke="#E9EAEB" stroke-width="1.5" stroke-linecap="round"/>
+        <path class="pt-ic" d="M78 190 L83 193 L80 199" fill="none" stroke="#E9EAEB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="70" cy="200" r="3" fill="#F5C808"/>
+        <text class="pt-t" x="116" y="204">Tokenisation</text>
+      </g>
+      <g class="pt-n">
+        <rect x="26" y="262" width="250" height="72" rx="12" fill="url(#ptm-card)" stroke="#D9DBDD" stroke-opacity=".5" stroke-width="1.5"/>
+        <circle cx="64" cy="298" r="20" fill="none" stroke="#E9EAEB" stroke-opacity=".8" stroke-width="1.5"/>
+        <circle class="pt-gl" cx="64" cy="298" r="20" fill="none" stroke="#F5C808" stroke-width="3" opacity=".3" filter="url(#ptm-glow)"/>
+        <g class="pt-wh"><circle cx="64" cy="298" r="6" fill="none" stroke="#F5C808" stroke-width="1.5"/><path d="M64 285 V291 M64 305 V311 M51 298 H57 M71 298 H77" stroke="#F5C808" stroke-width="1.5" stroke-linecap="round"/></g>
+        <text class="pt-t" x="100" y="293">Vault</text>
+        <text class="pt-s" x="100" y="314">stores card data</text>
+      </g>
+      <g class="pt-n">
+        <rect x="26" y="418" width="308" height="100" rx="12" fill="url(#ptm-card)" stroke="#D9DBDD" stroke-opacity=".5" stroke-width="1.5"/>
+        <text class="pt-t" x="44" y="444">Merchant systems</text>
+        <text class="pt-num pt-tok" x="44" y="476">tok_8f3a91c2d07e</text>
+        <path d="M45 500 L50 505 L59 495" fill="none" stroke="#7BD389" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text class="pt-e" x="66" y="505">sees only the token</text>
+        <text class="pt-s" x="26" y="548">Card-on-file payments run on tokens</text>
+      </g>
+    </svg>
+  </div>
+  <style>
+    [data-ig="pci-token"] .pt-t { font: 600 17px Inter, Arial, sans-serif; fill: #FFFFFF; }
+    [data-ig="pci-token"] .pt-s { font: 400 15px Inter, Arial, sans-serif; fill: #B9BDC1; }
+    [data-ig="pci-token"] .pt-e { font: 500 15px Inter, Arial, sans-serif; fill: #E9EAEB; }
+    [data-ig="pci-token"] .pt-k { font: 600 15px Inter, Arial, sans-serif; fill: #F5C808; letter-spacing: .06em; text-transform: uppercase; }
+    [data-ig="pci-token"] .pt-num { font: 600 24px Inter, Arial, sans-serif; fill: #FFFFFF; letter-spacing: .03em; font-variant-numeric: tabular-nums; }
+    [data-ig="pci-token"] .pt-tok { fill: #F5C808; }
+    [data-ig="pci-token"] .ig-mobile .pt-t { font-size: 16px; }
+    [data-ig="pci-token"] .ig-mobile .pt-s, [data-ig="pci-token"] .ig-mobile .pt-e, [data-ig="pci-token"] .ig-mobile .pt-k { font-size: 14px; }
+    [data-ig="pci-token"] .ig-mobile .pt-num { font-size: 20px; letter-spacing: .04em; }
+  </style>
+</figure>

@@ -7,6 +7,8 @@ markdown: kramdown
 # Fill these before launch. Contact form shows only when form_endpoint is set (e.g. a Formspree URL).
 contact_email: ""
 form_endpoint: ""
+# Cal.com booking link, e.g. "tunesseylabs/readiness-call". When set, the Contact page shows the booking calendar.
+cal_link: ""
 legal_name: "Tunessey Labs"
 exclude:
   - README.md

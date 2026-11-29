@@ -246,3 +246,7 @@ a.card-tl:active { transform: scale(.99); }
 .diagram { margin: 2rem 0 2.5rem; }
 .diagram img { display: block; width: 100%; height: auto; border: 1px solid var(--tl-line); border-radius: .375rem; background: #fff; padding: .75rem; }
 .diagram figcaption { font-size: .95rem; color: var(--tl-muted); margin-top: .6rem; }
+.booking-frame { border: 1px solid var(--tl-line); border-radius: 1rem; background: #fff; padding: .5rem; box-shadow: 0 20px 50px -30px rgba(31,35,39,.35); }
+.booking-cal { min-height: 640px; width: 100%; overflow: auto; }
+.booking-fallback { padding: 2rem; color: var(--tl-ink-2); margin: 0; }
+@media (max-width: 575.98px) { .booking-cal { min-height: 720px; } .booking-frame { padding: .25rem; border-radius: .75rem; } }

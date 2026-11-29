@@ -27,6 +27,8 @@ faqs:
   </div>
 </section>
 
+{% if site.cal_link and site.cal_link != "" %}{% include booking.html %}{% endif %}
+
 <section class="section">
   <div class="container">
     <div class="row g-5">
@@ -74,7 +76,7 @@ faqs:
         </form>
         {% else %}
         <div class="signer">
-          <p class="mb-2"><strong>Online booking opens shortly.</strong></p>
+          {% if site.cal_link and site.cal_link != "" %}<p class="mb-2"><strong>Prefer to write first?</strong></p>{% else %}<p class="mb-2"><strong>Online booking opens shortly.</strong></p>{% endif %}
           <p class="mb-0">{% if site.contact_email and site.contact_email != "" %}Until then, email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> with the audit your customer has asked for and your target date.{% else %}Until then, please reach us at our office address.{% endif %}</p>
         </div>
         {% endif %}

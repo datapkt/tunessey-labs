@@ -28,6 +28,8 @@
   <link rel="stylesheet" href="/assets/vendor/bootstrap-5.3.3/bootstrap.min.css">
   <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: "%s" }}">
   <link rel="stylesheet" href="/assets/css/micro.css?v={{ site.time | date: "%s" }}">
+  <link rel="stylesheet" href="/assets/css/motion.css?v={{ site.time | date: "%s" }}">
+  {% if page.infographics %}<link rel="stylesheet" href="/assets/css/ig.css?v={{ site.time | date: "%s" }}">{% endif %}
   {% for css in page.styles %}<link rel="stylesheet" href="/assets/css/{{ css }}?v={{ site.time | date: '%s' }}">
   {% endfor %}
 
@@ -127,6 +129,12 @@
   {% for p in page.gsap_plugins %}<script defer src="/assets/vendor/gsap/{{ p }}.min.js"></script>
   {% endfor %}<script defer src="/assets/js/site.js?v={{ site.time | date: "%s" }}"></script>
   <script defer src="/assets/js/micro.js?v={{ site.time | date: "%s" }}"></script>
+  {% unless page.gsap_plugins contains "DrawSVGPlugin" %}<script defer src="/assets/vendor/gsap/DrawSVGPlugin.min.js"></script>{% endunless %}
+  <script defer src="/assets/js/motion-svg.js?v={{ site.time | date: "%s" }}"></script>
+  <script defer src="/assets/js/motion-page.js?v={{ site.time | date: "%s" }}"></script>
+  <script defer src="/assets/js/motion-extras.js?v={{ site.time | date: "%s" }}"></script>
+  {% for ig in page.infographics %}<script defer src="/assets/js/ig/{{ ig }}.js?v={{ site.time | date: "%s" }}"></script>
+  {% endfor %}
   {% for js in page.scripts %}<script defer src="/assets/js/{{ js }}?v={{ site.time | date: '%s' }}"></script>
   {% endfor %}
 </body>

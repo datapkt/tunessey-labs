@@ -18,6 +18,7 @@ noindex: true
     <ul>
       <li><strong>Contact form data:</strong> the name, work email, company and message you send us, used to reply to your request.</li>
       <li><strong>Analytics:</strong> only after you give consent.</li>
+      {% if site.cal_link and site.cal_link != "" %}<li><strong>Booking calendar:</strong> the calendar on the contact page is provided by Cal.com. When you book, the details you enter (such as your name, email and chosen time) are processed by Cal.com to schedule the call and send invitations.</li>{% endif %}
     </ul>
     <p>Questions about your data: write to us at the address on the <a href="/contact.html">contact page</a>.</p>
   </div>

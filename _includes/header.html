@@ -25,7 +25,7 @@
           <li class="nav-item"><a class="nav-link" href="/guides/"{% if page.url contains '/guides/' or page.url contains '/resources/' %} aria-current="page"{% endif %}>Guides</a></li>
           <li class="nav-item"><a class="nav-link" href="/platforms.html"{% if page.url == '/platforms.html' %} aria-current="page"{% endif %}>Platforms</a></li>
           <li class="nav-item"><a class="nav-link" href="/about.html"{% if page.url == '/about.html' %} aria-current="page"{% endif %}>About</a></li>
-          <li class="nav-item ms-lg-2"><a class="btn btn-brand" href="/contact.html">Book a readiness call</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-brand" href="/contact.html{% if site.cal_link and site.cal_link != "" %}#book{% endif %}">Book a readiness call</a></li>
         </ul>
       </div>
     </div>
