@@ -1,0 +1,614 @@
+# Tunessey Labs: full page summaries
+
+> Plain-text summaries of every public page on https://tunesseylabs.com, taken from the pages themselves. The short index is at https://tunesseylabs.com/llms.txt. Generated 2026-12-02; each page's own text is authoritative.
+
+## Company facts
+
+- Name: Tunessey Labs.
+- Address: 434, JMD Megapolis, Sector 48, Gurugram, Haryana 122018, India.
+- What it does: compliance readiness and implementation for SOC 1, SOC 2 and SOC 3, ISO 27001, PCI DSS, HITRUST, NIST, ITGC and DPDPA. Work covers scoping, gap assessment, remediation, evidence and audit coordination.
+- Who it works with: Indian technology and service companies, including SaaS, fintech, health-tech, IT services and BPO firms, that sell to enterprise customers in the US, UK, EU and India.
+- What it does not do: Tunessey Labs does not issue SOC reports (licensed CPA firms do), ISO 27001 certificates (accredited certification bodies do), PCI DSS Reports on Compliance (PCI SSC-qualified QSA companies do) or HITRUST certifications (HITRUST does, after a validated assessment by an Authorized External Assessor). It is not a law firm and does not give legal opinions.
+- Independence: Tunessey Labs does not accept referral fees or commissions from audit firms or certification bodies. Clients choose and pay their auditor directly.
+
+## Close the enterprise deal that's waiting on your security audit.
+URL: https://tunesseylabs.com/
+Summary: Tunessey Labs gets Indian tech companies audit-ready for SOC 2, ISO 27001, PCI DSS and HITRUST, and ready for the DPDP Act. Book a readiness call.
+Tunessey Labs gets Indian technology companies ready for SOC 2, ISO 27001, PCI DSS and HITRUST audits. We scope, assess and fix, then stay with you until your licensed auditor or certification body signs off.
+Indian technology companies whose next enterprise customer has sent a security questionnaire, a vendor risk form or a contract clause asking for an independent report.
+Sections: Who we work with; Seven frameworks. One readiness team.; Which framework do your customers want?; Readiness, not audit; How an engagement runs; Why teams choose Tunessey Labs; What the readiness call covers; Guides and free tools; Platforms we work with
+Questions answered on this page:
+- Q: Do you issue the final report or certificate?
+  A: No. Licensed CPA firms issue SOC reports, accredited certification bodies issue ISO certificates, PCI SSC-qualified assessors issue PCI Reports on Compliance, and HITRUST issues its own certifications. We prepare you and coordinate with the independent firm you choose.
+- Q: What is the difference between ISO 27001 and SOC 2?
+  A: ISO 27001 ends in a certificate from an accredited certification body. SOC 2 ends in an attestation report from a CPA firm. Many controls overlap, so we map them once and prepare you for both.
+- Q: Do Indian companies need SOC 2?
+  A: No Indian law requires it. US and global customers often ask for it before signing. We help you decide whether SOC 2, ISO 27001 or both fit the customers you sell to.
+- Q: How long does readiness take?
+  A: It depends on your scope and how mature your controls already are. After the scoping call, we give you a written timeline and scope.
+- Q: Do we need a compliance automation platform?
+  A: Not always. If you already use one, we work on it. If you don't, we recommend one only when it saves you more than it costs.
+- Q: Which framework should we start with?
+  A: Start with what your biggest prospects ask for in their security reviews. US buyers usually ask for SOC 2, UK and EU buyers often ask for ISO 27001, and payment partners ask for PCI DSS.
+- Q: Can we get a DPDPA certificate?
+  A: No. The Digital Personal Data Protection Act, 2023 has no certification scheme. The Data Protection Board of India enforces it, and you show compliance through your own notices, consent records, safeguards and breach procedures.
+- Q: Which kinds of companies do you work with?
+  A: Indian SaaS, fintech, health-tech, IT services and BPO firms that sell to enterprise customers in the US, UK, EU and India and are asked for an independent report or certificate.
+
+## About Tunessey Labs
+URL: https://tunesseylabs.com/about.html
+Summary: Tunessey Labs is a compliance readiness firm in Gurugram, India. We prepare firms for SOC 2, ISO 27001, PCI DSS, HITRUST and DPDPA, and never audit our work.
+We do the preparation. Independent licensed firms issue your reports and certificates.
+Tunessey Labs is a compliance readiness and implementation firm based in Gurugram, India. We help technology and service companies prepare for the security and privacy audits their customers ask for: SOC 2, ISO 27001, PCI DSS, HITRUST, NIST and ITGC.
+Sections: Our approach; Our independence policy; What the first 30 days look like; Why an India-based readiness team; Our values; How we work
+Questions answered on this page:
+- Q: What does Tunessey Labs do?
+  A: Tunessey Labs is a compliance readiness and implementation firm based in Gurugram, India. It prepares technology and service companies for SOC 2, ISO 27001, PCI DSS, HITRUST, NIST, ITGC and DPDPA: scoping, gap assessment, remediation and audit support.
+- Q: Where is Tunessey Labs based?
+  A: Tunessey Labs is at 434, JMD Megapolis, Sector 48, Gurugram, Haryana 122018, India.
+- Q: Is Tunessey Labs an audit firm or certification body?
+  A: No. We prepare you for audits. SOC reports come from licensed CPA firms, ISO 27001 certificates from accredited certification bodies, and PCI DSS Reports on Compliance from QSAs.
+- Q: Do you get paid by the auditors you recommend?
+  A: No. We do not accept referral fees or commissions from audit firms or certification bodies. You choose your auditor and pay them directly.
+- Q: Do you only work with one compliance platform?
+  A: No. We work on the platform you already use, or without one. A platform helps with evidence, but auditors examine your controls, not the tool.
+- Q: What do we need to give you in the first week?
+  A: The customer request or questionnaire that started this, your deadline, a list of the systems that hold customer data, and one person who can make decisions.
+- Q: Will you write all our policies for us?
+  A: We draft them with you and fit them to how your teams actually work. A policy nobody follows becomes an audit finding.
+- Q: Do you also cover Indian rules like DPDPA and CERT-In?
+  A: Yes. We map those duties into the same control set as your SOC 2 or ISO 27001 work, so one piece of evidence can serve several requirements. We do not give legal opinions.
+
+## SOC 2 compliance in India: SOC 1, SOC 2 and SOC 3 readiness
+URL: https://tunesseylabs.com/soc-readiness.html
+Summary: SOC 2 compliance in India for SaaS, fintech and IT services firms: scoping, readiness assessment, remediation and audit support up to your CPA firm's report.
+Win the enterprise deal that's waiting on your SOC report. We help Indian companies get SOC 2 compliance ready: controls, evidence and team, then guide you through the audit with an independent CPA firm.
+Tunessey Labs prepares you; an independent CPA firm examines your controls and signs the report.
+Sections: Who in India needs SOC 2, and why; Which SOC report do you need?; The Trust Services Criteria, and when to include each; What we do; A SOC 2 readiness timeline, week by week; What you receive; What SOC readiness and the audit cost; SOC 2 compliance in India: overlap with CERT-In, RBI, SEBI and DPDPA; SOC guides and related services
+Questions answered on this page:
+- Q: Can Tunessey Labs issue our SOC 2 report?
+  A: No. Only a licensed CPA firm can. We prepare you and coordinate with the CPA firm you choose.
+- Q: Is SOC 2 a certification?
+  A: No. It is an attestation report: a CPA firm's opinion on your controls. Be careful with any provider that offers a "SOC 2 certificate".
+- Q: Can an Indian chartered accountant sign a SOC 2 report?
+  A: Not as an Indian CA firm. The report must be issued by a firm licensed as a CPA firm.
+- Q: Type I or Type II first?
+  A: If a customer needs proof quickly, a Type I can come first. Most buyers will still expect a Type II at renewal.
+- Q: Which Trust Services Criteria should we include?
+  A: Security is always included. Add others only when your contracts or service promises need them.
+- Q: Does SOC 2 replace ISO 27001?
+  A: No. US buyers tend to ask for SOC 2, and European and Asian buyers for ISO 27001. We map one control set to both.
+- Q: How long does a SOC 2 readiness assessment take?
+  A: The assessment itself usually takes two to four weeks. Fixing the gaps it finds takes longer and depends on how much is already in place.
+- Q: Do we need a compliance automation platform?
+  A: No. A platform helps with evidence collection, but controls run on ordinary tools can be examined too. We work either way.
+- Q: Does a SOC 2 report satisfy RBI or SEBI requirements?
+  A: Not on its own. It is useful evidence for a regulated client's vendor review, but RBI and SEBI rules set their own audit and reporting duties, which the regulated entity decides how to meet.
+- Q: Is the SOC 2 framework changing?
+  A: The AICPA has proposed updated Trust Services Criteria. If approved, they would apply to engagements beginning on or after 31 December 2027, so current readiness work still uses the 2017 criteria.
+
+## ISO 27001 certification in India: implementation and readiness
+URL: https://tunesseylabs.com/iso-27001.html
+Summary: ISO 27001 certification in India: ISMS implementation, risk assessment, Statement of Applicability, internal audit and support up to your accredited audit.
+ISO 27001 certification in India is issued by an accredited certification body after a two-stage audit of your information security management system (ISMS). As your ISO 27001 consultant in India, we build that system, run your internal audit and prepare you for the certification body, so the audit finds a working system rather than a folder of policies.
+ISO itself does not certify anyone. ISO 27001 certificates are issued by certification bodies accredited under ISO/IEC 17021-1, such as those accredited by NABCB in India. NABCB's own guidance is that consultancy and certification should be bought separately, so implementation is our job and certification is theirs.
+Sections: What ISO/IEC 27001:2022 actually requires; Still holding a 2013 certificate?; Implementation phases and timeline; Stage 1, Stage 2 and the three-year cycle; How to check a certification body is accredited; What ISO 27001 costs; ISO 27001 certification in India: overlap with Indian regulation; Related ISO standards we implement; What you receive
+Questions answered on this page:
+- Q: Can Tunessey Labs issue our ISO 27001 certificate?
+  A: No. Only a certification body accredited for ISO/IEC 27001 can issue it. We implement your ISMS, run your internal audit and prepare you for that body's Stage 1 and Stage 2 audits.
+- Q: How long does ISO 27001 certification take in India?
+  A: For a single-site company with a clear scope, we plan for about five to six months from kick-off to the end of Stage 2. Larger scopes, several sites or a weak starting point take longer.
+- Q: Is our ISO 27001:2013 certificate still valid?
+  A: No. The transition period ended on 31 October 2025, and 2013 certificates are no longer valid after that date. You need an audit against ISO/IEC 27001:2022.
+- Q: How many Annex A controls are there in ISO 27001:2022?
+  A: 93, grouped into four themes: organisational (37), people (8), physical (14) and technological (34). You do not have to implement all of them, but you must justify every exclusion in your Statement of Applicability.
+- Q: How do we check that a certification body is accredited?
+  A: Ask which accreditation body accredited it for ISO/IEC 27001, check that body's published list (NABCB in India), and look the certificate up on IAF CertSearch.
+- Q: What is a Statement of Applicability?
+  A: A document listing every Annex A control, whether it applies to you, why, and whether it is implemented. Certification auditors review it early and test against it.
+- Q: What is the difference between a major and a minor nonconformity?
+  A: A major nonconformity means a requirement is missing or not working, and certification cannot be granted until it is fixed and verified. A minor one is a lapse you must correct through an agreed corrective action plan.
+- Q: Does ISO 27001 satisfy CERT-In, RBI or DPDPA requirements?
+  A: Not on its own. It gives you a management system that can absorb those requirements, but you still have to meet each regulation's specific rules, such as CERT-In's 6-hour incident reporting.
+- Q: We already have SOC 2. How much extra work is ISO 27001?
+  A: Many controls overlap. The main new work is the management system itself: context and scope, risk assessment, the Statement of Applicability, internal audit and management review.
+
+## IT general controls (ITGC) in India: design, testing and remediation
+URL: https://tunesseylabs.com/itgc.html
+Summary: ITGC testing in India for IFC reporting, SOX and SOC 1: access, change, operations and program development controls designed, tested and fixed before audit.
+Get through your statutory audit, SOX review or SOC 1 without IT findings. We design the controls, test them as your auditor will, and fix what fails before the auditor arrives.
+ITGC testing in India usually starts because a statutory auditor, a US parent or a customer's auditor needs to rely on your systems. IT general controls are the base-level controls over who can get into your financial systems, how those systems change, and how they run day to day. If they fail, the auditor cannot rely on the reports and automated calculations those systems produce, and has to test far more by hand.
+Sections: The four ITGC domains; ITGC and IFC reporting in India; ITGC for SOX and US parents; ITGC inside a SOC 1 report; How we test; Effort, timeline and fees; What you receive
+Questions answered on this page:
+- Q: Can you be our external ITGC auditor?
+  A: No. The auditor who signs your financial statements tests ITGCs for their own opinion. We prepare and test as your internal or co-sourced team, and hand over evidence the auditor can review.
+- Q: How is ITGC different from SOC 1?
+  A: ITGCs are the controls themselves. A SOC 1 report is a CPA firm's opinion on a service organisation's controls relevant to its customers' financial reporting, and ITGCs make up a large part of it.
+- Q: Do Indian companies need ITGC testing?
+  A: Where the statutory auditor must report on internal financial controls under section 143(3)(i) of the Companies Act, 2013, the auditor will look at ITGCs as part of that work. Some private companies are exempt from that auditor reporting, but their boards still own the controls.
+- Q: Are private limited companies exempt from IFC reporting?
+  A: Some are. Since June 2017, auditors of one person companies, small companies, and private companies below the turnover or borrowing limits in the MCA notification need not report on internal financial controls. Check the current limits with your auditor before you rely on the exemption.
+- Q: Does Ind AS change what ITGCs we need?
+  A: Not directly. The IFC reporting duty comes from the Companies Act, whichever accounting framework you use. Ind AS can add new systems and reports, such as lease or revenue engines, that then fall into ITGC scope.
+- Q: Which systems are in scope?
+  A: Systems that produce or hold data that ends up in the financial statements: the ERP, payroll, billing, banking interfaces, and the databases, servers, cloud accounts and directories underneath them.
+- Q: How long does ITGC remediation take?
+  A: A first test cycle usually takes a few weeks. Fixing a weak access or change process and then showing it has run long enough for testing usually takes one to two quarters.
+- Q: Can ITGC work also help with DPDPA?
+  A: Partly. Access control, logging and backup controls tested for ITGC are also the kind of security safeguards the DPDP Act expects, so the same evidence can serve both.
+
+## PCI DSS readiness in India: scoping, gap assessment and remediation
+URL: https://tunesseylabs.com/pci-dss.html
+Summary: PCI DSS v4.0.1 readiness in India for merchants, payment aggregators and service providers: CDE scoping, scope reduction, gap assessment and SAQ or ROC prep.
+Shrink your cardholder data environment, close the gaps and walk into your PCI DSS assessment with evidence ready.
+PCI DSS compliance in India matters to anyone who stores, processes or transmits card data, or can affect its security: merchants, payment aggregators, gateways, SaaS platforms with embedded payments, and BPOs that take card payments over the phone. We help you define the smallest defensible scope, test it against PCI DSS v4.0.1, fix the gaps and prepare the evidence your QSA or your own SAQ will need.
+Sections: Where PCI DSS stands: v4.0.1; Merchant and service provider levels; SAQ or ROC?; Who is a QSA; PCI DSS and RBI rules in India; What we do; Effort, timeline and fees
+Questions answered on this page:
+- Q: Can Tunessey Labs sign our ROC or AOC?
+  A: No. A Report on Compliance is completed by a QSA company qualified by the PCI Security Standards Council. We prepare you and work alongside your QSA.
+- Q: Which version of PCI DSS applies now?
+  A: PCI DSS v4.0.1, published in June 2024. Version 4.0 was retired on 31 December 2024, and the future-dated requirements became mandatory after 31 March 2025.
+- Q: Which SAQ do we need?
+  A: It depends on how you take card payments, for example a hosted checkout, an embedded payment form or your own payment page. We map your payment flows and recommend the type; your acquirer confirms it.
+- Q: Is PCI DSS a legal requirement in India?
+  A: PCI DSS is a card-industry standard, not an Indian law. Card brands and acquiring banks require it by contract, and RBI's payment aggregator directions require authorised payment aggregators to implement it.
+- Q: Does tokenisation take us out of PCI scope?
+  A: It can shrink scope a lot. Under RBI rules, merchants and their payment aggregators may not store actual card data, so card-on-file payments in India run on network or issuer tokens; the systems that still touch card data stay in scope.
+- Q: How can we make PCI DSS cheaper to maintain?
+  A: Reduce scope. Segmentation, tokenisation and hosted payment pages keep card data away from most of your systems, which cuts the number of requirements you must evidence.
+- Q: What changed for e-commerce merchants in v4.0.1?
+  A: Requirements 6.4.3 and 11.6.1 address payment page scripts and tampering. For SAQ A, they were removed and replaced by an eligibility check that your site is not open to script-based attacks.
+- Q: How long does PCI DSS readiness take?
+  A: A scoping and gap assessment usually takes three to six weeks. Remediation runs from one to several months depending on scope and the gaps found, before the QSA assessment or SAQ.
+
+## NIST cybersecurity assessments in India: CSF 2.0, SP 800-171 and SP 800-53
+URL: https://tunesseylabs.com/nist.html
+Summary: NIST assessments in India: CSF 2.0 maturity reviews, SP 800-171 and CMMC gap assessments and SP 800-53 control reviews, with a roadmap mapped to ISO 27001.
+Find out where you stand against the NIST framework your customer or contract names. Then get a clear plan to close the gaps.
+A NIST assessment in India tells you how your security compares with the framework a US customer, a defence prime contractor or your own board has asked about. We assess you against NIST CSF 2.0, SP 800-171 or SP 800-53, report the gaps honestly, and map the results to ISO 27001, SOC 2 and HITRUST so one remediation effort serves all of them.
+Sections: Which NIST framework applies?; NIST CSF 2.0: the six functions; SP 800-171 and CMMC; SP 800-53; When Indian firms are asked for NIST; What we do; Effort, timeline and fees
+Questions answered on this page:
+- Q: Can we get NIST certified?
+  A: No. NIST does not certify organisations. You can be assessed against a NIST framework and share the results, or pursue CMMC where US defence contracts require it.
+- Q: What is new in NIST CSF 2.0?
+  A: CSF 2.0, released on 26 February 2024, adds a sixth function, Govern, and is written for organisations of every size and sector, not only critical infrastructure.
+- Q: Which revision of SP 800-171 should we use?
+  A: Use the revision your contract or customer names. CMMC Level 2 currently uses the 110 requirements of SP 800-171 Revision 2, while NIST's latest is Revision 3 from May 2024. We can assess against both.
+- Q: Do Indian companies need NIST?
+  A: Only when a customer, contract or regulator asks for it. US enterprise buyers often send NIST-based questionnaires, and SEBI's cyber framework uses the same six functions as CSF 2.0.
+- Q: How does NIST CSF relate to ISO 27001?
+  A: They overlap heavily. CSF is a voluntary framework for describing and improving security outcomes; ISO 27001 is a certifiable management system. One mapped control set can serve both.
+- Q: Does CMMC apply to Indian suppliers?
+  A: It can, if you hold US Department of Defense contracts or subcontracts that handle Federal Contract Information or Controlled Unclassified Information on your systems. The contract clause tells you which level applies.
+- Q: How long does a NIST assessment take?
+  A: A CSF 2.0 maturity assessment usually takes two to four weeks. An SP 800-171 gap assessment with SSP and POA&M drafts takes four to eight weeks, depending on scope.
+
+## HITRUST readiness in India for e1, i1 and r2 assessments
+URL: https://tunesseylabs.com/hitrust.html
+Summary: HITRUST readiness in India for health-tech, RCM and BPO firms: e1, i1 and r2 scoping, gap analysis, remediation and evidence prep for your External Assessor.
+Go into your validated assessment with the gaps already closed. We scope, assess and fix, then support your External Assessor until the report reaches HITRUST.
+HITRUST certification in India is usually requested by a US healthcare customer. Health-tech platforms, revenue cycle management (RCM) firms, medical coding and billing BPOs, and IT services companies that handle US patient data are increasingly asked for it in contracts or vendor reviews. We help you pick the right assessment, close the gaps and get your evidence in the shape an External Assessor expects.
+Sections: e1, i1 and r2 compared; The Authorized External Assessor's role; HITRUST, HIPAA and Indian health-tech, RCM and BPO firms; Indian rules that overlap; What we do; Effort, timeline and fees
+Questions answered on this page:
+- Q: Can Tunessey Labs certify us?
+  A: No. Only an Authorized HITRUST External Assessor can perform the validated assessment, and HITRUST issues the certification after it. We get you ready for it.
+- Q: Is HITRUST only for healthcare?
+  A: No. It began in healthcare, but technology, financial services and other regulated sectors now use it, and HITRUST offers AI security and NIST CSF 2.0 options as well.
+- Q: Does HITRUST make us HIPAA compliant?
+  A: No certificate makes you HIPAA compliant; HIPAA is a US law with obligations you meet continuously. HITRUST maps to HIPAA and can produce reports that show how your controls cover it, which is why US healthcare buyers accept it as evidence.
+- Q: HITRUST or SOC 2?
+  A: SOC 2 is a CPA firm's attestation and is common in US technology sales. HITRUST is a certification that many US healthcare buyers ask for. Many firms hold both, built on one control set.
+- Q: Which assessment should we start with?
+  A: Start with e1 if you are new to formal security programmes or your customer has not named a tier. Choose i1 or r2 if your contracts name them.
+- Q: Does a readiness assessment give us certification?
+  A: No. A readiness assessment is for your own planning. Certification needs a validated assessment by an Authorized External Assessor, submitted to HITRUST.
+- Q: How long does HITRUST readiness take?
+  A: For e1, often two to four months from scoping to validated assessment. For r2, plan for six to twelve months, because the scope is wider and the evidence must show controls operating over time.
+- Q: What drives the cost?
+  A: Scope, the assessment tier, the number of controls that need fixing, and the External Assessor's fee. We confirm scope after the scoping call.
+
+## DPDPA compliance readiness
+URL: https://tunesseylabs.com/dpdpa.html
+Summary: DPDPA compliance readiness: applicability, data mapping, notices, consent, breach response and DPDP Rules 2025 deadlines, run alongside ISO 27001 and SOC 2.
+DPDPA compliance means meeting the Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025, whose main obligations apply from 13 May 2027. We map your personal data, assess the gaps against each section and Rule, and build the notices, consent flows, rights handling, retention and breach processes you need, working alongside your legal counsel rather than replacing it.
+Tunessey Labs does readiness work: data mapping, gap assessment, process and control design, and evidence. We do not give legal opinions. Questions such as whether an exemption covers you, or how a clause in a customer contract should read, go to your own counsel. We prepare the facts they need and implement what they decide.
+Sections: Who the DPDP Act applies to; DPDP Rules 2025: what applies when; Penalty schedule; Our DPDPA readiness programme; How DPDPA overlaps with ISO 27001, SOC 2, GDPR and Indian regulators; What you receive; More on DPDPA
+Questions answered on this page:
+- Q: Is Tunessey Labs a law firm?
+  A: No. We are a compliance readiness firm. We map your data, find the gaps and build the processes and controls; legal opinions on how the Act applies to you must come from your own counsel.
+- Q: When do the main DPDP obligations start?
+  A: MeitY has stated that the rights of Data Principals, the obligations of Data Fiduciaries and the Board's inquiry and penalty powers take effect on 13 May 2027. Consent Manager registration opened on 13 November 2026.
+- Q: Does the DPDP Act apply to a company with no customers in India?
+  A: It can. The Act covers processing of digital personal data inside India, so an Indian BPO or IT services firm processing foreign customers' data is in scope, although section 17 exempts some processing under contracts with persons outside India for data of people outside India. Ask your counsel how that exemption fits your contracts.
+- Q: Are we a Significant Data Fiduciary?
+  A: Only if the Central Government notifies you, or a class you belong to, as one. It decides based on factors such as the volume and sensitivity of data and the risk to Data Principals.
+- Q: Do we need a Data Protection Officer?
+  A: Only Significant Data Fiduciaries must appoint a DPO based in India. Every other Data Fiduciary must publish the contact details of a DPO or of a person who can answer questions about its processing.
+- Q: How quickly must we report a personal data breach?
+  A: Under Rule 7 you inform the Data Protection Board and each affected Data Principal without delay, then send the Board a detailed report within 72 hours of becoming aware of the breach. CERT-In's separate 6-hour reporting rule can apply to the same incident.
+- Q: What is the maximum penalty under the DPDP Act?
+  A: Up to ₹250 crore for failing to take reasonable security safeguards. Failing to report a breach, or breaching the children's data rules, can attract up to ₹200 crore.
+- Q: Does ISO 27001 or SOC 2 make us DPDPA compliant?
+  A: No. They cover much of the security safeguards requirement, but not notices, consent, rights, retention or children's data. We extend the same control set to cover those.
+
+## Platforms we work with
+URL: https://tunesseylabs.com/platforms.html
+Summary: How compliance automation platforms like Vanta, Drata, Sprinto and OneTrust help with SOC 2 and ISO 27001, what they don't do, and how to choose one in India.
+Compliance automation platforms collect evidence and track controls. They don't design your programme or fix your gaps. We do that work on whichever platform you already use, or help you pick one.
+A compliance automation platform connects to your cloud accounts, identity provider, code repositories, HR system and endpoint tools. It runs automated checks against a library of controls, stores evidence, sends policy acknowledgements and training, and gives your auditor a workspace to review it all.
+Sections: What compliance platforms do, and what they don't; The seven platforms at a glance; How we use each platform; How to choose a compliance platform; How we work alongside a platform; You choose your auditor
+Questions answered on this page:
+- Q: Do we need a compliance automation platform to pass SOC 2 or ISO 27001?
+  A: No. Auditors examine your controls and evidence, not the tool that stores them. A platform saves time when you have many systems, frequent audits or several frameworks.
+- Q: Will a platform make us compliant?
+  A: No. It tells you which controls are failing and collects evidence for the ones that run. Someone still has to design the controls, fix the gaps and get people to follow them.
+- Q: Which platform do you recommend?
+  A: It depends on your frameworks, your cloud and HR tools, and who will run it day to day. We compare two or three against those needs and will say so if you don't need one yet.
+- Q: Are you tied to any one of these platforms?
+  A: No. These are platforms we work with, and we will set up or run whichever one you choose. Listing a platform here is not an endorsement.
+- Q: Can the platform vendor or its listed auditors do our audit?
+  A: You are free to choose any licensed CPA firm, accredited certification body or QSA. Check that the auditor is independent and qualified for your framework.
+- Q: We already bought a platform and it is half set up. Can you help?
+  A: Yes. We review what is connected, fix the control mapping, close the failing tests that matter for your audit and hand it back to an owner on your team.
+
+## Compliance readiness by industry
+URL: https://tunesseylabs.com/industries/
+Summary: How SOC 2, ISO 27001, PCI DSS, HITRUST and DPDPA readiness differ for Indian SaaS, fintech and health-tech firms, and which report each one's buyers ask for.
+The controls are mostly the same. Who asks for them, and which report they accept, is not. Pick your industry to see what your buyers and regulators expect first.
+Selling to the US and Europe: SOC 2 or ISO 27001 first, security questionnaires by deal size, GDPR and DPDPA as a processor, and CERT-In.
+Sections: Choose your industry; Why we write by industry; Services and guides
+Questions answered on this page:
+- Q: Why does compliance readiness differ by industry?
+  A: The controls overlap a lot, but buyers and regulators differ. A SaaS company answers to customer security teams, a fintech to RBI or SEBI, and a health-tech firm to US HIPAA contracts, so the report you need first changes.
+- Q: Can one control set serve several frameworks?
+  A: Yes. Access control, logging, change management, vendor risk and incident response are common to SOC 2, ISO 27001, PCI DSS and HITRUST. We build them once and map them to each framework you need.
+- Q: Our industry is not listed. Can you still help?
+  A: Yes. IT services, BPO, data and analytics firms face many of the same questions. Our service pages cover each framework, and a readiness call will show which applies to you.
+- Q: Does Tunessey Labs issue any certificates or reports?
+  A: No. CPA firms issue SOC reports, accredited certification bodies issue ISO 27001 certificates, QSAs complete PCI ROCs and HITRUST certifies after an External Assessor's validated assessment. We prepare you for them.
+- Q: Which Indian rules apply across all three industries?
+  A: CERT-In's directions on incident reporting and logging, and the DPDP Act and Rules for personal data. Fintech adds RBI or SEBI rules on top.
+- Q: Where should we start?
+  A: With your next large deal or your next regulatory deadline. Whichever comes first sets the order of work.
+
+## Compliance readiness for Indian B2B SaaS selling to the US and Europe
+URL: https://tunesseylabs.com/industries/saas.html
+Summary: Compliance readiness for Indian B2B SaaS selling to the US and EU: SOC 2 or ISO 27001 first, security questionnaires, GDPR and DPDPA as a processor, CERT-In.
+Your buyer's security team decides how fast the deal closes. We help Indian SaaS companies pick the right first report, answer questionnaires honestly, and meet GDPR, DPDPA and CERT-In duties with one set of controls.
+A SOC 2 report is issued only by a licensed CPA firm. An ISO 27001 certificate is issued only by an accredited certification body. Tunessey Labs does the readiness work: scoping, gap assessment, remediation and evidence, then coordinates with the firm you choose.
+Sections: What buyers ask at each deal size; SOC 2 or ISO 27001 first?; Security questionnaires without the pain; GDPR when you are the processor; DPDPA for a SaaS company; CERT-In: the Indian incident clock; How we work with SaaS teams
+Questions answered on this page:
+- Q: Should an Indian SaaS company get SOC 2 or ISO 27001 first?
+  A: Follow your pipeline. If most open deals are with US buyers, start with SOC 2; if they are in Europe, the UK, the Middle East or Asia, start with ISO 27001. Build one control set so the second one costs far less.
+- Q: Can we answer security questionnaires without a SOC 2 report?
+  A: Yes, and early-stage companies do it all the time. Answer accurately, attach your policies and a summary of your controls, and give a dated plan for the report. Never claim a control you do not run.
+- Q: Are we a processor or a controller under GDPR?
+  A: For the customer data you process inside your product on an EU customer's instructions, you are usually their processor. For your own marketing leads, staff and account administration, you are the controller.
+- Q: Does the DPDP Act apply to an Indian SaaS company with only foreign customers?
+  A: Partly. Section 17(1)(d) exempts much of the processing of data about people outside India under a contract with a person outside India, but the security safeguards duty in section 8(5) still applies, and your Indian staff and users are fully in scope.
+- Q: Do CERT-In's 6-hour reporting rules apply to SaaS companies?
+  A: The CERT-In Directions of 28 April 2022 apply to service providers, intermediaries, data centres and body corporates, so an Indian SaaS company should plan on them. Ask counsel how they apply to your specific incidents.
+- Q: Can Tunessey Labs issue our SOC 2 report or ISO 27001 certificate?
+  A: No. A licensed CPA firm issues the SOC 2 report and an accredited certification body issues the ISO 27001 certificate. We get you ready and coordinate with them.
+- Q: Do we need a compliance automation platform?
+  A: Not necessarily. Platforms help collect evidence and keep a trust page current, but auditors can examine controls run on ordinary tools. We work either way.
+
+## Compliance readiness for Indian fintech: payments, lending and broking
+URL: https://tunesseylabs.com/industries/fintech.html
+Summary: Compliance readiness for Indian payments, lending and broking firms: PCI DSS, RBI outsourcing and cyber directions, card storage, SEBI CSCRF and ISO 27001.
+RBI and SEBI rules are binding, card-network rules are contractual, and your bank partners add their own. We map them to one control set and get you ready for the auditors each one names.
+PCI DSS Reports on Compliance are completed by QSA companies qualified by the PCI Security Standards Council. RBI's payment aggregator audits and SEBI CSCRF audits are done by CERT-In empanelled auditors. ISO 27001 certificates come from accredited certification bodies. Tunessey Labs is none of these: we do the readiness work and coordinate with them.
+Sections: RBI's rules changed shape in 2025 and 2026; Regulator, obligation, and how readiness helps; Payments: PCI DSS, tokenisation and PA rules; Lending and vendors to banks and NBFCs; Wealth and broking: SEBI CSCRF; What we do for fintech teams
+Questions answered on this page:
+- Q: Is the RBI Master Direction on IT outsourcing of 2023 still in force?
+  A: Its rules carry on, but not under that name. On 28 November 2025 RBI moved them, as-is, into entity-wise Managing Risks in Outsourcing Directions, 2025, such as the one for NBFCs.
+- Q: What replaced the RBI IT Governance Master Direction of November 2023?
+  A: On 31 July 2026 RBI issued entity-wise Cybersecurity, Technology: Risk, Resilience and Assurance Framework Directions, 2026, for commercial banks, NBFCs and others, which repeal the earlier IT governance instructions for those entities.
+- Q: Can a SOC 2 report or ISO 27001 certificate replace our bank client's audit of us?
+  A: It can, if the bank decides so. RBI's outsourcing directions let regulated entities rely on globally recognised third-party certifications instead of their own audits, depending on their risk assessment, but the choice is theirs.
+- Q: Is PCI DSS mandatory for payment aggregators in India?
+  A: Yes. RBI's Master Direction on Regulation of Payment Aggregators of 15 September 2025 requires PAs to follow PCI DSS and PCI SSF, submit the AOC and ROC to their IT committee, and check merchants' PCI DSS status at onboarding.
+- Q: Can our app store customers' card numbers?
+  A: No. Since 1 October 2022, entities in the card payment chain other than card issuers and card networks may not store actual card data; card-on-file payments run on tokens.
+- Q: Does SEBI CSCRF require ISO 27001?
+  A: For market infrastructure institutions and Qualified REs, yes. Other categories are not required to certify, though ISO 27001 controls cover much of what CSCRF asks.
+- Q: Can Tunessey Labs do our CERT-In audit or PCI ROC?
+  A: No. CSCRF and payment aggregator audits must be done by CERT-In empanelled auditors, and a ROC by a PCI SSC-qualified QSA. We prepare you for them and coordinate the evidence.
+- Q: Do we still need DPDPA work if we follow RBI rules?
+  A: Yes. RBI rules cover security and outsourcing; the DPDP Act adds notice, consent, rights, retention and breach intimation to the Data Protection Board. The security controls overlap and can be built once.
+
+## HIPAA, HITRUST and SOC 2 readiness for Indian health-tech and RCM firms
+URL: https://tunesseylabs.com/industries/healthtech.html
+Summary: Readiness for Indian health-tech, RCM and medical coding BPOs serving the US: HIPAA business associate duties, HITRUST e1/i1/r2, SOC 2, DPDPA and ABDM.
+Your US client signs a business associate agreement and then asks for proof. We help health-tech platforms, revenue cycle management firms and medical billing and coding BPOs build that proof, and meet Indian rules for Indian patient data.
+HITRUST issues certification after a validated assessment by an Authorized HITRUST External Assessor. SOC 2 reports are issued by licensed CPA firms. HIPAA has no certificate at all. Tunessey Labs prepares your controls and evidence and supports your assessor or auditor.
+Sections: Why you are a business associate; HITRUST, SOC 2 or both; Controls that matter in a delivery centre; The rules that apply, and how readiness helps; Indian patient data: DPDPA and ABDM; One incident, several clocks; What we do
+Questions answered on this page:
+- Q: Is an Indian medical billing or coding company a HIPAA business associate?
+  A: Usually, yes. HHS lists claims processing, billing and data analysis among the functions that make a vendor a business associate, and a subcontractor that handles PHI for a business associate is itself one.
+- Q: Is there a HIPAA certification we can get?
+  A: No. HIPAA is a US law, not a certification scheme. Buyers ask for HITRUST certification, a SOC 2 report, or both, as evidence that your controls protect PHI.
+- Q: Should we get HITRUST or SOC 2?
+  A: Ask the customer. US hospitals and payers often name HITRUST; health-tech software buyers often accept SOC 2. Many firms end up with both, built on one control set.
+- Q: Which HITRUST assessment should we start with?
+  A: If your contract does not name one, e1 is the quickest route: 43 foundational controls, certified for one year. Its requirements sit inside the i1, which sits inside the r2, so the work carries forward.
+- Q: How fast must we report a breach to our US client?
+  A: HIPAA allows a business associate up to 60 days from discovery to notify the covered entity, without unreasonable delay. Your business associate agreement may set a shorter deadline, and that is the one to plan for.
+- Q: Does the DPDP Act apply to US patient data we process in India?
+  A: Mostly not. Section 17(1)(d) exempts much of the processing of data about people outside India under a contract with a person outside India, but the security safeguards duty in section 8(5) still applies. Ask counsel how this fits your contracts.
+- Q: Do we need to integrate with ABDM?
+  A: Only if you serve the Indian health system and choose to connect to it. If you do, data sharing on the ABDM network is consent-based and follows the National Health Authority's Health Data Management Policy.
+- Q: Can Tunessey Labs certify us for HITRUST or issue our SOC 2?
+  A: No. HITRUST issues certification after a validated assessment by an Authorized External Assessor, and a licensed CPA firm issues a SOC 2 report. We get you ready for both.
+
+## Compliance guides
+URL: https://tunesseylabs.com/guides/
+Summary: Plain-English guides to SOC 2, ISO 27001 and DPDPA for Indian companies: costs, timelines, who signs what, and checklists you can use today.
+Straight answers to the questions Indian companies ask before a SOC 2, ISO 27001 or DPDPA programme: what it costs, how long it takes, who is allowed to sign the report, and what to do first.
+Readiness, auditor fees, platforms and internal time, broken down by company size.
+Sections: SOC 2; ISO 27001; DPDPA; Free resources
+
+## SOC 2 certification cost in India: a line-by-line budget
+URL: https://tunesseylabs.com/guides/soc-2-cost-india.html
+Last updated: 2026-11-29
+Summary: SOC 2 certification cost in India for 2026: CPA audit fees, readiness, compliance platforms, pen testing, team time, Type 1 vs Type 2, renewals and red flags.
+The SOC 2 certification cost for a company in India is the total of five lines: readiness work, the CPA firm's audit fee, a compliance platform (optional), a penetration test and your own team's time. Public market data puts the auditor's fee alone at roughly US$7,500 to US$60,000 for a Type 1 and US$12,000 to over US$100,000 for a Type 2, depending mainly on company size and scope. This guide breaks down each line, shows what changes between Type 1 and Type 2, what recurs every year, and how to spot offers that are too cheap to be real.
+People search for "SOC 2 certification", but SOC 2 is not a certification. It is an examination-level attestation engagement: a licensed CPA firm tests your controls against the AICPA's Trust Services Criteria and issues a report containing its opinion. An AICPA vice president put it plainly in an April 2026 Journal of Accountancy interview: SOC 2 is not a certification.
+Sections: First: you are buying a report, not a certificate; SOC 2 cost components; SOC 2 cost by company size; What moves the auditor's quote; Type 1 vs Type 2: the cost difference; Annual renewal costs; SOC 2 certification cost in India: local factors; How to cut cost without cutting corners; Red flags: cheap "SOC 2 certificates"; Budget worksheet
+Questions answered on this page:
+- Q: How much does SOC 2 cost for an Indian company?
+  A: It is the sum of five lines: readiness work, the CPA firm's audit fee, any compliance platform, a penetration test and your own team's time. Public market data puts the auditor fee alone at roughly US$7,500 to over US$100,000 depending on company size and report type.
+- Q: Is there such a thing as a SOC 2 certificate?
+  A: No. SOC 2 is an attestation report in which a licensed CPA firm gives its opinion on your controls. A provider selling a cheap SOC 2 certificate is a warning sign.
+- Q: Why is a Type 2 more expensive than a Type 1?
+  A: A Type 2 tests whether controls worked over an observation period, so the auditor samples evidence across months instead of checking design at one date. You also carry the cost of running every control for the whole period.
+- Q: Do we pay for SOC 2 every year?
+  A: Usually yes. Customers tend to ask for a current report, so most companies renew the Type 2 annually. The audit fee, platform subscription and penetration test recur; most readiness work does not.
+- Q: Do we need a compliance automation platform?
+  A: No. It is optional. A platform can save evidence-collection time, but small teams with few systems can run SOC 2 on well-organised shared drives and a ticketing tool.
+- Q: Can an Indian CA firm do our SOC 2 audit more cheaply?
+  A: An Indian CA firm cannot issue a SOC 2 report. The report must come from a CPA firm licensed by a US state board of accountancy.
+- Q: Does SOC 2 cover our CERT-In and DPDPA obligations?
+  A: No, but the controls overlap. Logging, incident response and access control built for SOC 2 can be designed to meet CERT-In's 6-hour reporting and 180-day log retention and to support DPDPA security safeguards.
+- Q: Is the penetration test mandatory for SOC 2?
+  A: The Trust Services Criteria do not name a specific test you must buy, but most auditors and enterprise customers expect regular independent security testing as evidence that your monitoring works.
+
+## SOC 2 Type 1 vs Type 2: which report should you get first?
+URL: https://tunesseylabs.com/guides/soc-2-type-1-vs-type-2.html
+Last updated: 2026-11-29
+Summary: SOC 2 Type 1 vs Type 2 for Indian companies: what each report tests, timelines, cost drivers, what buyers accept and a simple way to decide which comes first.
+In the SOC 2 Type 1 vs Type 2 choice, a Type 1 report says your controls were designed properly on one date, while a Type 2 report says they actually worked over a period, usually several months. Most enterprise buyers want Type 2, so get a Type 1 first only when a deal needs evidence before a Type 2 observation period can finish; otherwise go straight to Type 2.
+Both reports come from the same kind of engagement. A licensed CPA firm, acting as service auditor, examines your system against the AICPA's Trust Services Criteria under the AICPA attestation standards (AT-C sections 105 and 205). Both reports contain your management's description of the system, management's assertion and the auditor's opinion. The difference is what the opinion covers.
+Sections: What each report tests; SOC 2 Type 1 vs Type 2 side by side; How long each takes; What drives the cost; What buyers actually accept; A decision flow; India startup scenarios (illustrative); Indian regulators and SOC 2; Mistakes to avoid; Changes coming in 2027
+Questions answered on this page:
+- Q: What is the difference between SOC 2 Type 1 and Type 2?
+  A: A Type 1 report gives a CPA firm's opinion on whether your controls are suitably designed as of one date. A Type 2 report also tests whether those controls operated effectively over a period of time.
+- Q: Is a SOC 2 Type 1 worth getting?
+  A: It is worth it when a buyer needs independent evidence before you can complete a Type 2 observation period. If your buyers only accept Type 2, go straight to Type 2.
+- Q: How long is a SOC 2 Type 2 observation period?
+  A: The AICPA guide refers to a specified period chosen by management rather than a fixed length. In practice first reports commonly cover three to six months and later reports twelve months; agree the period with your CPA firm and your key customers.
+- Q: Can we skip Type 1 and go straight to Type 2?
+  A: Yes. Type 1 is not a prerequisite. Many companies go straight to Type 2 when there is no urgent deal waiting on a report.
+- Q: Does a Type 2 cost more than a Type 1?
+  A: Usually, yes. The auditor tests samples across the whole period instead of checking design at one date, so fieldwork takes longer.
+- Q: Is either report a SOC 2 certification?
+  A: No. Both are attestation reports issued by a licensed CPA firm under AICPA standards. Neither is a certificate.
+- Q: Do we need a new Type 2 every year?
+  A: Most buyers ask for a current report each year, so companies run back-to-back observation periods. A bridge letter from you can cover the gap between the report end date and the next one.
+- Q: Will an Indian regulator accept a SOC 2 report?
+  A: No Indian regulator requires SOC 2. Regulated clients such as banks may use your report as evidence in their vendor reviews, but they decide how much weight to give it.
+
+## Who can issue and sign a SOC 2 report?
+URL: https://tunesseylabs.com/guides/who-can-sign-a-soc-2-report.html
+Last updated: 2026-11-29
+Summary: Only a licensed US CPA firm can issue a SOC 2 report. What licensed means, why Indian CA firms and consultancies cannot sign, and how to verify an auditor.
+Only a CPA firm licensed by a US state board of accountancy can issue a SOC 2 report, and it must perform the work as an examination under the AICPA's Statements on Standards for Attestation Engagements (the AT-C sections, including AT-C 105 and AT-C 205). An Indian chartered accountant firm, a compliance consultancy or a software platform cannot sign one, and the firm that designed your controls cannot be the one that audits them. This guide explains what "licensed" means, how to check a firm yourself, and how to compare the types of SOC 2 audit firms Indian companies use.
+A SOC 2 report is an attestation report. The AICPA sets the professional standards for SOC engagements, and CPAs use them to provide assurance reports. The relevant standards are the Statements on Standards for Attestation Engagements (SSAEs), which are codified into "AT-C" sections:
+Sections: Who can issue a SOC 2 report: the standards behind it; What "licensed CPA firm" means; Why an Indian CA firm or a consultancy cannot sign; Independence: your readiness firm cannot be your auditor; How to verify a CPA firm; Checklist for choosing a SOC 2 auditor; Types of firm that can sign: an overview; India context
+Questions answered on this page:
+- Q: Who can issue a SOC 2 report?
+  A: Only a CPA firm licensed by a US state board of accountancy, performing the examination under the AICPA's attestation standards. Consultancies, compliance platforms and Indian CA firms cannot issue one.
+- Q: Can an Indian chartered accountant firm sign a SOC 2 report?
+  A: No. ICAI membership is not a US CPA firm licence. An Indian CA firm can issue an assurance report under ICAI's SAE 3402, but that is a different report from a SOC 2.
+- Q: Can our readiness consultant also be our SOC 2 auditor?
+  A: Not if they designed or implemented your controls. The AICPA Code treats designing, implementing or maintaining internal control as a management responsibility, and taking it on impairs the auditor's independence.
+- Q: How do I check that a CPA firm is licensed?
+  A: Find the exact firm name on the opinion, then look it up on the state board of accountancy's register, or through NASBA's CPAverify for participating boards. Then check its status in the AICPA Peer Review Public File.
+- Q: What is peer review and why does it matter?
+  A: Firms enrolled in the AICPA Peer Review Program are reviewed once every three years and rated pass, pass with deficiencies or fail. Many state boards require it for firms doing attest work.
+- Q: Is a Big 4 firm required for SOC 2?
+  A: No. Any properly licensed and peer-reviewed CPA firm can issue a SOC 2 report. Some enterprise buyers prefer particular firms, so ask your key customers before you choose.
+- Q: Can a US CPA firm use staff in India for our audit?
+  A: The firm signing the opinion is responsible for the engagement and must meet the AICPA's standards and its state board's rules. Ask who performs fieldwork and how it is supervised.
+- Q: Does Tunessey Labs issue SOC 2 reports?
+  A: No. Tunessey Labs does readiness work and coordinates with the independent CPA firm you choose. The CPA firm performs the examination and signs the report.
+
+## ISO 27001 certification cost in India: a three-year breakdown
+URL: https://tunesseylabs.com/guides/iso-27001-cost-india.html
+Last updated: 2026-11-29
+Summary: ISO 27001 certification cost in India over three years: consultant, certification-body audit days, tooling, staff time, surveillance and recertification.
+ISO 27001 certification cost in India has four parts: readiness or consultant fees, certification-body audit fees, tooling, and your own staff time. The certification-body fee is not a one-off; you pay for an initial two-stage audit, two annual surveillance audits and a recertification audit every three years, and its size is driven mainly by the number of people working within your ISMS scope. This guide breaks each part down, explains what pushes the total up or down, and shows how to avoid paying for a certificate that no customer will accept.
+Most quotes you receive cover only one of these. Put all four side by side before you compare providers.
+Sections: The four cost components; How certification-body audit days are worked out; ISO 27001 certification cost in India over the three-year cycle; Tooling: what you need and what is optional; Internal effort; What drives the cost up or down; Avoiding unaccredited certificate mills; Indian regulation: when the cost is not optional; Budget checklist
+Questions answered on this page:
+- Q: What is the total cost of ISO 27001 certification in India?
+  A: It is the sum of four things over a three-year cycle: readiness or consultant fees, certification-body audit fees for the initial, surveillance and recertification audits, any tooling you buy, and your own staff time. The certification-body share depends mainly on how many people work within your ISMS scope.
+- Q: Does IAF MD 5 decide ISO 27001 audit days?
+  A: No. IAF MD 5 covers quality, environmental and occupational health and safety audits. ISMS audit time is set by Annex C of ISO/IEC 27006-1:2024.
+- Q: Do we pay the certification body every year?
+  A: Yes. After the initial Stage 1 and Stage 2 audits there is a surveillance audit in each of the next two years and a recertification audit before the certificate expires in year three.
+- Q: Can we skip the consultant and do it ourselves?
+  A: Yes. The standard does not require a consultant. The trade-off is staff time and the risk of findings at Stage 2 if nobody on the team has run an ISMS before.
+- Q: Can the certification body also help us implement ISO 27001?
+  A: It should not. NABCB's guidance is that consultancy and certification are bought separately and that consultants should not bid for certification. A body offering both as one package is a warning sign.
+- Q: Do we need a GRC platform to get certified?
+  A: No. Auditors look for a working system and evidence, not a particular tool. A platform can save effort for larger or multi-framework programmes, but documents, a ticketing system and good records are enough for many companies.
+- Q: How can we tell if a cheap ISO 27001 certificate is fake?
+  A: Check that the certification body is accredited for ISO/IEC 27001 by an IAF-recognised body such as NABCB, and that its certificates appear on IAF CertSearch. A certificate issued in days without a Stage 2 audit of your operations is not credible.
+- Q: Does ISO 27001 cover our DPDPA obligations?
+  A: Partly. An ISMS gives you the security safeguards and incident process the DPDP Rules expect, but consent, notices, data principal rights and the 72-hour report to the Board need their own work.
+
+## DPDP Rules 2025 checklist: every obligation, Rule and date
+URL: https://tunesseylabs.com/guides/dpdp-rules-checklist.html
+Last updated: 2026-11-29
+Summary: DPDP Rules 2025 checklist: every obligation with its Act section, Rule number and start date, from notices and consent to breach reports, erasure, SDF audits.
+The DPDP Rules 2025 were published on 13 November 2025 and apply in three phases: Board provisions immediately, Consent Manager registration from 13 November 2026, and almost every Data Fiduciary obligation from 13 May 2027. This DPDP Rules 2025 checklist lists each obligation with its section of the Digital Personal Data Protection Act, 2023, its Rule number, the date it applies and what you should have in place, so you can plan the work backwards from May 2027.
+This is a readiness checklist, not legal advice. Tunessey Labs is not a law firm. Use it to organise the work, and have your counsel confirm how each item applies to your business.
+Sections: The three commencement dates; Scope and roles; Notice and consent; Security safeguards and breach intimation; Retention and erasure; Contact, rights and grievances; Children and persons with disability; Significant Data Fiduciaries; Transfers, government requests and research; The Board, appeals and penalties; Overlap with CERT-In and sector regulators; A working plan to May 2027
+Questions answered on this page:
+- Q: When do the DPDP Rules 2025 apply to my company?
+  A: Most obligations for Data Fiduciaries apply from 13 May 2027, eighteen months after the Rules were published on 13 November 2025. Consent Manager registration under Rule 4 started on 13 November 2026.
+- Q: Do we have to notify the Board of every personal data breach?
+  A: Yes. Rule 7 has no risk threshold: you inform the Board and each affected Data Principal without delay, and send the Board a detailed report within 72 hours of becoming aware of the breach.
+- Q: How long must we keep logs under the DPDP Rules?
+  A: Rule 6(1)(e) and Rule 8(3) require logs and the related personal data to be kept for at least one year, unless another law says otherwise. CERT-In separately requires 180 days of logs within India, so keeping one year covers both.
+- Q: Who has to erase data after three years of inactivity?
+  A: The Third Schedule applies a three-year period to e-commerce entities and social media intermediaries with at least two crore registered users in India, and online gaming intermediaries with at least fifty lakh. They must warn the user at least 48 hours before erasing.
+- Q: How long do we have to resolve a grievance?
+  A: Rule 14(3) sets a reasonable period not exceeding 90 days. Publish how to raise one and track every case against that limit.
+- Q: Can we still transfer personal data outside India?
+  A: Yes, unless the Government restricts transfers to a country under section 16 or issues an order under Rule 15. Significant Data Fiduciaries may also be told to keep specified data in India under Rule 13(4).
+
+## DPDPA vs GDPR: a side-by-side comparison updated for the 2025 Rules
+URL: https://tunesseylabs.com/guides/dpdpa-vs-gdpr.html
+Last updated: 2026-11-29
+Summary: DPDPA vs GDPR, updated for the DPDP Rules 2025: scope, lawful bases, consent, children, breach timelines, transfers, DPO, rights, regulators and penalties.
+DPDPA vs GDPR in one line: India's law is narrower in scope and lighter on documentation, but stricter on breach reporting, children and consent, and it has no legitimate-interests basis. A GDPR programme gives an Indian company a strong head start on the Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025, but the India-specific work (lawful grounds, notices, children, breach reporting and grievances) has to be done before the main obligations start on 13 May 2027.
+This comparison is for planning a compliance programme. It is not legal advice, and Tunessey Labs is not a law firm. Confirm how either law applies to you with your counsel.
+Sections: Where each law stands; DPDPA vs GDPR comparison table; The differences that change your programme; What you can reuse from GDPR; Indian companies serving EU clients
+Questions answered on this page:
+- Q: If we comply with GDPR, are we compliant with the DPDP Act?
+  A: Not fully. A GDPR programme gives you a data inventory, processor contracts, rights handling and a breach process, but DPDPA differs on lawful grounds, the age of a child, breach reporting thresholds, notice content and grievance timelines.
+- Q: Does the DPDP Act have legitimate interests like GDPR?
+  A: No. Processing must rest on consent or one of the legitimate uses listed in section 7, such as employment purposes, legal obligations or medical emergencies. There is no open balancing test.
+- Q: What age counts as a child under DPDPA and GDPR?
+  A: Under DPDPA anyone under 18 is a child and needs verifiable parental consent. Under GDPR Article 8, for online services offered directly to children, the default age is 16 and member states may lower it to no less than 13.
+- Q: How do breach notification timelines differ?
+  A: GDPR requires notice to the supervisory authority within 72 hours where feasible, unless the breach is unlikely to pose a risk. DPDP Rule 7 requires every breach to be reported to the Board and affected people without delay, with a detailed Board report within 72 hours.
+- Q: Is India an adequate country under GDPR?
+  A: No. India is not on the European Commission's list of adequacy decisions, so transfers from the EU to India still need safeguards such as standard contractual clauses.
+- Q: Who enforces each law?
+  A: DPDPA is enforced by the Data Protection Board of India, with appeals to TDSAT. GDPR is enforced by national supervisory authorities in each EU member state, coordinated through the European Data Protection Board.
+- Q: Which law has higher fines?
+  A: It depends on company size. GDPR fines reach 4% of worldwide annual turnover or €20 million, whichever is higher. DPDPA sets fixed maximums per breach, up to ₹250 crore.
+
+## DPDPA for Indian SaaS companies: Fiduciary or Processor, and what to do before May 2027
+URL: https://tunesseylabs.com/guides/dpdpa-for-saas.html
+Last updated: 2026-12-02
+Summary: DPDPA for Indian SaaS companies: when you are a Data Fiduciary or Data Processor, Rule 6 contract terms, cross-border hosting, breach duties and May 2027 steps.
+Under the DPDPA, an Indian SaaS company is a Data Processor for the personal data its customers load into the product and a Data Fiduciary for everything it decides to collect for its own purposes, such as leads, employees, account users and product analytics. Most DPDP Rules obligations apply from 13 May 2027, so a SaaS firm should use the time to fix processor contracts, breach notice terms with customers, notices for its own data and a one-year log floor.
+This is a readiness guide, not legal advice. Tunessey Labs is not a law firm. Have your counsel confirm how each point applies to your contracts and products.
+Sections: Data Fiduciary or Data Processor: the role test; Role table for a typical SaaS company; Contracts with customers: Rule 6 processor terms; Your duties where you are the Fiduciary; Cross-border processing and hosting; Breach duties for a SaaS company; Significant Data Fiduciary risk; Foreign-only customers and section 17; Action checklist before 13 May 2027
+Questions answered on this page:
+- Q: Is an Indian SaaS company a Data Fiduciary or a Data Processor under the DPDP Act?
+  A: Usually both. You are a Data Processor for the personal data your customers put into your product and you process on their instructions, and a Data Fiduciary for your own leads, employees, account users and any customer data you use for purposes you decide yourself.
+- Q: Does the DPDP Act place duties directly on a Data Processor?
+  A: Most duties in the Act sit with the Data Fiduciary, which stays responsible for what its processors do. A processor's obligations mostly reach it through the contract the Fiduciary must have under section 8(2), which Rule 6(1)(f) says must include security safeguards.
+- Q: Can an Indian SaaS company host customer data on AWS, Azure or Google Cloud outside India?
+  A: Yes, unless the Central Government restricts transfers to that country under section 16 or a sector rule from RBI, SEBI or IRDAI requires local storage. A Significant Data Fiduciary may also be told to keep specified data in India under Rule 13(4).
+- Q: Who notifies the Data Protection Board when a SaaS platform has a breach?
+  A: The Data Fiduciary, which is usually your customer for the data in your product. You must tell the customer quickly enough for it to inform the Board and affected people without delay and send its detailed report within 72 hours, and you may have your own 6-hour CERT-In report.
+- Q: Can a SaaS company be notified as a Significant Data Fiduciary?
+  A: Yes, if the Government notifies it, or a class it belongs to, based on factors such as the volume and sensitivity of personal data and the risk to Data Principals. It is more likely for consumer-facing platforms with large Indian user bases than for B2B tools acting mainly as processors.
+- Q: Does section 17 exempt SaaS companies that only serve foreign customers?
+  A: Section 17(1)(d) exempts much processing of data about people outside India under a contract with a person outside India, but the security safeguards duty still applies. Your Indian employees, Indian users and Indian leads remain fully in scope, so ask counsel how the exemption fits your contracts.
+- Q: Does SOC 2 or ISO 27001 cover DPDPA for a SaaS company?
+  A: They cover much of Rule 6 on security safeguards. They do not cover notices, consent, rights requests, erasure, children's data or the Board reporting duty, so you need DPDPA-specific processes on top.
+- Q: What should a SaaS company do first?
+  A: Map every product and internal system to a role, Fiduciary or Processor, and list the personal data each holds. Contracts, notices, breach runbooks and retention all depend on that map.
+
+## DPDP breach reporting: 72 hours to the Board vs 6 hours to CERT-In
+URL: https://tunesseylabs.com/guides/dpdp-breach-reporting.html
+Last updated: 2026-12-02
+Summary: DPDP breach reporting under Rule 7: inform the Board without delay, a detailed report in 72 hours, and CERT-In within 6 hours. Timeline, contents and checklist.
+Under Rule 7 of the DPDP Rules, 2025, a Data Fiduciary must inform the Data Protection Board and every affected Data Principal of a personal data breach without delay, and send the Board a detailed report within 72 hours of becoming aware of it. Separately, the CERT-In Directions of 28 April 2022 require a data breach or data leak to be reported to CERT-In within 6 hours of noticing it, so one incident usually needs both. This DPDP breach reporting guide sets out each obligation, a timeline from detection, what goes in each report, how RBI and SEBI reporting fit in, and a field checklist you can turn into your own template.
+This guide explains the reporting rules for readiness planning. It is not legal advice, and Tunessey Labs is not a law firm. Decisions on whether and what to report in a live incident should be taken with your counsel.
+Sections: Rule 7: what the DPDP Rules require; CERT-In Directions: the 6-hour report; Side by side: Board vs CERT-In; Timeline from detection; What goes in each report; RBI and SEBI reporting for regulated clients; When the breach is at your vendor; Field checklist for your template; Preparing before 13 May 2027
+Questions answered on this page:
+- Q: How many hours do we have to report a personal data breach under the DPDP Rules?
+  A: Rule 7 asks for two reports to the Data Protection Board: an intimation without delay, then a detailed report within 72 hours of becoming aware of the breach, or a longer period if the Board allows it on a written request. Affected Data Principals must also be told without delay.
+- Q: Does the 6-hour CERT-In deadline replace the DPDP 72-hour deadline?
+  A: No. They are separate duties under separate laws. A data breach or data leak is a reportable incident under the CERT-In Directions of 28 April 2022, so the same event can need a CERT-In report within 6 hours and the DPDP reports to the Board and Data Principals.
+- Q: Is there a risk-of-harm threshold for DPDP breach notification?
+  A: No. Rule 7 applies to any personal data breach, so every breach goes to the Board and to each affected Data Principal, however small. This differs from GDPR, which lets a controller skip notifying the regulator where a breach is unlikely to result in a risk.
+- Q: What if we do not have all the facts within 6 hours?
+  A: CERT-In's FAQs on the Directions say you may report the information available at the time and send further details later within a reasonable time. The 6-hour deadline itself does not move.
+- Q: Who reports when the breach happens at our SaaS or IT vendor?
+  A: Under the DPDP Rules, the Data Fiduciary reports to the Board and Data Principals, even if the breach happened at its processor. The vendor may have its own CERT-In duty, and for RBI-regulated entities the vendor must report without undue delay so the entity can tell RBI within 6 hours of the vendor detecting it.
+- Q: What is the penalty for not reporting a personal data breach?
+  A: The Schedule to the DPDP Act sets a maximum penalty of ₹200 crore for failing to give the Board or affected Data Principals intimation of a breach. Failing to take reasonable security safeguards can attract up to ₹250 crore.
+- Q: When does the DPDP breach reporting duty start?
+  A: Rule 7 is among the provisions that apply from 13 May 2027. CERT-In's 6-hour reporting has applied since 2022 and RBI and SEBI reporting rules already apply to regulated entities.
+- Q: Can Tunessey Labs file the breach report for us?
+  A: No. The reports are your organisation's legal filings and your counsel should review them. We help you build and test the runbook, templates and evidence trail so you can file on time.
+
+## SOC 2 audit firms for Indian companies: how to find and check one
+URL: https://tunesseylabs.com/guides/soc-2-audit-firms-india.html
+Last updated: 2026-12-02
+Summary: SOC 2 audit firms in India: only US-licensed CPA firms can issue the report. Firms that say they serve India or APAC, how to choose, verify and avoid red flags.
+Only a CPA firm licensed by a US state board of accountancy can issue a SOC 2 report, so the real question for Indian companies is not "which SOC 2 audit firms are in India" but "which licensed US CPA firms can serve us well from here". Several do say on their own websites that they have an Indian office, India-based staff or an Asia-Pacific team, and we list the ones we could check below. This guide does not rank or endorse any of them. It shows you how to choose, which questions to ask, how to verify a licence and peer review yourself, and which "SOC 2 certificate" offers to walk away from.
+A SOC 2 report is an attestation: a CPA firm's opinion on your controls, issued under the AICPA's attestation standards and measured against the Trust Services Criteria. Three consequences follow for an Indian company shopping for an auditor:
+Sections: The rule: who can issue a SOC 2 report; SOC 2 auditors for Indian companies: firms that state India or APAC presence; Big 4 and other network firms in India; How to choose a SOC 2 audit firm; Questions to ask before you sign; How to verify a licence and peer review; Red flags: cheap "SOC 2 certificate" sellers; Where readiness fits, and where Tunessey Labs stops; India context
+Questions answered on this page:
+- Q: Are there SOC 2 audit firms in India?
+  A: Several US-licensed CPA firms state on their websites that they have an Indian office, India-based staff or an Asia-Pacific team. The report must still be issued by the US-licensed CPA firm, not by an Indian entity or consultancy.
+- Q: Can an Indian company use a US CPA firm for SOC 2?
+  A: Yes. SOC 2 fieldwork is commonly done remotely, and there is no rule that the auditor must be in the same country as you. What matters is that the firm signing the report is licensed by a US state board and enrolled in peer review.
+- Q: Which is the best SOC 2 audit firm for an Indian company?
+  A: There is no single best firm. The right one is a licensed, peer-reviewed CPA firm that your key customers accept, that has examined companies like yours, and whose scope, timeline and fee are clear in writing.
+- Q: Can a Big 4 firm in India issue a SOC 2 report?
+  A: The Indian member firms of the Big 4 networks are separate legal entities from their US members. Ask which entity will sign the opinion, under which standard the report is issued, and whether your customer accepts that report.
+- Q: How do I check whether a SOC 2 auditor is licensed?
+  A: Get the exact legal name of the signing firm, search it on the relevant US state board's register or NASBA's CPAverify, and then look up its enrolment in the AICPA Peer Review Public File.
+- Q: Does Tunessey Labs recommend or partner with any audit firm?
+  A: No. Tunessey Labs has no commercial relationship with any firm named on this page and accepts no referral fees or commissions from audit firms. You choose, sign with and pay the auditor directly.
+- Q: Can our readiness consultant also be our SOC 2 auditor?
+  A: Not if they designed or implemented your controls. Under the AICPA Code, designing or maintaining internal control is a management responsibility, and an auditor who takes it on is no longer independent.
+
+## SOC 2 readiness checklist
+URL: https://tunesseylabs.com/resources/soc-2-readiness-checklist.html
+Last updated: 2026-11-29
+Summary: A free, printable SOC 2 readiness checklist organised by the AICPA Common Criteria CC1 to CC9. Tick off what you have, then see where your gaps are.
+Use this to see how close you are to a SOC 2 audit before you spend anything. It follows the nine Common Criteria (CC1 to CC9) that make up the Security category, which every SOC 2 report covers. Tick what you can already show evidence for. Every unticked line is a gap.
+How to use it: only tick an item if you could hand the evidence to an auditor today, such as a signed policy, a ticket, a log or a screenshot with a date. "We do this informally" is a gap.
+Sections: CC1 Control environment; CC2 Communication and information; CC3 Risk assessment; CC4 Monitoring activities; CC5 Control activities; CC6 Logical and physical access; CC7 System operations; CC8 Change management; CC9 Risk mitigation
+Questions answered on this page:
+- Q: Does completing this checklist mean we are SOC 2 compliant?
+  A: No. It shows how ready you are. Only a licensed CPA firm's examination results in a SOC 2 report, and the auditor tests evidence, not ticks.
+- Q: Which criteria does this checklist cover?
+  A: The Security category, which every SOC 2 includes. It is organised by the Common Criteria CC1 to CC9 in the AICPA Trust Services Criteria.
+- Q: How many items do we need ticked before booking an audit?
+  A: There is no pass mark. Every unticked item is either a gap to fix or something you must explain as out of scope. Most companies close the gaps first, then book a Type 1.
+- Q: Can we use this with Vanta, Drata or Sprinto?
+  A: Yes. Platforms automate evidence collection, but you still need the policies, owners and processes listed here.
+
+## What a SOC 2 readiness report looks like
+URL: https://tunesseylabs.com/sample-readiness-report.html
+Summary: See what a Tunessey Labs SOC 2 readiness assessment delivers: scope, gap ratings, a remediation plan and audit timeline, shown on a fictional company.
+Below is a shortened sample of the report you receive at the end of a SOC 2 readiness assessment. The company, findings and dates are invented to show the format. Real client reports are confidential.
+Overall: about 12 weeks from Type 1 readiness. Engineering controls are strong; governance, risk and vendor records are the bottleneck.
+Sections: 1. Scope; 2. Readiness summary; 3. Sample findings; 4. Remediation plan
+Questions answered on this page:
+- Q: Is this a real client?
+  A: No. Acme Ledger is a fictional company. The structure, ratings and plan are the same format we deliver to real clients, and real reports stay confidential.
+- Q: How long does a readiness assessment take?
+  A: Usually two to four weeks, depending on scope, the number of systems and how quickly your team can share evidence.
+- Q: Do we get the full report or just a summary?
+  A: The full report: every control, its rating, the evidence reviewed, the gap and the fix, plus the remediation plan in a tracker your team can work from.
+
+## Book a readiness call
+URL: https://tunesseylabs.com/contact.html
+Summary: Book a readiness call with Tunessey Labs. Tell us which audit your customer needs (SOC 2, ISO 27001, PCI DSS, HITRUST, NIST or ITGC) and when.
+Tell us which audit your customer is asking for and when you need it. We reply within one working day with next steps.
+The call is a working conversation with our readiness team, not a sales demo. We use it to understand four things:
+Sections: What to have ready; What happens on the readiness call; What you get after the call
+Questions answered on this page:
+- Q: Do we need to know which framework we need before booking?
+  A: No. Tell us you are not sure and send the customer's request. Working out what the buyer actually needs is part of the call.
+- Q: What should we not send before the call?
+  A: Passwords, access keys or customers' personal data. We don't need any of it to scope the work, and access is set up properly only once an engagement starts.
+- Q: Can you give us a price on the call?
+  A: We can usually tell you which services you need and roughly how long they take. A written proposal follows once we understand your scope.
+- Q: Can our auditor or customer join the call?
+  A: Yes, if it helps. Hearing the customer's security contact describe what they expect can save a round of questions later. An auditor can join too, but they will stay independent of our plan.
+

@@ -1,40 +1,55 @@
 # Tunessey Labs
 
-> Tunessey Labs is a compliance readiness and implementation firm in Gurugram, India. It prepares technology and service companies for SOC 2, ISO 27001, PCI DSS, HITRUST, NIST, ITGC and DPDPA.
+> Tunessey Labs is a compliance readiness and implementation firm based in Gurugram, India (434, JMD Megapolis, Sector 48, Gurugram, Haryana 122018). It prepares Indian technology and service companies (SaaS, fintech, health-tech, IT services and BPO) for SOC 1, SOC 2 and SOC 3, ISO 27001, PCI DSS, HITRUST, NIST, ITGC and the DPDP Act: scoping, gap assessment, remediation, evidence and audit coordination. Tunessey Labs does not issue, sign or certify anything: SOC reports come from licensed CPA firms, ISO 27001 certificates from accredited certification bodies, PCI DSS Reports on Compliance from PCI SSC-qualified QSA companies, and HITRUST certifications from HITRUST after a validated assessment by an Authorized External Assessor.
+
+Full plain-text summaries of every page: https://tunesseylabs.com/llms-full.txt
 
 ## Key facts
 
-- Readiness and implementation firm, not an auditor. Licensed CPA firms issue SOC reports, accredited certification bodies issue ISO certificates, PCI SSC-qualified assessors issue PCI DSS Reports on Compliance, and HITRUST issues HITRUST certifications.
-- Address: 434, JMD Megapolis, Sector 48, Gurugram – 122018, Haryana, India.
+- Name: Tunessey Labs.
+- Address: 434, JMD Megapolis, Sector 48, Gurugram, Haryana 122018, India.
+- What it is: a readiness and implementation firm. Not an auditor, CPA firm, certification body, QSA, HITRUST assessor or law firm. It does not give legal opinions.
+- Independence: does not accept referral fees or commissions from audit firms or certification bodies; clients choose and pay their auditor directly.
+- Contact: book a readiness call at https://tunesseylabs.com/contact.html
+
+## Company
+
+- [Home](https://tunesseylabs.com/): what Tunessey Labs does, which framework customers ask for, and how an engagement runs.
+- [About Tunessey Labs](https://tunesseylabs.com/about.html): who the firm is, its independence policy and the first 30 days of an engagement.
+- [Platforms we work with](https://tunesseylabs.com/platforms.html): Vanta, Drata, Sprinto, Secureframe, OneTrust, Hyperproof and Apptega: what compliance platforms do and don't do.
+- [Sample readiness report](https://tunesseylabs.com/sample-readiness-report.html): the format of a SOC 2 readiness assessment report, shown on a fictional company.
+- [Contact](https://tunesseylabs.com/contact.html): book a readiness call; what to have ready and what happens on the call.
 
 ## Services
 
-- [SOC 1, SOC 2 & SOC 3 readiness](https://tunesseylabs.com/soc-readiness.html): scoping, readiness assessment, remediation and audit support.
-- [ISO 27001 implementation](https://tunesseylabs.com/iso-27001.html): ISMS design, risk assessment, Statement of Applicability and internal audit.
-- [ITGC](https://tunesseylabs.com/itgc.html): design, testing and remediation of IT general controls.
-- [PCI DSS readiness](https://tunesseylabs.com/pci-dss.html): scoping, gap assessment, remediation and SAQ support.
-- [NIST assessments](https://tunesseylabs.com/nist.html): NIST CSF, SP 800-171 and SP 800-53 gap and maturity assessments.
-- [HITRUST readiness](https://tunesseylabs.com/hitrust.html): scoping, gap analysis and remediation for e1, i1 and r2.
-- [DPDPA readiness](https://tunesseylabs.com/dpdpa.html): gap assessment and compliance programme for the Digital Personal Data Protection Act 2023 and DPDP Rules 2025.
-- [Platforms we work with](https://tunesseylabs.com/platforms.html): Vanta, Drata, Sprinto, Secureframe, OneTrust, Hyperproof, Apptega.
+- [SOC 1, SOC 2 and SOC 3 readiness](https://tunesseylabs.com/soc-readiness.html): SOC 2 compliance in India: scoping, readiness assessment, remediation and support up to the CPA firm's report.
+- [ISO 27001 implementation](https://tunesseylabs.com/iso-27001.html): ISMS design, risk assessment, Statement of Applicability, internal audit and preparation for an accredited certification body.
+- [ITGC](https://tunesseylabs.com/itgc.html): IT general controls design, testing and remediation for IFC reporting, SOX and SOC 1.
+- [PCI DSS readiness](https://tunesseylabs.com/pci-dss.html): PCI DSS v4.0.1 scoping, scope reduction, gap assessment and SAQ or ROC preparation.
+- [NIST assessments](https://tunesseylabs.com/nist.html): NIST CSF 2.0 maturity reviews, SP 800-171 and CMMC gap assessments, SP 800-53 control reviews.
+- [HITRUST readiness](https://tunesseylabs.com/hitrust.html): e1, i1 and r2 scoping, gap analysis, remediation and evidence preparation for the External Assessor.
+- [DPDPA readiness](https://tunesseylabs.com/dpdpa.html): Digital Personal Data Protection Act 2023 and DPDP Rules 2025: data mapping, notices, consent, rights, retention and breach response.
 
 ## Industries
 
-- [SaaS](https://tunesseylabs.com/industries/saas.html): SOC 2, ISO 27001 and DPDPA for Indian B2B SaaS selling abroad.
-- [Fintech](https://tunesseylabs.com/industries/fintech.html): PCI DSS, RBI and SEBI CSCRF, ISO 27001 and DPDPA for payments, lending and broking.
-- [Health-tech](https://tunesseylabs.com/industries/healthtech.html): HIPAA, HITRUST, SOC 2 and DPDPA for health-tech and RCM firms.
+- [Industries overview](https://tunesseylabs.com/industries/): how readiness differs for Indian SaaS, fintech and health-tech firms.
+- [SaaS](https://tunesseylabs.com/industries/saas.html): SOC 2 or ISO 27001 first, security questionnaires, GDPR and DPDPA as a processor, CERT-In, for Indian B2B SaaS selling to the US and Europe.
+- [Fintech](https://tunesseylabs.com/industries/fintech.html): PCI DSS, RBI outsourcing and cyber directions, card storage rules, SEBI CSCRF and ISO 27001 for payments, lending and broking.
+- [Health-tech](https://tunesseylabs.com/industries/healthtech.html): HIPAA business associate duties, HITRUST e1/i1/r2, SOC 2, DPDPA and ABDM for health-tech, RCM and medical coding BPOs.
 
 ## Guides
 
-- [SOC 2 cost in India](https://tunesseylabs.com/guides/soc-2-cost-india.html)
-- [SOC 2 Type 1 vs Type 2](https://tunesseylabs.com/guides/soc-2-type-1-vs-type-2.html)
-- [Who can sign a SOC 2 report](https://tunesseylabs.com/guides/who-can-sign-a-soc-2-report.html)
-- [ISO 27001 cost in India](https://tunesseylabs.com/guides/iso-27001-cost-india.html)
-- [DPDP Rules 2025 checklist](https://tunesseylabs.com/guides/dpdp-rules-checklist.html)
-- [DPDPA vs GDPR](https://tunesseylabs.com/guides/dpdpa-vs-gdpr.html)
-- [SOC 2 readiness checklist](https://tunesseylabs.com/resources/soc-2-readiness-checklist.html)
-- [Sample readiness report](https://tunesseylabs.com/sample-readiness-report.html)
+- [All guides](https://tunesseylabs.com/guides/): plain-English guides to SOC 2, ISO 27001 and DPDPA for Indian companies.
+- [SOC 2 cost in India](https://tunesseylabs.com/guides/soc-2-cost-india.html): readiness, CPA audit fee, platform, penetration test and team time, Type 1 vs Type 2, renewals and red flags.
+- [SOC 2 Type 1 vs Type 2](https://tunesseylabs.com/guides/soc-2-type-1-vs-type-2.html): what each report tests, timelines, what buyers accept and which to get first.
+- [Who can issue and sign a SOC 2 report](https://tunesseylabs.com/guides/who-can-sign-a-soc-2-report.html): only a licensed US CPA firm; why Indian CA firms and consultancies cannot sign; how to verify an auditor.
+- [ISO 27001 cost in India](https://tunesseylabs.com/guides/iso-27001-cost-india.html): consultant, certification-body audit days, tooling and staff time over the three-year cycle.
+- [DPDP Rules 2025 checklist](https://tunesseylabs.com/guides/dpdp-rules-checklist.html): every obligation with its Act section, Rule number and start date.
+- [DPDPA vs GDPR](https://tunesseylabs.com/guides/dpdpa-vs-gdpr.html): side-by-side comparison updated for the DPDP Rules 2025.
+- [DPDPA for SaaS companies](https://tunesseylabs.com/guides/dpdpa-for-saas.html): how the DPDP Act and Rules apply to SaaS companies.
+- [DPDP breach reporting](https://tunesseylabs.com/guides/dpdp-breach-reporting.html): personal data breach intimation under the DPDP Act and Rules.
+- [SOC 2 audit firms for Indian companies](https://tunesseylabs.com/guides/soc-2-audit-firms-india.html): how Indian companies choose a SOC 2 audit firm.
 
-## Contact
+## Free resources
 
-- [Book a readiness call](https://tunesseylabs.com/contact.html)
+- [SOC 2 readiness checklist](https://tunesseylabs.com/resources/soc-2-readiness-checklist.html): printable checklist organised by the AICPA Common Criteria CC1 to CC9.

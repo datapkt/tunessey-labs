@@ -1,0 +1,194 @@
+---
+layout: default
+title: "DPDPA for Indian SaaS Companies: A Guide | Tunessey Labs"
+description: "DPDPA for Indian SaaS companies: when you are a Data Fiduciary or Data Processor, Rule 6 contract terms, cross-border hosting, breach duties and May 2027 steps."
+h1: "DPDPA for Indian SaaS companies: Fiduciary or Processor, and what to do before May 2027"
+updated: 2026-12-02
+guide: true
+faqs:
+  - q: "Is an Indian SaaS company a Data Fiduciary or a Data Processor under the DPDP Act?"
+    a: "Usually both. You are a Data Processor for the personal data your customers put into your product and you process on their instructions, and a Data Fiduciary for your own leads, employees, account users and any customer data you use for purposes you decide yourself."
+  - q: "Does the DPDP Act place duties directly on a Data Processor?"
+    a: "Most duties in the Act sit with the Data Fiduciary, which stays responsible for what its processors do. A processor's obligations mostly reach it through the contract the Fiduciary must have under section 8(2), which Rule 6(1)(f) says must include security safeguards."
+  - q: "Can an Indian SaaS company host customer data on AWS, Azure or Google Cloud outside India?"
+    a: "Yes, unless the Central Government restricts transfers to that country under section 16 or a sector rule from RBI, SEBI or IRDAI requires local storage. A Significant Data Fiduciary may also be told to keep specified data in India under Rule 13(4)."
+  - q: "Who notifies the Data Protection Board when a SaaS platform has a breach?"
+    a: "The Data Fiduciary, which is usually your customer for the data in your product. You must tell the customer quickly enough for it to inform the Board and affected people without delay and send its detailed report within 72 hours, and you may have your own 6-hour CERT-In report."
+  - q: "Can a SaaS company be notified as a Significant Data Fiduciary?"
+    a: "Yes, if the Government notifies it, or a class it belongs to, based on factors such as the volume and sensitivity of personal data and the risk to Data Principals. It is more likely for consumer-facing platforms with large Indian user bases than for B2B tools acting mainly as processors."
+  - q: "Does section 17 exempt SaaS companies that only serve foreign customers?"
+    a: "Section 17(1)(d) exempts much processing of data about people outside India under a contract with a person outside India, but the security safeguards duty still applies. Your Indian employees, Indian users and Indian leads remain fully in scope, so ask counsel how the exemption fits your contracts."
+  - q: "Does SOC 2 or ISO 27001 cover DPDPA for a SaaS company?"
+    a: "They cover much of Rule 6 on security safeguards. They do not cover notices, consent, rights requests, erasure, children's data or the Board reporting duty, so you need DPDPA-specific processes on top."
+  - q: "What should a SaaS company do first?"
+    a: "Map every product and internal system to a role, Fiduciary or Processor, and list the personal data each holds. Contracts, notices, breach runbooks and retention all depend on that map."
+---
+<section class="page-hero">
+  <div class="container narrow">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/guides/">Guides</a><span aria-hidden="true">/</span><span aria-current="page">DPDPA for SaaS companies</span></nav>
+    <h1 class="mt-4 mb-3">DPDPA for Indian SaaS companies: Fiduciary or Processor, and what to do before May 2027</h1>
+    {% include byline.html %}
+    <p>Under the DPDPA, an Indian SaaS company is a Data Processor for the personal data its customers load into the product and a Data Fiduciary for everything it decides to collect for its own purposes, such as leads, employees, account users and product analytics. Most DPDP Rules obligations apply from 13 May 2027, so a SaaS firm should use the time to fix processor contracts, breach notice terms with customers, notices for its own data and a one-year log floor.</p>
+  </div>
+</section>
+{% include dpdp-countdown.html %}
+
+<section class="section">
+  <div class="container">
+    <article class="prose">
+      <nav class="toc" aria-label="Contents">
+        <strong>Contents</strong>
+        <ol>
+          <li><a href="#roles">Data Fiduciary or Data Processor: the role test</a></li>
+          <li><a href="#role-table">Role table for a typical SaaS company</a></li>
+          <li><a href="#contracts">Contracts with customers: Rule 6 processor terms</a></li>
+          <li><a href="#fiduciary">Your duties where you are the Fiduciary</a></li>
+          <li><a href="#cross-border">Cross-border processing and hosting</a></li>
+          <li><a href="#breach">Breach duties for a SaaS company</a></li>
+          <li><a href="#sdf">Significant Data Fiduciary risk</a></li>
+          <li><a href="#foreign">Foreign-only customers and section 17</a></li>
+          <li><a href="#checklist">Action checklist before 13 May 2027</a></li>
+        </ol>
+      </nav>
+
+      <div class="callout"><p>This is a readiness guide, not legal advice. Tunessey Labs is not a law firm. Have your counsel confirm how each point applies to your contracts and products.</p></div>
+
+      <h2 id="roles">Data Fiduciary or Data Processor: the role test</h2>
+      <p>The Digital Personal Data Protection Act, 2023 has two roles that matter for a SaaS business. A <strong>Data Fiduciary</strong> is anyone who, alone or with others, decides the purpose and means of processing personal data (section 2(i)). A <strong>Data Processor</strong> is anyone who processes personal data on behalf of a Data Fiduciary (section 2(k)). The test mirrors GDPR's controller and processor split, so a GDPR mapping can be reused; our <a href="/guides/dpdpa-vs-gdpr.html">DPDPA vs GDPR</a> guide covers where the two laws part ways.</p>
+      <p>The role attaches to a purpose, not to the company. One SaaS firm can be a processor for one data set and a Fiduciary for another in the same database. Three questions settle most cases:</p>
+      <ol>
+        <li><strong>Who decided to collect this data and why?</strong> If your customer chose to upload its employee records or its end users' details to run its business on your product, the customer decided. You are its processor.</li>
+        <li><strong>Do you use the data for anything the customer did not instruct?</strong> Using customer data to train your own models, build benchmarks across customers, market to the customer's end users or enrich a sales database is a purpose you decide. For that use you are likely a Fiduciary, and you need your own lawful ground, usually consent.</li>
+        <li><strong>Who does the person deal with?</strong> A consumer who signs up directly for your app has a relationship with you, so you are the Fiduciary. In B2B, end users usually deal with your customer.</li>
+      </ol>
+      <p>The distinction matters because the Act puts nearly all obligations on the Fiduciary. Section 8(1) makes the Fiduciary responsible for compliance, including for processing done on its behalf by a processor, whatever the contract says. A processor's duties mostly arrive through that contract. That is why you should expect Indian enterprise buyers, banks and insurers to send data processing addenda that push DPDPA terms down to you.</p>
+
+      <h2 id="role-table">Role table for a typical SaaS company</h2>
+      <p>Use this as a starting point for your own register. The right answer for each row depends on your contracts and what you actually do with the data.</p>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Data set</th><th scope="col">Usual role</th><th scope="col">Why</th><th scope="col">What follows</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Customer content in the product (the customer's employees, end users, patients, borrowers)</td><td>Data Processor</td><td>Processed on the customer's instructions to deliver the service</td><td>Contract terms under s. 8(2) and Rule 6(1)(f); breach notice to the customer; erase or return on exit</td></tr>
+            <tr><td>Account admins and user logins of business customers</td><td>Data Fiduciary</td><td>You decide how accounts, authentication and billing work</td><td>Notice under Rule 3; lawful ground; rights and grievance handling</td></tr>
+            <tr><td>Website visitors, leads, newsletter and demo requests</td><td>Data Fiduciary</td><td>Your own marketing purpose</td><td>Consent and notice; easy withdrawal; stop processing on withdrawal</td></tr>
+            <tr><td>Employees, contractors and job applicants</td><td>Data Fiduciary</td><td>Your own HR purposes</td><td>Section 7 legitimate use for employment purposes may apply; still needs security, retention and breach handling</td></tr>
+            <tr><td>Product telemetry and usage analytics</td><td>Depends</td><td>Processor if used only to run the service for the customer; Fiduciary if used for your own product decisions in a way that identifies people</td><td>Decide, document and reflect it in the customer contract</td></tr>
+            <tr><td>Customer data used to train or improve your AI models</td><td>Likely Data Fiduciary</td><td>A purpose you decide, beyond the customer's instruction</td><td>Needs a lawful ground and clear contract wording; many enterprise buyers refuse it</td></tr>
+            <tr><td>Direct consumers of a B2C app</td><td>Data Fiduciary</td><td>The person deals with you</td><td>Full Act applies, including children's rules in s. 9 if under-18s can sign up</td></tr>
+            <tr><td>Your sub-processors (cloud, email, support desk, analytics vendors)</td><td>They are processors to you, or sub-processors to your customer</td><td>Engaged by you to deliver your service</td><td>Flow down the same security, breach notice and erasure terms</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="contracts">Contracts with customers: Rule 6 processor terms</h2>
+      <p>Section 8(2) says a Data Fiduciary may engage a Data Processor only under a valid contract. Rule 6(1)(f) of the DPDP Rules, 2025 adds that the contract must contain appropriate provisions for the processor to take reasonable security safeguards. Rule 6(1) lists what those safeguards include, and your customers will copy that list into their schedules:</p>
+      <ul>
+        <li>encryption, obfuscation, masking or virtual tokens for personal data (Rule 6(1)(a));</li>
+        <li>access control on the computer resources that hold it (Rule 6(1)(b));</li>
+        <li>logs, monitoring and review to detect and investigate unauthorised access (Rule 6(1)(c));</li>
+        <li>backups and continuity measures if data is compromised (Rule 6(1)(d));</li>
+        <li>keeping those logs and the related personal data for one year, unless another law requires otherwise (Rule 6(1)(e));</li>
+        <li>technical and organisational measures to make sure the safeguards are actually followed (Rule 6(1)(g)).</li>
+      </ul>
+      <p>The Rules do not give a model clause, so the rest of a DPDPA processing addendum comes from what the Fiduciary needs to meet its own duties. Expect your customers to ask for these terms, and have a standard position ready:</p>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">Term</th><th scope="col">Why the customer needs it</th><th scope="col">What to check on your side</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Process only on documented instructions</td><td>Keeps you a processor under s. 2(k)</td><td>Your terms do not reserve uses (model training, benchmarking) that would make you a Fiduciary</td></tr>
+            <tr><td>Rule 6 security safeguards</td><td>Rule 6(1)(f) requires them in the contract</td><td>You can evidence each one, ideally from your ISO 27001 or SOC 2 controls</td></tr>
+            <tr><td>Breach notice to the customer within a fixed number of hours</td><td>The customer must tell the Board and affected people without delay and report in 72 hours (Rule 7)</td><td>Your detection and on-call process can meet the hours you sign up to</td></tr>
+            <tr><td>Cooperation with breach reports</td><td>Rule 7(2)(b) asks for causes, mitigation and remedial steps</td><td>You can produce a timeline, root cause and logs quickly</td></tr>
+            <tr><td>Stop processing on withdrawal of consent</td><td>Section 6(6) makes the Fiduciary cause its processors to stop</td><td>Product supports deletion or suppression of a single person's records</td></tr>
+            <tr><td>Erase on exit or when the purpose ends</td><td>Section 8(7) requires the Fiduciary to have its processors erase</td><td>Backups and logs are covered, with the one-year log floor in Rules 6(1)(e) and 8(3) noted</td></tr>
+            <tr><td>Help with rights requests</td><td>Sections 11 to 13 give access, correction, erasure and grievance rights</td><td>Admin tools or a support route to find, export and correct a person's data</td></tr>
+            <tr><td>Sub-processor list and flow-down</td><td>The Fiduciary stays responsible under s. 8(1)</td><td>Every sub-processor has equivalent terms</td></tr>
+            <tr><td>Location of processing</td><td>Section 16 and sector rules</td><td>You can name the regions and countries where data and backups sit</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>If you already sign GDPR data processing agreements with European customers, adapt that template rather than writing a new one. The Indian version needs India-specific additions: the 72-hour Board report, the one-year log floor, Indian sector rules and the CERT-In clock.</p>
+
+      <h2 id="fiduciary">Your duties where you are the Fiduciary</h2>
+      <p>For your own leads, users and staff, the full set of Data Fiduciary obligations applies from 13 May 2027: a Rule 3 notice with an itemised list of data and purposes; consent that is as easy to withdraw as to give (s. 6); a published rights and grievance route with a 90-day limit (ss. 11–13, Rule 14); published contact details of a DPO or a person who can answer questions (Rule 9); erasure when the purpose ends, with personal data, traffic data and logs kept for at least one year (s. 8(7), Rule 8(3)); and, if anyone under 18 can sign up, verifiable parental consent and no tracking or targeted advertising (s. 9, Rule 10).</p>
+      <p>The <a href="/guides/dpdp-rules-checklist.html">DPDP Rules 2025 checklist</a> lists each of these with its Rule number and start date.</p>
+
+      <h2 id="cross-border">Cross-border processing and hosting</h2>
+      <p>Most Indian SaaS products run on global cloud regions, and many serve customers from the US or Europe. The DPDP Act takes a permissive approach. Section 16(1) allows transfers outside India except to countries the Central Government restricts by notification. Rule 15 adds that a Fiduciary transferring data abroad must follow any general or special order the Government makes about making personal data available to a foreign State or entities under its control.</p>
+      <p>Three things can still restrict where you host:</p>
+      <ul>
+        <li><strong>Sector rules.</strong> Section 16(2) keeps in force any other law that gives a higher degree of protection for, or restriction on, transfers abroad. RBI, SEBI and IRDAI rules on data storage and outsourcing still bind your regulated customers, and they will pass them to you.</li>
+        <li><strong>Significant Data Fiduciary localisation.</strong> Rule 13(4) lets the Government specify personal data that an SDF must keep in India, with its traffic data.</li>
+        <li><strong>Customer contracts.</strong> Government and public sector buyers often require Indian hosting regardless of the Act.</li>
+      </ul>
+      <p>Keep a register of every country your data, backups and sub-processors touch, and check it against section 16 notifications and your customers' sector rules.</p>
+
+      <h2 id="breach">Breach duties for a SaaS company</h2>
+      <p>A personal data breach under section 2(u) covers unauthorised processing and accidental disclosure, loss, alteration or destruction of personal data, or loss of access to it, that compromises its confidentiality, integrity or availability. Rule 7 sets no risk threshold: the Fiduciary informs the Board and each affected Data Principal without delay, and sends the Board a detailed report within 72 hours of becoming aware of the breach.</p>
+      <p>For a SaaS firm, the same incident often runs on three clocks at once:</p>
+      <ol>
+        <li><strong>Your customer's Rule 7 clock</strong>, for data you process as their processor. You do not file with the Board for that data; your customer does, and it depends on you to tell it fast.</li>
+        <li><strong>Your own Rule 7 clock</strong>, for data where you are the Fiduciary, such as account users or staff.</li>
+        <li><strong>CERT-In's 6-hour clock</strong>, because the CERT-In Directions of 28 April 2022 apply to service providers and body corporates and list data breach and data leak among the reportable incidents.</li>
+      </ol>
+      <p>If your customer is a bank or NBFC, there is a fourth clock. RBI's IT outsourcing Directions of 10 April 2023 require the regulated entity to make sure its service provider reports cyber incidents without undue delay, so that the entity can report to RBI within 6 hours of the provider detecting the incident. Our guide to <a href="/guides/dpdp-breach-reporting.html">DPDP breach reporting: 72 hours vs 6 hours</a> sets out each clock, what goes in each report and a field checklist.</p>
+
+      <h2 id="sdf">Significant Data Fiduciary risk</h2>
+      <p>Section 10(1) lets the Central Government notify any Data Fiduciary, or class of them, as a Significant Data Fiduciary, based on factors including the volume and sensitivity of personal data processed, the risk to the rights of Data Principals, and wider factors such as security of the State and public order. There is no user-count threshold in the Act or Rules.</p>
+      <p>A B2B SaaS firm acting mainly as a processor is less exposed, because the test looks at processing it decides. A consumer-facing platform with a large Indian user base, or one processing health, financial or children's data at scale, should plan for it. Once notified, an SDF must:</p>
+      <ul>
+        <li>appoint a Data Protection Officer based in India, responsible to the board of directors (s. 10(2)(a));</li>
+        <li>appoint an independent data auditor (s. 10(2)(b));</li>
+        <li>carry out a Data Protection Impact Assessment and an audit every twelve months, with significant observations reported to the Board (Rule 13(1)–(2));</li>
+        <li>check that algorithmic software it uses is not likely to pose a risk to Data Principals' rights (Rule 13(3));</li>
+        <li>keep any personal data the Government specifies within India (Rule 13(4)).</li>
+      </ul>
+
+      <h2 id="foreign">Foreign-only customers and section 17</h2>
+      <p>Section 17(1)(d) exempts processing of personal data of people outside India by a person based in India under a contract with a person outside India from most of the Act, but not from the security safeguards in section 8(5). An Indian SaaS company serving only foreign customers should still assume three things: security safeguards apply, its own Indian employees and Indian users are fully in scope, and GDPR or other foreign laws may apply through its customer contracts. Ask counsel how the exemption fits each contract before you rely on it.</p>
+
+      <h2 id="checklist">Action checklist before 13 May 2027</h2>
+      <p>The order below works for most SaaS companies. Start with the role register, because every later item depends on it.</p>
+      <div class="table-wrap">
+        <table class="table-tl">
+          <thead>
+            <tr><th scope="col">#</th><th scope="col">Action</th><th scope="col">Source</th><th scope="col">Evidence to keep</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Build a role register: each product, data set and internal system marked Fiduciary or Processor, with purpose</td><td>Act ss. 2(i), 2(k)</td><td>Register signed off by product, legal and security</td></tr>
+            <tr><td>2</td><td>Build a personal data inventory: categories, sources, lawful ground, processors, countries, retention</td><td>Act ss. 4, 7, 8, 16</td><td>Inventory and data flow diagrams</td></tr>
+            <tr><td>3</td><td>Write a standard DPDPA processing addendum with Rule 6 safeguards, breach notice hours, erasure and sub-processor terms</td><td>Act s. 8(2); Rule 6(1)(f)</td><td>Approved template and negotiation fallback positions</td></tr>
+            <tr><td>4</td><td>Flow the same terms down to every sub-processor</td><td>Act s. 8(1)</td><td>Sub-processor list with contract status</td></tr>
+            <tr><td>5</td><td>Remove or clearly scope any reserved right to use customer data for your own purposes</td><td>Act s. 2(i)</td><td>Updated terms of service and order forms</td></tr>
+            <tr><td>6</td><td>Rewrite notices for your own data (website, sign-up, careers page) to Rule 3</td><td>Rule 3; Act s. 5</td><td>Published notices with version history</td></tr>
+            <tr><td>7</td><td>Fix consent and withdrawal for marketing and any B2C sign-up</td><td>Act s. 6</td><td>Consent records and withdrawal logs</td></tr>
+            <tr><td>8</td><td>Set log retention to at least one year across production, identity and admin systems</td><td>Rules 6(1)(e), 8(3)</td><td>Logging configuration and retention settings</td></tr>
+            <tr><td>9</td><td>Write one breach runbook covering customer notice, your own Rule 7 duties, CERT-In within 6 hours and RBI-regulated customers</td><td>Rule 7; CERT-In Directions</td><td>Runbook, contact list, tabletop test record</td></tr>
+            <tr><td>10</td><td>Build admin tools or a support route to find, export, correct and delete one person's data</td><td>Act ss. 6(6), 8(7), 11–13</td><td>Tested procedure and request log</td></tr>
+            <tr><td>11</td><td>Publish a DPO or contact person and a grievance route with a 90-day limit</td><td>Rules 9, 14</td><td>Published page and grievance tracker</td></tr>
+            <tr><td>12</td><td>Record your hosting and backup countries; check sector rules for regulated customers</td><td>Act s. 16; Rule 15</td><td>Data location register</td></tr>
+            <tr><td>13</td><td>Assess SDF likelihood and, if real, plan DPIA, audit and algorithm checks</td><td>Act s. 10; Rule 13</td><td>Board-approved assessment note</td></tr>
+            <tr><td>14</td><td>Map Rule 6 safeguards to your ISO 27001 or SOC 2 controls so one evidence set serves both</td><td>Rule 6(1)</td><td>Control mapping</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>For how SaaS buyers combine DPDPA questions with SOC 2, ISO 27001 and GDPR, see our <a href="/industries/saas.html">compliance readiness for SaaS companies</a> page. Our <a href="/dpdpa.html">DPDPA compliance readiness</a> service runs this checklist with you and your counsel.</p>
+
+      <section class="sources" aria-labelledby="src-h">
+        <h2 id="src-h" class="h5">Sources</h2>
+        <ul>
+          <li>India Code, <a href="https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf" rel="noopener">Digital Personal Data Protection Act, 2023 (Act 22 of 2023)</a>: sections 2, 5–13, 16 and 17</li>
+          <li>MeitY, <a href="https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf" rel="noopener">Digital Personal Data Protection Rules, 2025, G.S.R. 846(E), 13 November 2025</a>: Rules 1, 3, 6, 7, 8, 9, 13, 14 and 15</li>
+          <li>PIB, <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2336151" rel="noopener">Consent Manager Registration Framework comes into effect</a> (14 November 2026): remaining provisions from 13 May 2027</li>
+          <li>CERT-In, <a href="https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf" rel="noopener">Directions under section 70B(6) of the IT Act, 28 April 2022</a>: 6-hour reporting and Annexure I incident types</li>
+          <li>RBI, <a href="https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12486&amp;Mode=0" rel="noopener">Master Direction on Outsourcing of Information Technology Services, 10 April 2023</a>: paragraph 17(8)</li>
+        </ul>
+      </section>
+    </article>
+  </div>
+</section>

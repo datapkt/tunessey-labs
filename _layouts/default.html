@@ -35,6 +35,8 @@
 
   <!-- GA4: add the measurement ID before launch (consent-mode pattern as on datapkt.com) -->
 
+  {%- assign ld_url = site.url | append: page.url -%}
+  {%- assign ld_name = page.h1 | default: page.title | remove: " | Tunessey Labs" -%}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -43,8 +45,11 @@
         "@type": ["Organization", "ProfessionalService"],
         "@id": "{{ site.url }}/#org",
         "name": "Tunessey Labs",
+        "legalName": {{ site.legal_name | default: "Tunessey Labs" | jsonify }},
+        "description": "Compliance readiness and implementation firm in Gurugram, India. Tunessey Labs prepares companies for SOC 1, SOC 2, SOC 3, ISO 27001, PCI DSS, HITRUST, NIST, ITGC and DPDPA. It does not issue SOC reports, ISO certificates, PCI DSS Reports on Compliance or HITRUST certifications; licensed CPA firms, accredited certification bodies, PCI SSC-qualified assessors and HITRUST do.",
         "url": "{{ site.url }}/",
         "logo": "{{ site.url }}/assets/img/logo-dark.png",
+        "image": "{{ site.url }}/assets/img/og-default.png",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "434, JMD Megapolis, Sector 48",
@@ -53,47 +58,71 @@
           "postalCode": "122018",
           "addressCountry": "IN"
         },
-        "areaServed": "IN",{% if site.contact_email != "" %}
-        "email": "{{ site.contact_email }}",{% endif %}
-        "knowsAbout": ["SOC 2", "ISO/IEC 27001", "PCI DSS", "HITRUST", "NIST Cybersecurity Framework", "IT general controls"]
+        "areaServed": { "@type": "Country", "name": "India" },{% if site.contact_email != "" %}
+        "email": "{{ site.contact_email }}",{% endif %}{% if site.same_as and site.same_as.size > 0 %}
+        "sameAs": {{ site.same_as | jsonify }},{% endif %}
+        "knowsAbout": ["SOC 1", "SOC 2", "SOC 3", "AICPA Trust Services Criteria", "ISO/IEC 27001:2022", "PCI DSS v4.0.1", "HITRUST CSF", "HIPAA", "NIST Cybersecurity Framework 2.0", "NIST SP 800-171", "NIST SP 800-53", "IT general controls", "Digital Personal Data Protection Act, 2023", "DPDP Rules, 2025", "GDPR", "CERT-In Directions 2022", "SEBI CSCRF", "RBI outsourcing and cybersecurity directions"],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Compliance readiness services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "{{ site.url }}/soc-readiness.html#service", "name": "SOC 1, SOC 2 and SOC 3 readiness", "url": "{{ site.url }}/soc-readiness.html" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "{{ site.url }}/iso-27001.html#service", "name": "ISO 27001 implementation and certification readiness", "url": "{{ site.url }}/iso-27001.html" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "{{ site.url }}/itgc.html#service", "name": "IT general controls (ITGC) design, testing and remediation", "url": "{{ site.url }}/itgc.html" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "{{ site.url }}/pci-dss.html#service", "name": "PCI DSS readiness and gap assessment", "url": "{{ site.url }}/pci-dss.html" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "{{ site.url }}/nist.html#service", "name": "NIST cybersecurity assessments", "url": "{{ site.url }}/nist.html" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "{{ site.url }}/hitrust.html#service", "name": "HITRUST readiness", "url": "{{ site.url }}/hitrust.html" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "{{ site.url }}/dpdpa.html#service", "name": "DPDPA compliance readiness", "url": "{{ site.url }}/dpdpa.html" } }
+          ]
+        }
       },
       {
         "@type": "WebSite",
         "@id": "{{ site.url }}/#website",
         "url": "{{ site.url }}/",
         "name": "Tunessey Labs",
+        "inLanguage": "en-IN",
         "publisher": { "@id": "{{ site.url }}/#org" }
       },
       {
         "@type": "WebPage",
-        "@id": "{{ site.url }}{{ page.url }}#webpage",
-        "url": "{{ site.url }}{{ page.url }}",
+        "@id": "{{ ld_url }}#webpage",
+        "url": "{{ ld_url }}",
         "name": {{ page.title | jsonify }},
         "description": {{ page.description | jsonify }},
-        "isPartOf": { "@id": "{{ site.url }}/#website" }
+        "inLanguage": "en-IN",{% if page.updated %}
+        "dateModified": "{{ page.updated }}",{% endif %}
+        "isPartOf": { "@id": "{{ site.url }}/#website" },
+        "about": { "@id": "{{ site.url }}/#org" }
       }{% if page.service %},
       {
         "@type": "Service",
+        "@id": "{{ ld_url }}#service",
         "name": {{ page.service | jsonify }},
+        "serviceType": {{ page.service | jsonify }},
+        "description": {{ page.description | jsonify }},
+        "url": "{{ ld_url }}",
         "provider": { "@id": "{{ site.url }}/#org" },
-        "areaServed": "IN"
+        "areaServed": { "@type": "Country", "name": "India" },
+        "mainEntityOfPage": { "@id": "{{ ld_url }}#webpage" }
       },
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
-          { "@type": "ListItem", "position": 2, "name": {{ page.service | jsonify }}, "item": "{{ site.url }}{{ page.url }}" }
+          { "@type": "ListItem", "position": 2, "name": {{ page.service | jsonify }}, "item": "{{ ld_url }}" }
         ]
       }{% endif %}{% if page.guide %},
       {
         "@type": "Article",
-        "headline": {{ page.h1 | default: page.title | jsonify }},
+        "headline": {{ ld_name | jsonify }},
         "description": {{ page.description | jsonify }},
+        "image": "{{ site.url }}/assets/img/og-default.png",
         "dateModified": "{{ page.updated }}",
         "datePublished": "{{ page.published | default: page.updated }}",
         "author": { "@id": "{{ site.url }}/#org" },
         "publisher": { "@id": "{{ site.url }}/#org" },
-        "mainEntityOfPage": { "@id": "{{ site.url }}{{ page.url }}#webpage" },
+        "mainEntityOfPage": { "@id": "{{ ld_url }}#webpage" },
         "inLanguage": "en-IN"
       },
       {
@@ -101,11 +130,20 @@
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
           { "@type": "ListItem", "position": 2, "name": "Guides", "item": "{{ site.url }}/guides/" },
-          { "@type": "ListItem", "position": 3, "name": {{ page.h1 | default: page.title | jsonify }}, "item": "{{ site.url }}{{ page.url }}" }
+          { "@type": "ListItem", "position": 3, "name": {{ ld_name | jsonify }}, "item": "{{ ld_url }}" }
+        ]
+      }{% endif %}{% assign url_parts = page.url | split: "/" %}{% if url_parts[1] == "industries" and url_parts.size > 2 %},
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+          { "@type": "ListItem", "position": 2, "name": "Industries", "item": "{{ site.url }}/industries/" },
+          { "@type": "ListItem", "position": 3, "name": {% case url_parts[2] %}{% when "saas.html" %}"SaaS"{% when "fintech.html" %}"Fintech"{% when "healthtech.html" %}"Health-tech"{% else %}{{ ld_name | jsonify }}{% endcase %}, "item": "{{ ld_url }}" }
         ]
       }{% endif %}{% if page.faqs %},
       {
         "@type": "FAQPage",
+        "@id": "{{ ld_url }}#faq",
         "mainEntity": [{% for f in page.faqs %}
           { "@type": "Question", "name": {{ f.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | jsonify }} } }{% unless forloop.last %},{% endunless %}{% endfor %}
         ]

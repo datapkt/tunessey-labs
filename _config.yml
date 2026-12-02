@@ -18,3 +18,5 @@ exclude:
   - tools
   - _bmad
   - _bmad-output
+# Real third-party profile URLs for Organization schema sameAs (LinkedIn, Clutch, GBP, etc.). Add only profiles that exist and are live.
+same_as: []
